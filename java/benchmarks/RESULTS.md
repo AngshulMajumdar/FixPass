@@ -209,3 +209,16 @@ RepairThemAll (Durieux et al., ESEC/FSE 2019) ran 11 Java repair tools with a tw
 | JFixPass (120 s per bug) | 50 plausible, 31 pass all held-out tests | 13 plausible, 11 correct |
 
 The protocols are not identical (test-suite choice, budgets, adapters), so this is an indication, not a controlled comparison.
+
+## Ablation
+
+`python3 scripts/introclassjava.py run --ablate X` and `python3 scripts/quixbugs.py run --ablate X`, then `report --ablate X`, switch off one component of the search (`Engine.ABLATE`, system property `jfixpass.ablate`) and write `benchmarks/*/ablation/X.json`. Same protocol and budget as above; `none.json` is a re-run of the full configuration, which reproduces the published results.
+
+| Switched off | Benchmark | Full JFixPass | Switched off |
+|---|---|---|---|
+| pairs | IntroClassJava (plausible / all held-out) | 50 / 31 | 37 / 29 |
+| localization (source order) | IntroClassJava (plausible / all held-out) | 50 / 31 | 37 / 29 |
+| | QuixBugs (plausible / correct) | 13 / 11 | 12 / 11 |
+| backtrack | QuixBugs (plausible / correct) | 13 / 11 | 12 / 10 |
+
+Without backtracking QuixBugs loses SHORTEST_PATH_LENGTHS (identical to the reference fix).

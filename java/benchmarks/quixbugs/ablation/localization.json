@@ -1,0 +1,36 @@
+{
+ "programs": 40,
+ "skipped": [],
+ "evaluated": 40,
+ "failing_before": 40,
+ "compiler_reported_success": 15,
+ "plausible_validated_with_untouched_harness": 12,
+ "validated_and_identical_to_reference_fix": 7,
+ "validated_ids": [
+  "BUCKETSORT",
+  "FIND_FIRST_IN_SORTED",
+  "FIND_IN_SORTED",
+  "GCD",
+  "GET_FACTORS",
+  "HANOI",
+  "LEVENSHTEIN",
+  "NEXT_PERMUTATION",
+  "PASCAL",
+  "QUICKSORT",
+  "RPN_EVAL",
+  "SHORTEST_PATH_LENGTHS"
+ ],
+ "rejected_by_gate": [],
+ "edits_only_in_program_class": 12,
+ "median_seconds": 29.1,
+ "ablate": "localization",
+ "identical_ids": [
+  "BUCKETSORT",
+  "FIND_FIRST_IN_SORTED",
+  "GCD",
+  "HANOI",
+  "NEXT_PERMUTATION",
+  "RPN_EVAL",
+  "SHORTEST_PATH_LENGTHS"
+ ]
+}
