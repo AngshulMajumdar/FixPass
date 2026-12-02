@@ -28,8 +28,6 @@ The installer skips a command whose toolchain is missing. To remove: `bash unins
 
 On **Windows**, `install.cmd` installs `jfixpass`. For `cfixpass`, use WSL.
 
-Prebuilt `jfixpass-0.1.2.jar` and the `cfixpass` wheel are attached to the [release](https://github.com/AngshulMajumdar/FixPass/releases). Run the jar with `java -Xss64m -jar jfixpass-0.1.2.jar`, and install the wheel with `pip install cfixpass-0.1.2-py3-none-any.whl`.
-
 ## Use
 
 ```bash
@@ -87,7 +85,7 @@ Standard program-repair benchmarks, 120 s per bug on 2 vCPU, no model. Per-bench
 
 ### Ablation
 
-Each component of the test-driven search can be switched off for experiments: `CFIXPASS_ABLATE=pairs cfixpass ...` for C, `java -Djfixpass.ablate=pairs -jar jfixpass-0.1.2.jar ...` for Java, or `--ablate X` in the benchmark scripts (`localization`, `pairs`, `backtrack`, `partial`, `crash`). For each component, the benchmarks on which switching it off lowers the result:
+Each component of the test-driven search can be switched off for experiments: `CFIXPASS_ABLATE=pairs cfixpass ...` for C, `java -Xss64m -Djfixpass.ablate=pairs -jar jfixpass.jar ...` for Java, or `--ablate X` in the benchmark scripts (`localization`, `pairs`, `backtrack`, `partial`, `crash`). For each component, the benchmarks on which switching it off lowers the result:
 
 | Switched off | Benchmark | Full FixPass | Switched off |
 |---|---|---|---|
@@ -101,10 +99,6 @@ Each component of the test-driven search can be switched off for experiments: `C
 
 The pair search and fault localisation carry most of the effect. Summaries are in `*/benchmarks/*/ablation/`.
 
-### Language-model handover
-
-`llm_handover/` holds the protocol for handing FixPass's unrepaired bugs to a local code model (`qwen2.5-coder:7b`, greedy, up to three attempts with failing-test feedback) and re-checking its answers with each benchmark's own checks. See [llm_handover/README.md](llm_handover/README.md).
-
 ## Layout
 
 ```
@@ -114,7 +108,6 @@ java/   src/jfixpass/*.java    the Java pass (no dependencies beyond the JDK)
         scripts/, benchmarks/  own benchmark, syntax stress test, IntroClassJava, QuixBugs
 c/      src/cfixpass/*.py      the C pass (libclang)
         scripts/, benchmarks/  syntax stress test, IntroClass, ITSP
-llm_handover/                  language-model handover experiment (kit export, harness, evaluation)
 ```
 
 ## Scope
