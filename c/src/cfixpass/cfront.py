@@ -150,7 +150,12 @@ class Front:
                                         ci.TranslationUnit.PARSE_INCOMPLETE)
         else:
             self._tu.reparse(unsaved_files=[(FILE, src)])
-        return Unit(src, _diags(self._tu, src))
+        diags = _diags(self._tu, src)
+        if any(d.severity >= 4 for d in self._tu.diagnostics):
+            # A fatal error (e.g. the error limit) stays latched in the reused unit and would be reported by every
+            # later reparse, so the unit is discarded and the next parse starts afresh.
+            self._tu = None
+        return Unit(src, diags)
 
     def analyze(self, src: str) -> Unit:
         """A fresh translation unit with the full AST; cursors stay valid while the unit is alive."""

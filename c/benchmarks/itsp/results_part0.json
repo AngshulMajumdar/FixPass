@@ -2,7 +2,7 @@
  "Lab-10_3237_303388": {
   "lab": "Lab-10",
   "exit": 0,
-  "seconds": 6.5,
+  "seconds": 5.7,
   "status": "all tests pass",
   "tests_diff_ZB": "3/3",
   "differential": "26/27",
@@ -12,7 +12,7 @@
  "Lab-10_3237_303406": {
   "lab": "Lab-10",
   "exit": 0,
-  "seconds": 6.1,
+  "seconds": 6.4,
   "status": "all tests pass",
   "tests_diff_ZB": "3/3",
   "differential": "23/28",
@@ -22,31 +22,31 @@
  "Lab-10_3237_303425": {
   "lab": "Lab-10",
   "exit": 1,
-  "seconds": 46.6,
+  "seconds": 53.0,
   "status": "repair failed validation: 0/3 tests pass"
  },
  "Lab-10_3238_303622": {
   "lab": "Lab-10",
   "exit": 1,
-  "seconds": 113.3,
+  "seconds": 120.3,
   "status": "repair failed validation: 4/5 tests pass"
  },
  "Lab-10_3238_303624": {
   "lab": "Lab-10",
   "exit": 1,
-  "seconds": 17.9,
+  "seconds": 22.8,
   "status": "repair failed validation: 0/5 tests pass"
  },
  "Lab-10_3238_303642": {
   "lab": "Lab-10",
   "exit": 1,
-  "seconds": 32.2,
+  "seconds": 38.5,
   "status": "repair failed validation: 1/5 tests pass"
  },
  "Lab-10_3238_303711": {
   "lab": "Lab-10",
   "exit": 0,
-  "seconds": 10.1,
+  "seconds": 11.1,
   "status": "all tests pass",
   "tests_diff_ZB": "5/5",
   "differential": "40/40",
@@ -56,7 +56,7 @@
  "Lab-10_3238_303722": {
   "lab": "Lab-10",
   "exit": 0,
-  "seconds": 7.0,
+  "seconds": 8.2,
   "status": "all tests pass",
   "tests_diff_ZB": "5/5",
   "differential": "40/40",
@@ -66,7 +66,7 @@
  "Lab-10_3239_303873": {
   "lab": "Lab-10",
   "exit": 0,
-  "seconds": 0.3,
+  "seconds": 0.4,
   "status": "all tests pass",
   "tests_diff_ZB": "9/9",
   "differential": "40/40",
@@ -76,7 +76,7 @@
  "Lab-10_3239_303877": {
   "lab": "Lab-10",
   "exit": 0,
-  "seconds": 0.6,
+  "seconds": 0.7,
   "status": "all tests pass",
   "tests_diff_ZB": "9/9",
   "differential": "40/40",
@@ -86,7 +86,7 @@
  "Lab-10_3239_303888": {
   "lab": "Lab-10",
   "exit": 0,
-  "seconds": 0.6,
+  "seconds": 0.7,
   "status": "all tests pass",
   "tests_diff_ZB": "9/9",
   "differential": "40/40",
@@ -96,7 +96,7 @@
  "Lab-10_3239_303914": {
   "lab": "Lab-10",
   "exit": 1,
-  "seconds": 17.9,
+  "seconds": 19.1,
   "status": "repair failed validation: 8/9 tests pass"
  },
  "Lab-10_3239_303918": {
@@ -112,7 +112,7 @@
  "Lab-10_3239_303919": {
   "lab": "Lab-10",
   "exit": 0,
-  "seconds": 7.6,
+  "seconds": 9.0,
   "status": "all tests pass",
   "tests_diff_ZB": "9/9",
   "differential": "40/40",
@@ -122,25 +122,25 @@
  "Lab-10_3239_303923": {
   "lab": "Lab-10",
   "exit": 1,
-  "seconds": 23.3,
+  "seconds": 25.6,
   "status": "repair failed validation: 8/9 tests pass"
  },
  "Lab-10_3239_303934": {
   "lab": "Lab-10",
   "exit": 1,
-  "seconds": 27.4,
+  "seconds": 27.9,
   "status": "repair failed validation: 8/9 tests pass"
  },
  "Lab-10_3239_303947": {
   "lab": "Lab-10",
   "exit": 1,
-  "seconds": 70.4,
+  "seconds": 77.2,
   "status": "repair failed validation: 8/9 tests pass"
  },
  "Lab-10_3239_303949": {
   "lab": "Lab-10",
   "exit": 0,
-  "seconds": 10.3,
+  "seconds": 12.8,
   "status": "all tests pass",
   "tests_diff_ZB": "9/9",
   "differential": "24/40",
@@ -150,19 +150,19 @@
  "Lab-10_3240_304143": {
   "lab": "Lab-10",
   "exit": 1,
-  "seconds": 25.8,
+  "seconds": 30.0,
   "status": "repair failed validation: 5/8 tests pass"
  },
  "Lab-10_3240_304151": {
   "lab": "Lab-10",
   "exit": 1,
-  "seconds": 34.0,
+  "seconds": 37.7,
   "status": "repair failed validation: 5/8 tests pass"
  },
  "Lab-10_3240_304160": {
   "lab": "Lab-10",
   "exit": 0,
-  "seconds": 8.2,
+  "seconds": 9.1,
   "status": "all tests pass",
   "tests_diff_ZB": "8/8",
   "differential": "26/40",
@@ -172,13 +172,13 @@
  "Lab-10_3240_304163": {
   "lab": "Lab-10",
   "exit": 1,
-  "seconds": 63.0,
+  "seconds": 71.9,
   "status": "repair failed validation: 0/8 tests pass"
  },
  "Lab-10_3240_304171": {
   "lab": "Lab-10",
   "exit": 0,
-  "seconds": 57.4,
+  "seconds": 55.0,
   "status": "all tests pass",
   "tests_diff_ZB": "8/8",
   "differential": "40/40",
@@ -188,31 +188,31 @@
  "Lab-10_3240_304200": {
   "lab": "Lab-10",
   "exit": 1,
-  "seconds": 24.0,
+  "seconds": 23.7,
   "status": "repair failed validation: 1/8 tests pass"
  },
  "Lab-10_3240_304203": {
   "lab": "Lab-10",
   "exit": 1,
-  "seconds": 17.7,
+  "seconds": 18.5,
   "status": "repair failed validation: 0/8 tests pass"
  },
  "Lab-10_3240_304221": {
   "lab": "Lab-10",
   "exit": 1,
-  "seconds": 31.7,
+  "seconds": 35.6,
   "status": "repair failed validation: 1/8 tests pass"
  },
  "Lab-10_3240_304223": {
   "lab": "Lab-10",
   "exit": 1,
-  "seconds": 51.1,
+  "seconds": 49.8,
   "status": "repair failed validation: 1/8 tests pass"
  },
  "Lab-10_3241_303496": {
   "lab": "Lab-10",
   "exit": 0,
-  "seconds": 4.8,
+  "seconds": 5.0,
   "status": "all tests pass",
   "tests_diff_ZB": "5/5",
   "differential": "33/36",
@@ -222,13 +222,13 @@
  "Lab-10_3241_303500": {
   "lab": "Lab-10",
   "exit": 1,
-  "seconds": 13.8,
+  "seconds": 15.7,
   "status": "repair failed validation: 2/5 tests pass"
  },
  "Lab-10_3241_303507": {
   "lab": "Lab-10",
   "exit": 0,
-  "seconds": 6.1,
+  "seconds": 7.0,
   "status": "all tests pass",
   "tests_diff_ZB": "5/5",
   "differential": "31/38",
@@ -238,47 +238,47 @@
  "Lab-10_3241_303532": {
   "lab": "Lab-10",
   "exit": 1,
-  "seconds": 18.9,
+  "seconds": 20.6,
   "status": "repair failed validation: 4/5 tests pass"
  },
  "Lab-10_3241_303535": {
   "lab": "Lab-10",
   "exit": 1,
-  "seconds": 16.0,
+  "seconds": 17.0,
   "status": "repair failed validation: 0/5 tests pass"
  },
  "Lab-10_3241_303550": {
   "lab": "Lab-10",
   "exit": 1,
-  "seconds": 14.9,
+  "seconds": 16.8,
   "status": "repair failed validation: 4/5 tests pass"
  },
  "Lab-10_3241_303555": {
   "lab": "Lab-10",
   "exit": 0,
-  "seconds": 19.7,
+  "seconds": 20.7,
   "status": "all tests pass",
   "tests_diff_ZB": "5/5",
-  "differential": "32/40",
+  "differential": "31/40",
   "agrees_with_correct_version": false,
   "patch": "--- buggy.c\n+++ repaired.c\n@@ -15,4 +15,5 @@\n int fn(char s1[],char s2[]){\n-    if(s1[1]==s2[1]&&s1[2]==s2[2]&&s1[3]==s2[3]&&s1[4]==s2[4])\n+    if(s1[1]==s2[1]&&s1[2]==s2[2]||s1[3]<s2[3]||s1[4]==s2[4])\n         return 1;\n+    return 0;\n }\n"
  },
  "Lab-10_3241_303561": {
   "lab": "Lab-10",
   "exit": 1,
-  "seconds": 18.7,
+  "seconds": 18.4,
   "status": "repair failed validation: 0/5 tests pass"
  },
  "Lab-10_3242_303760": {
   "lab": "Lab-10",
   "exit": 1,
-  "seconds": 29.6,
+  "seconds": 28.4,
   "status": "repair failed validation: 3/4 tests pass"
  },
  "Lab-10_3242_303769": {
   "lab": "Lab-10",
   "exit": 0,
-  "seconds": 25.6,
+  "seconds": 26.7,
   "status": "all tests pass",
   "tests_diff_ZB": "4/4",
   "differential": "23/40",
@@ -288,25 +288,25 @@
  "Lab-10_3243_304028": {
   "lab": "Lab-10",
   "exit": 1,
-  "seconds": 53.1,
+  "seconds": 58.6,
   "status": "repair failed validation: 3/9 tests pass"
  },
  "Lab-10_3243_304030": {
   "lab": "Lab-10",
   "exit": 1,
-  "seconds": 65.1,
+  "seconds": 70.3,
   "status": "repair failed validation: 2/9 tests pass"
  },
  "Lab-10_3243_304032": {
   "lab": "Lab-10",
   "exit": 1,
-  "seconds": 24.7,
+  "seconds": 30.0,
   "status": "repair failed validation: 0/9 tests pass"
  },
  "Lab-10_3243_304034": {
   "lab": "Lab-10",
   "exit": 0,
-  "seconds": 25.1,
+  "seconds": 28.0,
   "status": "all tests pass",
   "tests_diff_ZB": "9/9",
   "differential": "33/40",
@@ -316,7 +316,7 @@
  "Lab-10_3243_304077": {
   "lab": "Lab-10",
   "exit": 0,
-  "seconds": 19.2,
+  "seconds": 21.8,
   "status": "all tests pass",
   "tests_diff_ZB": "9/9",
   "differential": "40/40",
@@ -326,13 +326,13 @@
  "Lab-10_3244_304261": {
   "lab": "Lab-10",
   "exit": 1,
-  "seconds": 16.3,
+  "seconds": 19.4,
   "status": "repair failed validation: 8/9 tests pass"
  },
  "Lab-10_3244_304267": {
   "lab": "Lab-10",
   "exit": 0,
-  "seconds": 9.5,
+  "seconds": 10.3,
   "status": "all tests pass",
   "tests_diff_ZB": "9/9",
   "differential": "35/40",
@@ -342,7 +342,7 @@
  "Lab-10_3244_304272": {
   "lab": "Lab-10",
   "exit": 0,
-  "seconds": 6.9,
+  "seconds": 7.7,
   "status": "all tests pass",
   "tests_diff_ZB": "9/9",
   "differential": "40/40",
@@ -352,7 +352,7 @@
  "Lab-10_3244_304289": {
   "lab": "Lab-10",
   "exit": 0,
-  "seconds": 5.2,
+  "seconds": 5.5,
   "status": "all tests pass",
   "tests_diff_ZB": "9/9",
   "differential": "40/40",
@@ -368,19 +368,19 @@
  "Lab-10_3244_304325": {
   "lab": "Lab-10",
   "exit": 1,
-  "seconds": 39.4,
+  "seconds": 46.1,
   "status": "repair failed validation: 5/9 tests pass"
  },
  "Lab-10_3244_304327": {
   "lab": "Lab-10",
   "exit": 1,
-  "seconds": 38.2,
+  "seconds": 44.4,
   "status": "repair failed validation: 5/9 tests pass"
  },
  "Lab-10_3244_304328": {
   "lab": "Lab-10",
   "exit": 0,
-  "seconds": 0.3,
+  "seconds": 0.4,
   "status": "all tests pass",
   "tests_diff_ZB": "9/9",
   "differential": "40/40",
@@ -390,7 +390,7 @@
  "Lab-10_3244_304331": {
   "lab": "Lab-10",
   "exit": 0,
-  "seconds": 5.6,
+  "seconds": 6.5,
   "status": "all tests pass",
   "tests_diff_ZB": "9/9",
   "differential": "40/40",
@@ -400,37 +400,37 @@
  "Lab-10_3244_304335": {
   "lab": "Lab-10",
   "exit": 1,
-  "seconds": 18.8,
+  "seconds": 19.8,
   "status": "repair failed validation: 8/9 tests pass"
  },
  "Lab-10_3244_304338": {
   "lab": "Lab-10",
   "exit": 1,
-  "seconds": 25.1,
+  "seconds": 27.4,
   "status": "repair failed validation: 8/9 tests pass"
  },
  "Lab-11_3291_305219": {
   "lab": "Lab-11",
   "exit": 1,
-  "seconds": 36.1,
+  "seconds": 38.4,
   "status": "repair failed validation: 1/6 tests pass"
  },
  "Lab-11_3291_305271": {
   "lab": "Lab-11",
   "exit": 1,
-  "seconds": 22.4,
+  "seconds": 24.2,
   "status": "repair failed validation: 1/6 tests pass"
  },
  "Lab-11_3291_305277": {
   "lab": "Lab-11",
   "exit": 1,
-  "seconds": 37.6,
+  "seconds": 42.0,
   "status": "repair failed validation: 1/6 tests pass"
  },
  "Lab-11_3291_305278": {
   "lab": "Lab-11",
   "exit": 0,
-  "seconds": 6.6,
+  "seconds": 7.0,
   "status": "all tests pass",
   "tests_diff_ZB": "6/6",
   "differential": "13/13",
@@ -440,7 +440,7 @@
  "Lab-11_3291_305284": {
   "lab": "Lab-11",
   "exit": 1,
-  "seconds": 27.6,
+  "seconds": 32.7,
   "status": "repair failed validation: 1/6 tests pass"
  },
  "Lab-11_3293_305710": {
@@ -456,7 +456,7 @@
  "Lab-11_3293_305752": {
   "lab": "Lab-11",
   "exit": 0,
-  "seconds": 4.4,
+  "seconds": 5.1,
   "status": "all tests pass",
   "tests_diff_ZB": "6/6",
   "differential": "40/40",
@@ -466,31 +466,31 @@
  "Lab-11_3293_305756": {
   "lab": "Lab-11",
   "exit": 1,
-  "seconds": 0.6,
+  "seconds": 0.7,
   "status": "repair failed validation: 0/6 tests pass"
  },
  "Lab-11_3293_305767": {
   "lab": "Lab-11",
   "exit": 1,
-  "seconds": 32.8,
+  "seconds": 34.1,
   "status": "repair failed validation: 1/6 tests pass"
  },
  "Lab-11_3293_305782": {
   "lab": "Lab-11",
   "exit": 1,
-  "seconds": 63.9,
+  "seconds": 70.5,
   "status": "repair failed validation: 5/6 tests pass"
  },
  "Lab-11_3293_305783": {
   "lab": "Lab-11",
   "exit": 1,
-  "seconds": 25.6,
+  "seconds": 28.1,
   "status": "repair failed validation: 0/6 tests pass"
  },
  "Lab-11_3293_305789": {
   "lab": "Lab-11",
   "exit": 1,
-  "seconds": 28.5,
+  "seconds": 28.8,
   "status": "repair failed validation: 0/6 tests pass"
  },
  "Lab-11_3294_305971": {
@@ -532,13 +532,13 @@
  "Lab-11_3294_305984": {
   "lab": "Lab-11",
   "exit": 1,
-  "seconds": 27.0,
+  "seconds": 30.0,
   "status": "repair failed validation: 0/5 tests pass"
  },
  "Lab-11_3294_305992": {
   "lab": "Lab-11",
   "exit": 0,
-  "seconds": 24.6,
+  "seconds": 25.8,
   "status": "all tests pass",
   "tests_diff_ZB": "5/5",
   "differential": "17/22",
@@ -554,31 +554,31 @@
  "Lab-11_3294_305996": {
   "lab": "Lab-11",
   "exit": 1,
-  "seconds": 6.7,
+  "seconds": 6.4,
   "status": "repair failed validation: 2/5 tests pass"
  },
  "Lab-11_3294_306003": {
   "lab": "Lab-11",
   "exit": 1,
-  "seconds": 10.2,
+  "seconds": 10.6,
   "status": "repair failed validation: 0/5 tests pass"
  },
  "Lab-11_3294_306016": {
   "lab": "Lab-11",
   "exit": 1,
-  "seconds": 11.9,
+  "seconds": 11.5,
   "status": "repair failed validation: 0/5 tests pass"
  },
  "Lab-11_3294_306033": {
   "lab": "Lab-11",
   "exit": 1,
-  "seconds": 18.1,
+  "seconds": 17.8,
   "status": "repair failed validation: 3/5 tests pass"
  },
  "Lab-11_3294_306036": {
   "lab": "Lab-11",
   "exit": 1,
-  "seconds": 23.0,
+  "seconds": 22.1,
   "status": "repair failed validation: 0/5 tests pass"
  },
  "Lab-11_3294_306054": {
@@ -590,13 +590,13 @@
  "Lab-11_3294_306056": {
   "lab": "Lab-11",
   "exit": 1,
-  "seconds": 26.6,
+  "seconds": 29.5,
   "status": "repair failed validation: 0/5 tests pass"
  },
  "Lab-11_3295_305333": {
   "lab": "Lab-11",
   "exit": 0,
-  "seconds": 24.8,
+  "seconds": 26.6,
   "status": "all tests pass",
   "tests_diff_ZB": "7/7",
   "differential": "40/40",
@@ -606,7 +606,7 @@
  "Lab-11_3295_305369": {
   "lab": "Lab-11",
   "exit": 0,
-  "seconds": 8.1,
+  "seconds": 8.2,
   "status": "all tests pass",
   "tests_diff_ZB": "7/7",
   "differential": "39/39",
@@ -616,7 +616,7 @@
  "Lab-11_3295_305374": {
   "lab": "Lab-11",
   "exit": 0,
-  "seconds": 5.5,
+  "seconds": 6.4,
   "status": "all tests pass",
   "tests_diff_ZB": "7/7",
   "differential": "40/40",
@@ -626,7 +626,7 @@
  "Lab-11_3295_305394": {
   "lab": "Lab-11",
   "exit": 0,
-  "seconds": 19.0,
+  "seconds": 20.4,
   "status": "all tests pass",
   "tests_diff_ZB": "7/7",
   "differential": "40/40",
@@ -636,7 +636,7 @@
  "Lab-11_3295_305397": {
   "lab": "Lab-11",
   "exit": 0,
-  "seconds": 7.7,
+  "seconds": 8.1,
   "status": "all tests pass",
   "tests_diff_ZB": "7/7",
   "differential": "40/40",
@@ -646,7 +646,7 @@
  "Lab-11_3295_305401": {
   "lab": "Lab-11",
   "exit": 0,
-  "seconds": 9.5,
+  "seconds": 10.2,
   "status": "all tests pass",
   "tests_diff_ZB": "7/7",
   "differential": "36/40",
@@ -666,19 +666,19 @@
  "Lab-11_3297_305833": {
   "lab": "Lab-11",
   "exit": 1,
-  "seconds": 25.0,
+  "seconds": 27.1,
   "status": "repair failed validation: 3/8 tests pass"
  },
  "Lab-11_3297_305837": {
   "lab": "Lab-11",
   "exit": 1,
-  "seconds": 69.9,
+  "seconds": 72.5,
   "status": "repair failed validation: 3/8 tests pass"
  },
  "Lab-11_3297_305841": {
   "lab": "Lab-11",
   "exit": 1,
-  "seconds": 29.6,
+  "seconds": 30.3,
   "status": "repair failed validation: 1/8 tests pass"
  },
  "Lab-11_3297_305850": {
@@ -690,7 +690,7 @@
  "Lab-11_3297_305861": {
   "lab": "Lab-11",
   "exit": 0,
-  "seconds": 6.0,
+  "seconds": 6.2,
   "status": "all tests pass",
   "tests_diff_ZB": "8/8",
   "differential": "40/40",
@@ -700,19 +700,19 @@
  "Lab-11_3297_305863": {
   "lab": "Lab-11",
   "exit": 1,
-  "seconds": 33.9,
+  "seconds": 32.9,
   "status": "repair failed validation: 4/8 tests pass"
  },
  "Lab-11_3297_305865": {
   "lab": "Lab-11",
   "exit": 1,
-  "seconds": 35.8,
+  "seconds": 36.6,
   "status": "repair failed validation: 4/8 tests pass"
  },
  "Lab-11_3297_305867": {
   "lab": "Lab-11",
   "exit": 0,
-  "seconds": 4.7,
+  "seconds": 4.8,
   "status": "all tests pass",
   "tests_diff_ZB": "8/8",
   "differential": "40/40",
@@ -722,13 +722,13 @@
  "Lab-11_3297_305893": {
   "lab": "Lab-11",
   "exit": 1,
-  "seconds": 24.6,
+  "seconds": 25.2,
   "status": "repair failed validation: 2/8 tests pass"
  },
  "Lab-11_3297_305932": {
   "lab": "Lab-11",
   "exit": 0,
-  "seconds": 5.3,
+  "seconds": 5.1,
   "status": "all tests pass",
   "tests_diff_ZB": "8/8",
   "differential": "36/39",
@@ -738,31 +738,31 @@
  "Lab-11_3297_305935": {
   "lab": "Lab-11",
   "exit": 1,
-  "seconds": 120.2,
+  "seconds": 120.3,
   "status": "repair failed validation: 5/8 tests pass"
  },
  "Lab-11_3298_306143": {
   "lab": "Lab-11",
   "exit": 1,
-  "seconds": 87.8,
+  "seconds": 97.2,
   "status": "repair failed validation: 4/7 tests pass"
  },
  "Lab-11_3298_306161": {
   "lab": "Lab-11",
   "exit": 1,
-  "seconds": 44.5,
+  "seconds": 46.6,
   "status": "repair failed validation: 3/7 tests pass"
  },
  "Lab-11_3299_305587": {
   "lab": "Lab-11",
   "exit": 1,
-  "seconds": 55.4,
+  "seconds": 55.7,
   "status": "repair failed validation: 4/7 tests pass"
  },
  "Lab-11_3299_305607": {
   "lab": "Lab-11",
   "exit": 0,
-  "seconds": 10.2,
+  "seconds": 10.5,
   "status": "all tests pass",
   "tests_diff_ZB": "7/7",
   "differential": "33/33",
@@ -772,55 +772,55 @@
  "Lab-11_3299_305620": {
   "lab": "Lab-11",
   "exit": 1,
-  "seconds": 1.8,
+  "seconds": 2.0,
   "status": "unresolved compile error: line 25: type specifier missing, defaults to 'int'; ISO C99 and later do not support implicit int"
  },
  "Lab-11_3299_305628": {
   "lab": "Lab-11",
   "exit": 1,
-  "seconds": 57.6,
+  "seconds": 55.2,
   "status": "repair failed validation: 5/7 tests pass"
  },
  "Lab-11_3299_305632": {
   "lab": "Lab-11",
   "exit": 1,
-  "seconds": 53.4,
+  "seconds": 58.7,
   "status": "repair failed validation: 4/7 tests pass"
  },
  "Lab-11_3299_305640": {
   "lab": "Lab-11",
   "exit": 1,
-  "seconds": 58.7,
+  "seconds": 60.4,
   "status": "repair failed validation: 4/7 tests pass"
  },
  "Lab-11_3299_305660": {
   "lab": "Lab-11",
   "exit": 1,
-  "seconds": 57.1,
+  "seconds": 59.3,
   "status": "repair failed validation: 4/7 tests pass"
  },
  "Lab-11_3299_305667": {
   "lab": "Lab-11",
   "exit": 1,
-  "seconds": 35.1,
+  "seconds": 37.8,
   "status": "repair failed validation: 2/7 tests pass"
  },
  "Lab-11_3299_305681": {
   "lab": "Lab-11",
   "exit": 1,
-  "seconds": 58.4,
+  "seconds": 61.0,
   "status": "repair failed validation: 4/7 tests pass"
  },
  "Lab-12_3355_307008": {
   "lab": "Lab-12",
   "exit": 1,
-  "seconds": 20.0,
+  "seconds": 20.5,
   "status": "repair failed validation: 6/9 tests pass"
  },
  "Lab-12_3355_307020": {
   "lab": "Lab-12",
   "exit": 0,
-  "seconds": 4.0,
+  "seconds": 4.4,
   "status": "all tests pass",
   "tests_diff_ZB": "9/9",
   "differential": "33/40",
@@ -830,7 +830,7 @@
  "Lab-12_3355_307027": {
   "lab": "Lab-12",
   "exit": 0,
-  "seconds": 1.9,
+  "seconds": 1.8,
   "status": "all tests pass",
   "tests_diff_ZB": "9/9",
   "differential": "34/40",
@@ -840,13 +840,13 @@
  "Lab-12_3355_307059": {
   "lab": "Lab-12",
   "exit": 1,
-  "seconds": 20.9,
+  "seconds": 22.5,
   "status": "repair failed validation: 6/9 tests pass"
  },
  "Lab-12_3355_307064": {
   "lab": "Lab-12",
   "exit": 0,
-  "seconds": 10.9,
+  "seconds": 10.6,
   "status": "all tests pass",
   "tests_diff_ZB": "9/9",
   "differential": "33/40",
@@ -856,7 +856,7 @@
  "Lab-12_3355_307068": {
   "lab": "Lab-12",
   "exit": 0,
-  "seconds": 0.7,
+  "seconds": 0.8,
   "status": "all tests pass",
   "tests_diff_ZB": "9/9",
   "differential": "40/40",
@@ -866,7 +866,7 @@
  "Lab-12_3355_307077": {
   "lab": "Lab-12",
   "exit": 0,
-  "seconds": 9.2,
+  "seconds": 9.5,
   "status": "all tests pass",
   "tests_diff_ZB": "9/9",
   "differential": "35/40",
@@ -876,7 +876,7 @@
  "Lab-12_3355_307083": {
   "lab": "Lab-12",
   "exit": 0,
-  "seconds": 8.3,
+  "seconds": 8.8,
   "status": "all tests pass",
   "tests_diff_ZB": "9/9",
   "differential": "36/40",
@@ -886,7 +886,7 @@
  "Lab-12_3355_307084": {
   "lab": "Lab-12",
   "exit": 0,
-  "seconds": 5.4,
+  "seconds": 5.8,
   "status": "all tests pass",
   "tests_diff_ZB": "9/9",
   "differential": "29/40",
@@ -896,7 +896,7 @@
  "Lab-12_3355_307090": {
   "lab": "Lab-12",
   "exit": 0,
-  "seconds": 9.9,
+  "seconds": 9.8,
   "status": "all tests pass",
   "tests_diff_ZB": "9/9",
   "differential": "38/40",
@@ -906,13 +906,13 @@
  "Lab-12_3355_307102": {
   "lab": "Lab-12",
   "exit": 1,
-  "seconds": 6.9,
+  "seconds": 7.3,
   "status": "repair failed validation: 8/9 tests pass"
  },
  "Lab-12_3355_307108": {
   "lab": "Lab-12",
   "exit": 0,
-  "seconds": 3.8,
+  "seconds": 3.9,
   "status": "all tests pass",
   "tests_diff_ZB": "9/9",
   "differential": "36/40",
@@ -922,7 +922,7 @@
  "Lab-12_3356_307263": {
   "lab": "Lab-12",
   "exit": 0,
-  "seconds": 8.1,
+  "seconds": 8.2,
   "status": "all tests pass",
   "tests_diff_ZB": "7/7",
   "differential": "40/40",
@@ -932,7 +932,7 @@
  "Lab-12_3356_307281": {
   "lab": "Lab-12",
   "exit": 1,
-  "seconds": 34.9,
+  "seconds": 35.1,
   "status": "repair failed validation: 3/7 tests pass"
  },
  "Lab-12_3356_307309": {
@@ -948,25 +948,25 @@
  "Lab-12_3356_307311": {
   "lab": "Lab-12",
   "exit": 1,
-  "seconds": 31.0,
+  "seconds": 30.7,
   "status": "repair failed validation: 0/7 tests pass"
  },
  "Lab-12_3356_307320": {
   "lab": "Lab-12",
   "exit": 1,
-  "seconds": 16.0,
+  "seconds": 15.3,
   "status": "repair failed validation: 0/7 tests pass"
  },
  "Lab-12_3356_307322": {
   "lab": "Lab-12",
   "exit": 1,
-  "seconds": 5.0,
+  "seconds": 5.6,
   "status": "repair failed validation: 0/7 tests pass"
  },
  "Lab-12_3356_307332": {
   "lab": "Lab-12",
   "exit": 0,
-  "seconds": 17.2,
+  "seconds": 17.9,
   "status": "all tests pass",
   "tests_diff_ZB": "7/7",
   "differential": "31/40",
@@ -976,19 +976,19 @@
  "Lab-12_3356_307361": {
   "lab": "Lab-12",
   "exit": 1,
-  "seconds": 27.6,
+  "seconds": 30.1,
   "status": "repair failed validation: 5/7 tests pass"
  },
  "Lab-12_3356_307362": {
   "lab": "Lab-12",
   "exit": 1,
-  "seconds": 12.4,
+  "seconds": 14.7,
   "status": "repair failed validation: 0/7 tests pass"
  },
  "Lab-12_3357_307512": {
   "lab": "Lab-12",
   "exit": 0,
-  "seconds": 0.8,
+  "seconds": 1.0,
   "status": "all tests pass",
   "tests_diff_ZB": "7/7",
   "differential": "40/40",
@@ -998,13 +998,13 @@
  "Lab-12_3357_307516": {
   "lab": "Lab-12",
   "exit": 1,
-  "seconds": 17.9,
+  "seconds": 21.5,
   "status": "repair failed validation: 0/7 tests pass"
  },
  "Lab-12_3357_307557": {
   "lab": "Lab-12",
   "exit": 0,
-  "seconds": 4.3,
+  "seconds": 4.8,
   "status": "all tests pass",
   "tests_diff_ZB": "7/7",
   "differential": "40/40",
@@ -1014,7 +1014,7 @@
  "Lab-12_3357_307558": {
   "lab": "Lab-12",
   "exit": 0,
-  "seconds": 5.4,
+  "seconds": 5.7,
   "status": "all tests pass",
   "tests_diff_ZB": "7/7",
   "differential": "40/40",
@@ -1024,13 +1024,13 @@
  "Lab-12_3357_307562": {
   "lab": "Lab-12",
   "exit": 1,
-  "seconds": 2.0,
+  "seconds": 2.2,
   "status": "repair failed validation: 0/7 tests pass"
  },
  "Lab-12_3357_307589": {
   "lab": "Lab-12",
   "exit": 0,
-  "seconds": 17.0,
+  "seconds": 19.7,
   "status": "all tests pass",
   "tests_diff_ZB": "7/7",
   "differential": "32/40",
@@ -1040,7 +1040,7 @@
  "Lab-12_3357_307607": {
   "lab": "Lab-12",
   "exit": 0,
-  "seconds": 6.0,
+  "seconds": 7.0,
   "status": "all tests pass",
   "tests_diff_ZB": "7/7",
   "differential": "35/40",
@@ -1050,19 +1050,19 @@
  "Lab-12_3358_307777": {
   "lab": "Lab-12",
   "exit": 1,
-  "seconds": 20.1,
+  "seconds": 20.2,
   "status": "repair failed validation: 4/7 tests pass"
  },
  "Lab-12_3358_307782": {
   "lab": "Lab-12",
   "exit": 1,
-  "seconds": 28.5,
+  "seconds": 28.3,
   "status": "repair failed validation: 4/7 tests pass"
  },
  "Lab-12_3358_307785": {
   "lab": "Lab-12",
   "exit": 0,
-  "seconds": 6.5,
+  "seconds": 6.2,
   "status": "all tests pass",
   "tests_diff_ZB": "7/7",
   "differential": "40/40",
@@ -1072,25 +1072,25 @@
  "Lab-12_3358_307790": {
   "lab": "Lab-12",
   "exit": 1,
-  "seconds": 26.7,
+  "seconds": 27.4,
   "status": "repair failed validation: 0/7 tests pass"
  },
  "Lab-12_3358_307799": {
   "lab": "Lab-12",
   "exit": 1,
-  "seconds": 25.7,
+  "seconds": 26.7,
   "status": "repair failed validation: 4/7 tests pass"
  },
  "Lab-12_3358_307809": {
   "lab": "Lab-12",
   "exit": 1,
-  "seconds": 24.6,
+  "seconds": 24.4,
   "status": "repair failed validation: 1/7 tests pass"
  },
  "Lab-12_3358_307815": {
   "lab": "Lab-12",
   "exit": 1,
-  "seconds": 21.3,
+  "seconds": 21.9,
   "status": "repair failed validation: 4/7 tests pass"
  },
  "Lab-12_3358_307822": {
@@ -1106,55 +1106,55 @@
  "Lab-12_3358_307839": {
   "lab": "Lab-12",
   "exit": 1,
-  "seconds": 25.2,
+  "seconds": 24.8,
   "status": "repair failed validation: 4/7 tests pass"
  },
  "Lab-12_3358_307842": {
   "lab": "Lab-12",
   "exit": 1,
-  "seconds": 25.0,
+  "seconds": 24.4,
   "status": "repair failed validation: 4/7 tests pass"
  },
  "Lab-12_3358_307854": {
   "lab": "Lab-12",
   "exit": 1,
-  "seconds": 20.3,
+  "seconds": 20.5,
   "status": "repair failed validation: 1/7 tests pass"
  },
  "Lab-12_3358_307862": {
   "lab": "Lab-12",
   "exit": 1,
-  "seconds": 49.9,
+  "seconds": 51.4,
   "status": "repair failed validation: 1/7 tests pass"
  },
  "Lab-12_3359_307139": {
   "lab": "Lab-12",
   "exit": 1,
-  "seconds": 29.1,
+  "seconds": 27.0,
   "status": "repair failed validation: 2/7 tests pass"
  },
  "Lab-12_3359_307152": {
   "lab": "Lab-12",
   "exit": 1,
-  "seconds": 56.6,
+  "seconds": 51.9,
   "status": "repair failed validation: 3/7 tests pass"
  },
  "Lab-12_3359_307164": {
   "lab": "Lab-12",
   "exit": 1,
-  "seconds": 34.2,
+  "seconds": 32.5,
   "status": "repair failed validation: 0/7 tests pass"
  },
  "Lab-12_3359_307174": {
   "lab": "Lab-12",
   "exit": 1,
-  "seconds": 36.2,
+  "seconds": 35.1,
   "status": "repair failed validation: 4/7 tests pass"
  },
  "Lab-12_3359_307175": {
   "lab": "Lab-12",
   "exit": 0,
-  "seconds": 19.2,
+  "seconds": 18.3,
   "status": "all tests pass",
   "tests_diff_ZB": "7/7",
   "differential": "40/40",
@@ -1164,7 +1164,7 @@
  "Lab-12_3359_307186": {
   "lab": "Lab-12",
   "exit": 0,
-  "seconds": 20.5,
+  "seconds": 20.3,
   "status": "all tests pass",
   "tests_diff_ZB": "7/7",
   "differential": "40/40",
@@ -1174,7 +1174,7 @@
  "Lab-12_3359_307207": {
   "lab": "Lab-12",
   "exit": 0,
-  "seconds": 51.9,
+  "seconds": 49.7,
   "status": "all tests pass",
   "tests_diff_ZB": "7/7",
   "differential": "40/40",
@@ -1184,7 +1184,7 @@
  "Lab-12_3359_307211": {
   "lab": "Lab-12",
   "exit": 0,
-  "seconds": 13.1,
+  "seconds": 13.4,
   "status": "all tests pass",
   "tests_diff_ZB": "7/7",
   "differential": "40/40",
@@ -1194,31 +1194,31 @@
  "Lab-12_3359_307214": {
   "lab": "Lab-12",
   "exit": 1,
-  "seconds": 56.1,
+  "seconds": 50.5,
   "status": "repair failed validation: 2/7 tests pass"
  },
  "Lab-12_3359_307222": {
   "lab": "Lab-12",
   "exit": 1,
-  "seconds": 36.4,
+  "seconds": 32.3,
   "status": "repair failed validation: 3/7 tests pass"
  },
  "Lab-12_3360_307393": {
   "lab": "Lab-12",
   "exit": 1,
-  "seconds": 63.2,
+  "seconds": 58.0,
   "status": "repair failed validation: 3/6 tests pass"
  },
  "Lab-12_3360_307408": {
   "lab": "Lab-12",
   "exit": 1,
-  "seconds": 62.3,
+  "seconds": 59.5,
   "status": "repair failed validation: 2/6 tests pass"
  },
  "Lab-12_3360_307438": {
   "lab": "Lab-12",
   "exit": 0,
-  "seconds": 20.1,
+  "seconds": 19.7,
   "status": "all tests pass",
   "tests_diff_ZB": "6/6",
   "differential": "38/40",
@@ -1228,25 +1228,25 @@
  "Lab-12_3360_307439": {
   "lab": "Lab-12",
   "exit": 1,
-  "seconds": 90.5,
+  "seconds": 89.5,
   "status": "repair failed validation: 3/6 tests pass"
  },
  "Lab-12_3360_307446": {
   "lab": "Lab-12",
   "exit": 1,
-  "seconds": 47.7,
+  "seconds": 49.2,
   "status": "repair failed validation: 0/6 tests pass"
  },
  "Lab-12_3360_307449": {
   "lab": "Lab-12",
   "exit": 1,
-  "seconds": 43.9,
+  "seconds": 45.0,
   "status": "repair failed validation: 0/6 tests pass"
  },
  "Lab-12_3360_307473": {
   "lab": "Lab-12",
   "exit": 0,
-  "seconds": 9.6,
+  "seconds": 10.6,
   "status": "all tests pass",
   "tests_diff_ZB": "6/6",
   "differential": "40/40",
@@ -1256,25 +1256,25 @@
  "Lab-12_3361_307667": {
   "lab": "Lab-12",
   "exit": 1,
-  "seconds": 26.5,
+  "seconds": 24.7,
   "status": "repair failed validation: 6/9 tests pass"
  },
  "Lab-12_3362_307961": {
   "lab": "Lab-12",
   "exit": 1,
-  "seconds": 97.7,
+  "seconds": 99.0,
   "status": "repair failed validation: 0/6 tests pass"
  },
  "Lab-12_3362_307966": {
   "lab": "Lab-12",
   "exit": 1,
-  "seconds": 21.2,
+  "seconds": 21.1,
   "status": "repair failed validation: 1/6 tests pass"
  },
  "Lab-3_2810_270010": {
   "lab": "Lab-3",
   "exit": 1,
-  "seconds": 14.1,
+  "seconds": 13.5,
   "status": "repair failed validation: 0/4 tests pass"
  },
  "Lab-3_2810_270011": {
@@ -1286,43 +1286,43 @@
  "Lab-3_2810_270022": {
   "lab": "Lab-3",
   "exit": 1,
-  "seconds": 19.5,
+  "seconds": 19.8,
   "status": "repair failed validation: 0/4 tests pass"
  },
  "Lab-3_2810_270025": {
   "lab": "Lab-3",
   "exit": 1,
-  "seconds": 5.7,
+  "seconds": 5.9,
   "status": "repair failed validation: 2/4 tests pass"
  },
  "Lab-3_2810_270048": {
   "lab": "Lab-3",
   "exit": 1,
-  "seconds": 1.7,
+  "seconds": 2.0,
   "status": "repair failed validation: 2/4 tests pass"
  },
  "Lab-3_2810_270052": {
   "lab": "Lab-3",
   "exit": 1,
-  "seconds": 14.0,
+  "seconds": 14.8,
   "status": "repair failed validation: 2/4 tests pass"
  },
  "Lab-3_2810_270053": {
   "lab": "Lab-3",
   "exit": 1,
-  "seconds": 2.6,
+  "seconds": 2.8,
   "status": "repair failed validation: 3/4 tests pass"
  },
  "Lab-3_2810_270054": {
   "lab": "Lab-3",
   "exit": 1,
-  "seconds": 14.7,
+  "seconds": 14.2,
   "status": "repair failed validation: 0/4 tests pass"
  },
  "Lab-3_2810_270057": {
   "lab": "Lab-3",
   "exit": 1,
-  "seconds": 2.0,
+  "seconds": 2.2,
   "status": "repair failed validation: 2/4 tests pass"
  },
  "Lab-3_2810_270068": {
@@ -1334,13 +1334,13 @@
  "Lab-3_2810_270081": {
   "lab": "Lab-3",
   "exit": 1,
-  "seconds": 15.3,
+  "seconds": 15.0,
   "status": "repair failed validation: 0/4 tests pass"
  },
  "Lab-3_2810_270083": {
   "lab": "Lab-3",
   "exit": 0,
-  "seconds": 1.3,
+  "seconds": 1.1,
   "status": "all tests pass",
   "tests_diff_ZB": "4/4",
   "differential": "40/40",
@@ -1350,19 +1350,19 @@
  "Lab-3_2810_270084": {
   "lab": "Lab-3",
   "exit": 1,
-  "seconds": 13.4,
+  "seconds": 13.0,
   "status": "repair failed validation: 0/4 tests pass"
  },
  "Lab-3_2810_270090": {
   "lab": "Lab-3",
   "exit": 1,
-  "seconds": 14.3,
+  "seconds": 13.8,
   "status": "repair failed validation: 0/4 tests pass"
  },
  "Lab-3_2810_270100": {
   "lab": "Lab-3",
   "exit": 1,
-  "seconds": 18.5,
+  "seconds": 17.3,
   "status": "repair failed validation: 0/4 tests pass"
  },
  "Lab-3_2810_270104": {
@@ -1374,37 +1374,37 @@
  "Lab-3_2811_270138": {
   "lab": "Lab-3",
   "exit": 1,
-  "seconds": 7.4,
+  "seconds": 7.3,
   "status": "repair failed validation: 5/6 tests pass"
  },
  "Lab-3_2811_270142": {
   "lab": "Lab-3",
   "exit": 1,
-  "seconds": 9.8,
+  "seconds": 9.5,
   "status": "repair failed validation: 0/6 tests pass"
  },
  "Lab-3_2811_270150": {
   "lab": "Lab-3",
   "exit": 1,
-  "seconds": 7.9,
+  "seconds": 7.7,
   "status": "repair failed validation: 5/6 tests pass"
  },
  "Lab-3_2811_270151": {
   "lab": "Lab-3",
   "exit": 1,
-  "seconds": 16.4,
+  "seconds": 15.9,
   "status": "repair failed validation: 4/6 tests pass"
  },
  "Lab-3_2811_270162": {
   "lab": "Lab-3",
   "exit": 1,
-  "seconds": 24.5,
+  "seconds": 25.0,
   "status": "repair failed validation: 5/6 tests pass"
  },
  "Lab-3_2811_270168": {
   "lab": "Lab-3",
   "exit": 0,
-  "seconds": 6.7,
+  "seconds": 6.5,
   "status": "all tests pass",
   "tests_diff_ZB": "6/6",
   "differential": "40/40",
@@ -1414,13 +1414,13 @@
  "Lab-3_2811_270194": {
   "lab": "Lab-3",
   "exit": 1,
-  "seconds": 19.8,
+  "seconds": 19.4,
   "status": "repair failed validation: 4/6 tests pass"
  },
  "Lab-3_2811_270201": {
   "lab": "Lab-3",
   "exit": 0,
-  "seconds": 7.9,
+  "seconds": 7.5,
   "status": "all tests pass",
   "tests_diff_ZB": "6/6",
   "differential": "40/40",
@@ -1430,67 +1430,67 @@
  "Lab-3_2811_270211": {
   "lab": "Lab-3",
   "exit": 1,
-  "seconds": 20.4,
+  "seconds": 19.9,
   "status": "repair failed validation: 2/6 tests pass"
  },
  "Lab-3_2811_270220": {
   "lab": "Lab-3",
   "exit": 1,
-  "seconds": 10.5,
+  "seconds": 9.8,
   "status": "repair failed validation: 5/6 tests pass"
  },
  "Lab-3_2811_270227": {
   "lab": "Lab-3",
   "exit": 1,
-  "seconds": 9.2,
+  "seconds": 9.0,
   "status": "repair failed validation: 0/6 tests pass"
  },
  "Lab-3_2812_270272": {
   "lab": "Lab-3",
   "exit": 1,
-  "seconds": 2.4,
+  "seconds": 2.6,
   "status": "repair failed validation: 2/7 tests pass"
  },
  "Lab-3_2812_270276": {
   "lab": "Lab-3",
   "exit": 1,
-  "seconds": 1.2,
+  "seconds": 1.3,
   "status": "repair failed validation: 5/7 tests pass"
  },
  "Lab-3_2812_270277": {
   "lab": "Lab-3",
   "exit": 1,
-  "seconds": 1.6,
+  "seconds": 1.5,
   "status": "repair failed validation: 5/7 tests pass"
  },
  "Lab-3_2812_270280": {
   "lab": "Lab-3",
   "exit": 1,
-  "seconds": 1.3,
+  "seconds": 1.4,
   "status": "repair failed validation: 2/7 tests pass"
  },
  "Lab-3_2812_270283": {
   "lab": "Lab-3",
   "exit": 1,
-  "seconds": 1.4,
+  "seconds": 1.6,
   "status": "repair failed validation: 2/7 tests pass"
  },
  "Lab-3_2812_270285": {
   "lab": "Lab-3",
   "exit": 1,
-  "seconds": 4.0,
+  "seconds": 3.9,
   "status": "repair failed validation: 0/7 tests pass"
  },
  "Lab-3_2812_270293": {
   "lab": "Lab-3",
   "exit": 1,
-  "seconds": 4.1,
+  "seconds": 3.9,
   "status": "repair failed validation: 0/7 tests pass"
  },
  "Lab-3_2812_270294": {
   "lab": "Lab-3",
   "exit": 1,
-  "seconds": 4.4,
+  "seconds": 4.3,
   "status": "repair failed validation: 0/7 tests pass"
  },
  "Lab-3_2812_270296": {
@@ -1502,7 +1502,7 @@
  "Lab-3_2812_270297": {
   "lab": "Lab-3",
   "exit": 0,
-  "seconds": 1.5,
+  "seconds": 1.4,
   "status": "all tests pass",
   "tests_diff_ZB": "7/7",
   "differential": "37/37",
@@ -1518,25 +1518,25 @@
  "Lab-3_2812_270305": {
   "lab": "Lab-3",
   "exit": 1,
-  "seconds": 1.5,
+  "seconds": 1.7,
   "status": "repair failed validation: 4/7 tests pass"
  },
  "Lab-3_2812_270310": {
   "lab": "Lab-3",
   "exit": 1,
-  "seconds": 4.4,
+  "seconds": 4.0,
   "status": "repair failed validation: 0/7 tests pass"
  },
  "Lab-3_2812_270324": {
   "lab": "Lab-3",
   "exit": 1,
-  "seconds": 3.8,
+  "seconds": 3.9,
   "status": "repair failed validation: 0/7 tests pass"
  },
  "Lab-3_2812_270327": {
   "lab": "Lab-3",
   "exit": 1,
-  "seconds": 8.0,
+  "seconds": 8.2,
   "status": "repair failed validation: 0/7 tests pass"
  },
  "Lab-3_2812_270330": {
@@ -1548,25 +1548,25 @@
  "Lab-3_2812_270334": {
   "lab": "Lab-3",
   "exit": 1,
-  "seconds": 17.5,
+  "seconds": 18.5,
   "status": "repair failed validation: 0/7 tests pass"
  },
  "Lab-3_2812_270349": {
   "lab": "Lab-3",
   "exit": 1,
-  "seconds": 3.2,
+  "seconds": 3.3,
   "status": "repair failed validation: 0/7 tests pass"
  },
  "Lab-3_2812_270357": {
   "lab": "Lab-3",
   "exit": 1,
-  "seconds": 2.0,
+  "seconds": 2.2,
   "status": "repair failed validation: 2/7 tests pass"
  },
  "Lab-3_2813_270391": {
   "lab": "Lab-3",
   "exit": 0,
-  "seconds": 3.8,
+  "seconds": 3.9,
   "status": "all tests pass",
   "tests_diff_ZB": "6/6",
   "differential": "40/40",
@@ -1576,13 +1576,13 @@
  "Lab-3_2813_270393": {
   "lab": "Lab-3",
   "exit": 1,
-  "seconds": 8.3,
+  "seconds": 9.1,
   "status": "repair failed validation: 5/6 tests pass"
  },
  "Lab-3_2813_270399": {
   "lab": "Lab-3",
   "exit": 0,
-  "seconds": 3.5,
+  "seconds": 4.2,
   "status": "all tests pass",
   "tests_diff_ZB": "6/6",
   "differential": "40/40",
@@ -1592,25 +1592,25 @@
  "Lab-3_2813_270401": {
   "lab": "Lab-3",
   "exit": 1,
-  "seconds": 23.3,
+  "seconds": 22.7,
   "status": "repair failed validation: 4/6 tests pass"
  },
  "Lab-3_2813_270404": {
   "lab": "Lab-3",
   "exit": 1,
-  "seconds": 21.6,
+  "seconds": 20.7,
   "status": "repair failed validation: 1/6 tests pass"
  },
  "Lab-3_2813_270406": {
   "lab": "Lab-3",
   "exit": 1,
-  "seconds": 15.9,
+  "seconds": 16.7,
   "status": "repair failed validation: 0/6 tests pass"
  },
  "Lab-3_2813_270423": {
   "lab": "Lab-3",
   "exit": 0,
-  "seconds": 20.3,
+  "seconds": 20.9,
   "status": "all tests pass",
   "tests_diff_ZB": "6/6",
   "differential": "32/40",
@@ -1620,7 +1620,7 @@
  "Lab-3_2813_270425": {
   "lab": "Lab-3",
   "exit": 0,
-  "seconds": 19.5,
+  "seconds": 19.2,
   "status": "all tests pass",
   "tests_diff_ZB": "6/6",
   "differential": "32/40",
@@ -1630,7 +1630,7 @@
  "Lab-3_2813_270444": {
   "lab": "Lab-3",
   "exit": 0,
-  "seconds": 17.7,
+  "seconds": 18.1,
   "status": "all tests pass",
   "tests_diff_ZB": "6/6",
   "differential": "31/40",
@@ -1640,55 +1640,55 @@
  "Lab-3_2813_270454": {
   "lab": "Lab-3",
   "exit": 1,
-  "seconds": 24.8,
+  "seconds": 25.2,
   "status": "repair failed validation: 5/6 tests pass"
  },
  "Lab-3_2813_270456": {
   "lab": "Lab-3",
   "exit": 1,
-  "seconds": 18.2,
+  "seconds": 18.8,
   "status": "repair failed validation: 4/6 tests pass"
  },
  "Lab-3_2813_270463": {
   "lab": "Lab-3",
   "exit": 1,
-  "seconds": 16.8,
+  "seconds": 19.5,
   "status": "repair failed validation: 2/6 tests pass"
  },
  "Lab-3_2813_270465": {
   "lab": "Lab-3",
   "exit": 1,
-  "seconds": 15.0,
+  "seconds": 16.6,
   "status": "repair failed validation: 2/6 tests pass"
  },
  "Lab-3_2813_270466": {
   "lab": "Lab-3",
   "exit": 1,
-  "seconds": 19.2,
+  "seconds": 21.7,
   "status": "repair failed validation: 5/6 tests pass"
  },
  "Lab-3_2813_270468": {
   "lab": "Lab-3",
   "exit": 1,
-  "seconds": 15.5,
+  "seconds": 17.3,
   "status": "repair failed validation: 2/6 tests pass"
  },
  "Lab-3_2813_270469": {
   "lab": "Lab-3",
   "exit": 1,
-  "seconds": 26.8,
+  "seconds": 29.4,
   "status": "repair failed validation: 4/6 tests pass"
  },
  "Lab-3_2813_270483": {
   "lab": "Lab-3",
   "exit": 1,
-  "seconds": 4.7,
+  "seconds": 5.3,
   "status": "repair failed validation: 0/6 tests pass"
  },
  "Lab-4_2824_271034": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 1.2,
+  "seconds": 1.4,
   "status": "repair failed validation: 6/8 tests pass"
  },
  "Lab-4_2824_271039": {
@@ -1700,157 +1700,157 @@
  "Lab-4_2824_271043": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 8.2,
+  "seconds": 9.1,
   "status": "repair failed validation: 5/8 tests pass"
  },
  "Lab-4_2824_271056": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 15.8,
+  "seconds": 17.9,
   "status": "repair failed validation: 3/8 tests pass"
  },
  "Lab-4_2824_271080": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 12.0,
+  "seconds": 14.1,
   "status": "repair failed validation: 5/8 tests pass"
  },
  "Lab-4_2824_271081": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 5.3,
+  "seconds": 6.5,
   "status": "repair failed validation: 5/8 tests pass"
  },
  "Lab-4_2824_271083": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 2.6,
+  "seconds": 3.0,
   "status": "repair failed validation: 6/8 tests pass"
  },
  "Lab-4_2824_271084": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 7.5,
+  "seconds": 9.4,
   "status": "repair failed validation: 6/8 tests pass"
  },
  "Lab-4_2824_271090": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 13.4,
+  "seconds": 16.7,
   "status": "repair failed validation: 5/8 tests pass"
  },
  "Lab-4_2824_271093": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 3.8,
+  "seconds": 4.4,
   "status": "repair failed validation: 6/8 tests pass"
  },
  "Lab-4_2824_271095": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 1.3,
+  "seconds": 1.4,
   "status": "repair failed validation: 5/8 tests pass"
  },
  "Lab-4_2824_271100": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 6.7,
+  "seconds": 8.1,
   "status": "repair failed validation: 5/8 tests pass"
  },
  "Lab-4_2824_271106": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 3.1,
+  "seconds": 3.9,
   "status": "repair failed validation: 6/8 tests pass"
  },
  "Lab-4_2824_271116": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 13.5,
+  "seconds": 14.6,
   "status": "repair failed validation: 5/8 tests pass"
  },
  "Lab-4_2825_271150": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 13.5,
+  "seconds": 16.5,
   "status": "repair failed validation: 0/7 tests pass"
  },
  "Lab-4_2825_271152": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 15.3,
+  "seconds": 19.0,
   "status": "repair failed validation: 5/7 tests pass"
  },
  "Lab-4_2825_271154": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 23.0,
+  "seconds": 26.2,
   "status": "repair failed validation: 5/7 tests pass"
  },
  "Lab-4_2825_271163": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 22.0,
+  "seconds": 23.0,
   "status": "repair failed validation: 0/7 tests pass"
  },
  "Lab-4_2825_271173": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 13.8,
+  "seconds": 13.4,
   "status": "repair failed validation: 4/7 tests pass"
  },
  "Lab-4_2825_271188": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 18.7,
+  "seconds": 21.0,
   "status": "repair failed validation: 4/7 tests pass"
  },
  "Lab-4_2825_271191": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 14.6,
+  "seconds": 15.0,
   "status": "repair failed validation: 0/7 tests pass"
  },
  "Lab-4_2825_271192": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 12.9,
+  "seconds": 13.5,
   "status": "repair failed validation: 0/7 tests pass"
  },
  "Lab-4_2825_271203": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 9.4,
+  "seconds": 9.0,
   "status": "repair failed validation: 5/7 tests pass"
  },
  "Lab-4_2825_271205": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 7.5,
+  "seconds": 8.0,
   "status": "repair failed validation: 5/7 tests pass"
  },
  "Lab-4_2825_271206": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 11.9,
+  "seconds": 12.9,
   "status": "repair failed validation: 0/7 tests pass"
  },
  "Lab-4_2825_271209": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 19.6,
+  "seconds": 21.1,
   "status": "repair failed validation: 0/7 tests pass"
  },
  "Lab-4_2825_271211": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 37.3,
+  "seconds": 39.7,
   "status": "repair failed validation: 5/7 tests pass"
  },
  "Lab-4_2825_271213": {
   "lab": "Lab-4",
   "exit": 0,
-  "seconds": 5.6,
+  "seconds": 6.7,
   "status": "all tests pass",
   "tests_diff_ZB": "7/7",
   "differential": "37/40",
@@ -1860,19 +1860,19 @@
  "Lab-4_2825_271216": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 24.3,
+  "seconds": 26.2,
   "status": "repair failed validation: 5/7 tests pass"
  },
  "Lab-4_2825_271217": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 21.0,
+  "seconds": 20.9,
   "status": "repair failed validation: 0/7 tests pass"
  },
  "Lab-4_2825_271220": {
   "lab": "Lab-4",
   "exit": 0,
-  "seconds": 6.2,
+  "seconds": 6.3,
   "status": "all tests pass",
   "tests_diff_ZB": "7/7",
   "differential": "37/40",
@@ -1882,19 +1882,19 @@
  "Lab-4_2825_271224": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 16.2,
+  "seconds": 19.6,
   "status": "repair failed validation: 0/7 tests pass"
  },
  "Lab-4_2825_271226": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 20.3,
+  "seconds": 25.4,
   "status": "repair failed validation: 0/7 tests pass"
  },
  "Lab-4_2825_271228": {
   "lab": "Lab-4",
   "exit": 0,
-  "seconds": 6.2,
+  "seconds": 8.1,
   "status": "all tests pass",
   "tests_diff_ZB": "7/7",
   "differential": "40/40",
@@ -1904,43 +1904,43 @@
  "Lab-4_2825_271239": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 14.7,
+  "seconds": 19.6,
   "status": "repair failed validation: 0/7 tests pass"
  },
  "Lab-4_2825_271241": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 12.7,
+  "seconds": 15.6,
   "status": "repair failed validation: 0/7 tests pass"
  },
  "Lab-4_2827_271276": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 13.0,
+  "seconds": 15.5,
   "status": "repair failed validation: 0/9 tests pass"
  },
  "Lab-4_2827_271281": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 21.3,
+  "seconds": 27.1,
   "status": "repair failed validation: 0/9 tests pass"
  },
  "Lab-4_2827_271291": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 11.9,
+  "seconds": 15.0,
   "status": "repair failed validation: 0/9 tests pass"
  },
  "Lab-4_2827_271299": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 19.0,
+  "seconds": 24.5,
   "status": "repair failed validation: 6/9 tests pass"
  },
  "Lab-4_2827_271306": {
   "lab": "Lab-4",
   "exit": 0,
-  "seconds": 1.0,
+  "seconds": 1.3,
   "status": "all tests pass",
   "tests_diff_ZB": "9/9",
   "differential": "40/40",
@@ -1950,103 +1950,103 @@
  "Lab-4_2827_271315": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 12.6,
+  "seconds": 15.9,
   "status": "repair failed validation: 3/9 tests pass"
  },
  "Lab-4_2827_271326": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 29.4,
+  "seconds": 35.4,
   "status": "repair failed validation: 7/9 tests pass"
  },
  "Lab-4_2827_271327": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 19.4,
+  "seconds": 23.3,
   "status": "repair failed validation: 6/9 tests pass"
  },
  "Lab-4_2827_271328": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 19.2,
+  "seconds": 22.9,
   "status": "repair failed validation: 0/9 tests pass"
  },
  "Lab-4_2827_271338": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 6.5,
+  "seconds": 8.0,
   "status": "repair failed validation: 6/9 tests pass"
  },
  "Lab-4_2827_271340": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 8.4,
+  "seconds": 10.6,
   "status": "repair failed validation: 0/9 tests pass"
  },
  "Lab-4_2827_271353": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 12.2,
+  "seconds": 15.9,
   "status": "repair failed validation: 3/9 tests pass"
  },
  "Lab-4_2827_271368": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 11.1,
+  "seconds": 12.7,
   "status": "repair failed validation: 0/9 tests pass"
  },
  "Lab-4_2828_271410": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 18.8,
+  "seconds": 21.4,
   "status": "repair failed validation: 3/7 tests pass"
  },
  "Lab-4_2828_271424": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 4.2,
+  "seconds": 5.0,
   "status": "repair failed validation: 2/7 tests pass"
  },
  "Lab-4_2828_271430": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 13.5,
+  "seconds": 16.1,
   "status": "repair failed validation: 4/7 tests pass"
  },
  "Lab-4_2828_271443": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 7.8,
+  "seconds": 9.2,
   "status": "repair failed validation: 5/7 tests pass"
  },
  "Lab-4_2828_271445": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 13.7,
+  "seconds": 16.1,
   "status": "repair failed validation: 3/7 tests pass"
  },
  "Lab-4_2828_271447": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 3.3,
+  "seconds": 3.4,
   "status": "repair failed validation: 4/7 tests pass"
  },
  "Lab-4_2828_271451": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 0.6,
+  "seconds": 0.7,
   "status": "repair failed validation: 0/7 tests pass"
  },
  "Lab-4_2828_271455": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 9.4,
+  "seconds": 10.1,
   "status": "repair failed validation: 5/7 tests pass"
  },
  "Lab-4_2828_271463": {
   "lab": "Lab-4",
   "exit": 0,
-  "seconds": 7.6,
+  "seconds": 8.1,
   "status": "all tests pass",
   "tests_diff_ZB": "7/7",
   "differential": "11/12",
@@ -2056,25 +2056,25 @@
  "Lab-4_2828_271464": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 14.1,
+  "seconds": 15.1,
   "status": "repair failed validation: 3/7 tests pass"
  },
  "Lab-4_2828_271471": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 16.6,
+  "seconds": 18.4,
   "status": "repair failed validation: 3/7 tests pass"
  },
  "Lab-4_2828_271491": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 10.3,
+  "seconds": 12.0,
   "status": "repair failed validation: 5/7 tests pass"
  },
  "Lab-4_2828_271504": {
   "lab": "Lab-4",
   "exit": 0,
-  "seconds": 6.9,
+  "seconds": 7.7,
   "status": "all tests pass",
   "tests_diff_ZB": "7/7",
   "differential": "11/12",
@@ -2084,13 +2084,13 @@
  "Lab-4_2828_271506": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 14.0,
+  "seconds": 14.3,
   "status": "repair failed validation: 2/7 tests pass"
  },
  "Lab-4_2830_271528": {
   "lab": "Lab-4",
   "exit": 0,
-  "seconds": 8.1,
+  "seconds": 8.3,
   "status": "all tests pass",
   "tests_diff_ZB": "5/5",
   "differential": "24/40",
@@ -2100,7 +2100,7 @@
  "Lab-4_2830_271532": {
   "lab": "Lab-4",
   "exit": 0,
-  "seconds": 4.3,
+  "seconds": 4.9,
   "status": "all tests pass",
   "tests_diff_ZB": "5/5",
   "differential": "36/40",
@@ -2110,19 +2110,19 @@
  "Lab-4_2830_271543": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 21.7,
+  "seconds": 24.1,
   "status": "repair failed validation: 0/5 tests pass"
  },
  "Lab-4_2830_271565": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 89.8,
+  "seconds": 97.1,
   "status": "repair failed validation: 4/5 tests pass"
  },
  "Lab-4_2830_271569": {
   "lab": "Lab-4",
   "exit": 0,
-  "seconds": 4.3,
+  "seconds": 5.4,
   "status": "all tests pass",
   "tests_diff_ZB": "5/5",
   "differential": "34/40",
@@ -2132,13 +2132,13 @@
  "Lab-4_2830_271574": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 20.4,
+  "seconds": 24.5,
   "status": "repair failed validation: 0/5 tests pass"
  },
  "Lab-4_2830_271575": {
   "lab": "Lab-4",
   "exit": 0,
-  "seconds": 36.5,
+  "seconds": 42.8,
   "status": "all tests pass",
   "tests_diff_ZB": "5/5",
   "differential": "29/40",
@@ -2148,7 +2148,7 @@
  "Lab-4_2830_271604": {
   "lab": "Lab-4",
   "exit": 0,
-  "seconds": 7.8,
+  "seconds": 9.1,
   "status": "all tests pass",
   "tests_diff_ZB": "5/5",
   "differential": "35/40",
@@ -2158,7 +2158,7 @@
  "Lab-4_2830_271605": {
   "lab": "Lab-4",
   "exit": 0,
-  "seconds": 3.9,
+  "seconds": 4.7,
   "status": "all tests pass",
   "tests_diff_ZB": "5/5",
   "differential": "25/40",
@@ -2178,7 +2178,7 @@
  "Lab-4_2830_271625": {
   "lab": "Lab-4",
   "exit": 0,
-  "seconds": 1.3,
+  "seconds": 1.6,
   "status": "all tests pass",
   "tests_diff_ZB": "5/5",
   "differential": "40/40",
@@ -2198,25 +2198,25 @@
  "Lab-4_2831_271659": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 45.9,
+  "seconds": 53.9,
   "status": "repair failed validation: 3/5 tests pass"
  },
  "Lab-4_2831_271670": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 15.4,
+  "seconds": 18.0,
   "status": "repair failed validation: 0/5 tests pass"
  },
  "Lab-4_2831_271671": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 14.1,
+  "seconds": 18.2,
   "status": "repair failed validation: 0/5 tests pass"
  },
  "Lab-4_2831_271685": {
   "lab": "Lab-4",
   "exit": 0,
-  "seconds": 4.1,
+  "seconds": 5.8,
   "status": "all tests pass",
   "tests_diff_ZB": "5/5",
   "differential": "39/39",
@@ -2226,13 +2226,13 @@
  "Lab-4_2831_271689": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 45.1,
+  "seconds": 54.3,
   "status": "repair failed validation: 0/5 tests pass"
  },
  "Lab-4_2831_271754": {
   "lab": "Lab-4",
   "exit": 0,
-  "seconds": 5.0,
+  "seconds": 5.6,
   "status": "all tests pass",
   "tests_diff_ZB": "5/5",
   "differential": "33/39",
@@ -2242,13 +2242,13 @@
  "Lab-4_2831_271757": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 14.0,
+  "seconds": 16.4,
   "status": "repair failed validation: 0/5 tests pass"
  },
  "Lab-4_2832_271793": {
   "lab": "Lab-4",
   "exit": 0,
-  "seconds": 14.8,
+  "seconds": 19.5,
   "status": "all tests pass",
   "tests_diff_ZB": "7/7",
   "differential": "34/40",
@@ -2258,7 +2258,7 @@
  "Lab-4_2832_271797": {
   "lab": "Lab-4",
   "exit": 0,
-  "seconds": 14.7,
+  "seconds": 17.2,
   "status": "all tests pass",
   "tests_diff_ZB": "7/7",
   "differential": "40/40",
@@ -2268,7 +2268,7 @@
  "Lab-4_2832_271801": {
   "lab": "Lab-4",
   "exit": 0,
-  "seconds": 14.6,
+  "seconds": 18.6,
   "status": "all tests pass",
   "tests_diff_ZB": "7/7",
   "differential": "34/40",
@@ -2278,13 +2278,13 @@
  "Lab-4_2832_271804": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 32.5,
+  "seconds": 42.3,
   "status": "repair failed validation: 6/7 tests pass"
  },
  "Lab-4_2832_271814": {
   "lab": "Lab-4",
   "exit": 0,
-  "seconds": 15.4,
+  "seconds": 20.4,
   "status": "all tests pass",
   "tests_diff_ZB": "7/7",
   "differential": "34/40",
@@ -2294,7 +2294,7 @@
  "Lab-4_2832_271815": {
   "lab": "Lab-4",
   "exit": 0,
-  "seconds": 18.7,
+  "seconds": 23.8,
   "status": "all tests pass",
   "tests_diff_ZB": "7/7",
   "differential": "34/40",
@@ -2304,19 +2304,19 @@
  "Lab-4_2832_271817": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 22.2,
+  "seconds": 27.7,
   "status": "repair failed validation: 4/7 tests pass"
  },
  "Lab-4_2832_271818": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 23.2,
+  "seconds": 30.1,
   "status": "repair failed validation: 6/7 tests pass"
  },
  "Lab-4_2832_271826": {
   "lab": "Lab-4",
   "exit": 0,
-  "seconds": 5.7,
+  "seconds": 6.7,
   "status": "all tests pass",
   "tests_diff_ZB": "7/7",
   "differential": "37/40",
@@ -2326,7 +2326,7 @@
  "Lab-4_2832_271831": {
   "lab": "Lab-4",
   "exit": 0,
-  "seconds": 18.7,
+  "seconds": 20.8,
   "status": "all tests pass",
   "tests_diff_ZB": "7/7",
   "differential": "30/40",
@@ -2336,7 +2336,7 @@
  "Lab-4_2832_271845": {
   "lab": "Lab-4",
   "exit": 0,
-  "seconds": 15.2,
+  "seconds": 17.6,
   "status": "all tests pass",
   "tests_diff_ZB": "7/7",
   "differential": "34/40",
@@ -2346,7 +2346,7 @@
  "Lab-4_2832_271851": {
   "lab": "Lab-4",
   "exit": 0,
-  "seconds": 14.6,
+  "seconds": 17.6,
   "status": "all tests pass",
   "tests_diff_ZB": "7/7",
   "differential": "34/40",
@@ -2356,19 +2356,19 @@
  "Lab-4_2832_271855": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 25.2,
+  "seconds": 29.3,
   "status": "repair failed validation: 6/7 tests pass"
  },
  "Lab-4_2832_271858": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 27.4,
+  "seconds": 27.7,
   "status": "repair failed validation: 4/7 tests pass"
  },
  "Lab-4_2832_271867": {
   "lab": "Lab-4",
   "exit": 0,
-  "seconds": 4.3,
+  "seconds": 4.9,
   "status": "all tests pass",
   "tests_diff_ZB": "7/7",
   "differential": "40/40",
@@ -2378,13 +2378,13 @@
  "Lab-4_2832_271876": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 29.9,
+  "seconds": 30.0,
   "status": "repair failed validation: 6/7 tests pass"
  },
  "Lab-4_2832_271878": {
   "lab": "Lab-4",
   "exit": 0,
-  "seconds": 20.2,
+  "seconds": 21.4,
   "status": "all tests pass",
   "tests_diff_ZB": "7/7",
   "differential": "30/40",
@@ -2394,19 +2394,19 @@
  "Lab-4_2833_271912": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 23.3,
+  "seconds": 24.0,
   "status": "repair failed validation: 0/6 tests pass"
  },
  "Lab-4_2833_271916": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 41.2,
+  "seconds": 41.4,
   "status": "repair failed validation: 4/6 tests pass"
  },
  "Lab-4_2833_271920": {
   "lab": "Lab-4",
   "exit": 0,
-  "seconds": 7.7,
+  "seconds": 7.8,
   "status": "all tests pass",
   "tests_diff_ZB": "6/6",
   "differential": "9/9",
@@ -2416,7 +2416,7 @@
  "Lab-4_2833_271922": {
   "lab": "Lab-4",
   "exit": 0,
-  "seconds": 4.4,
+  "seconds": 4.7,
   "status": "all tests pass",
   "tests_diff_ZB": "6/6",
   "differential": "9/9",
@@ -2426,25 +2426,25 @@
  "Lab-4_2833_271927": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 24.9,
+  "seconds": 25.4,
   "status": "repair failed validation: 0/6 tests pass"
  },
  "Lab-4_2833_271944": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 30.6,
+  "seconds": 31.3,
   "status": "repair failed validation: 2/6 tests pass"
  },
  "Lab-4_2833_271946": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 29.1,
+  "seconds": 30.0,
   "status": "repair failed validation: 2/6 tests pass"
  },
  "Lab-4_2833_271965": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 29.0,
+  "seconds": 29.9,
   "status": "repair failed validation: 2/6 tests pass"
  },
  "Lab-4_2833_271975": {
@@ -2460,25 +2460,25 @@
  "Lab-4_2833_271977": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 22.9,
+  "seconds": 24.6,
   "status": "repair failed validation: 2/6 tests pass"
  },
  "Lab-4_2833_271982": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 23.9,
+  "seconds": 26.0,
   "status": "repair failed validation: 2/6 tests pass"
  },
  "Lab-4_2833_271983": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 19.2,
+  "seconds": 21.1,
   "status": "repair failed validation: 1/6 tests pass"
  },
  "Lab-4_2833_271986": {
   "lab": "Lab-4",
   "exit": 0,
-  "seconds": 14.0,
+  "seconds": 13.5,
   "status": "all tests pass",
   "tests_diff_ZB": "6/6",
   "differential": "3/9",
@@ -2488,7 +2488,7 @@
  "Lab-4_2833_271987": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 31.7,
+  "seconds": 32.0,
   "status": "repair failed validation: 3/6 tests pass"
  },
  "Lab-4_2833_271989": {
@@ -2500,43 +2500,43 @@
  "Lab-4_2833_271990": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 19.2,
+  "seconds": 18.9,
   "status": "repair failed validation: 1/6 tests pass"
  },
  "Lab-4_2833_271993": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 22.4,
+  "seconds": 21.0,
   "status": "repair failed validation: 0/6 tests pass"
  },
  "Lab-4_2833_272004": {
   "lab": "Lab-4",
   "exit": 1,
-  "seconds": 38.7,
+  "seconds": 38.0,
   "status": "repair failed validation: 0/6 tests pass"
  },
  "Lab-5_2864_277497": {
   "lab": "Lab-5",
   "exit": 1,
-  "seconds": 16.6,
+  "seconds": 14.7,
   "status": "repair failed validation: 0/5 tests pass"
  },
  "Lab-5_2864_277519": {
   "lab": "Lab-5",
   "exit": 1,
-  "seconds": 7.4,
+  "seconds": 7.0,
   "status": "repair failed validation: 4/5 tests pass"
  },
  "Lab-5_2864_277524": {
   "lab": "Lab-5",
   "exit": 1,
-  "seconds": 19.0,
+  "seconds": 16.9,
   "status": "repair failed validation: 0/5 tests pass"
  },
  "Lab-5_2864_277526": {
   "lab": "Lab-5",
   "exit": 0,
-  "seconds": 4.4,
+  "seconds": 3.8,
   "status": "all tests pass",
   "tests_diff_ZB": "5/5",
   "differential": "40/40",
@@ -2546,37 +2546,37 @@
  "Lab-5_2864_277528": {
   "lab": "Lab-5",
   "exit": 1,
-  "seconds": 5.2,
+  "seconds": 5.1,
   "status": "repair failed validation: 4/5 tests pass"
  },
  "Lab-5_2864_277541": {
   "lab": "Lab-5",
   "exit": 1,
-  "seconds": 14.8,
+  "seconds": 14.3,
   "status": "repair failed validation: 4/5 tests pass"
  },
  "Lab-5_2864_277543": {
   "lab": "Lab-5",
   "exit": 1,
-  "seconds": 17.1,
+  "seconds": 16.4,
   "status": "repair failed validation: 0/5 tests pass"
  },
  "Lab-5_2864_277571": {
   "lab": "Lab-5",
   "exit": 1,
-  "seconds": 1.0,
+  "seconds": 0.9,
   "status": "repair failed validation: 0/5 tests pass"
  },
  "Lab-5_2864_277575": {
   "lab": "Lab-5",
   "exit": 1,
-  "seconds": 18.0,
+  "seconds": 16.8,
   "status": "repair failed validation: 4/5 tests pass"
  },
  "Lab-5_2864_277578": {
   "lab": "Lab-5",
   "exit": 0,
-  "seconds": 4.0,
+  "seconds": 3.9,
   "status": "all tests pass",
   "tests_diff_ZB": "5/5",
   "differential": "36/40",
@@ -2596,73 +2596,73 @@
  "Lab-5_2864_277584": {
   "lab": "Lab-5",
   "exit": 1,
-  "seconds": 12.1,
+  "seconds": 11.3,
   "status": "repair failed validation: 4/5 tests pass"
  },
  "Lab-5_2864_277585": {
   "lab": "Lab-5",
   "exit": 1,
-  "seconds": 13.5,
+  "seconds": 11.5,
   "status": "repair failed validation: 4/5 tests pass"
  },
  "Lab-5_2864_277591": {
   "lab": "Lab-5",
   "exit": 1,
-  "seconds": 19.9,
+  "seconds": 18.3,
   "status": "repair failed validation: 4/5 tests pass"
  },
  "Lab-5_2864_277594": {
   "lab": "Lab-5",
   "exit": 1,
-  "seconds": 7.3,
+  "seconds": 6.8,
   "status": "repair failed validation: 4/5 tests pass"
  },
  "Lab-5_2864_277609": {
   "lab": "Lab-5",
   "exit": 1,
-  "seconds": 7.1,
+  "seconds": 7.3,
   "status": "repair failed validation: 4/5 tests pass"
  },
  "Lab-5_2865_277637": {
   "lab": "Lab-5",
   "exit": 1,
-  "seconds": 101.3,
+  "seconds": 96.3,
   "status": "repair failed validation: 0/5 tests pass"
  },
  "Lab-5_2865_277671": {
   "lab": "Lab-5",
   "exit": 1,
-  "seconds": 0.9,
+  "seconds": 0.8,
   "status": "repair failed validation: 4/5 tests pass"
  },
  "Lab-5_2865_277680": {
   "lab": "Lab-5",
   "exit": 1,
-  "seconds": 12.4,
+  "seconds": 10.6,
   "status": "repair failed validation: 1/5 tests pass"
  },
  "Lab-5_2865_277685": {
   "lab": "Lab-5",
   "exit": 1,
-  "seconds": 11.4,
+  "seconds": 10.4,
   "status": "repair failed validation: 1/5 tests pass"
  },
  "Lab-5_2865_277692": {
   "lab": "Lab-5",
   "exit": 1,
-  "seconds": 3.4,
+  "seconds": 3.3,
   "status": "repair failed validation: 1/5 tests pass"
  },
  "Lab-5_2865_277699": {
   "lab": "Lab-5",
   "exit": 1,
-  "seconds": 3.4,
+  "seconds": 3.5,
   "status": "repair failed validation: 1/5 tests pass"
  },
  "Lab-5_2865_277711": {
   "lab": "Lab-5",
   "exit": 1,
-  "seconds": 65.2,
+  "seconds": 60.8,
   "status": "repair failed validation: 1/5 tests pass"
  },
  "Lab-5_2865_277714": {
@@ -2674,7 +2674,7 @@
  "Lab-5_2866_277755": {
   "lab": "Lab-5",
   "exit": 0,
-  "seconds": 25.1,
+  "seconds": 24.9,
   "status": "all tests pass",
   "tests_diff_ZB": "9/9",
   "differential": "31/40",
@@ -2684,13 +2684,13 @@
  "Lab-5_2866_277780": {
   "lab": "Lab-5",
   "exit": 1,
-  "seconds": 20.4,
+  "seconds": 19.4,
   "status": "repair failed validation: 0/9 tests pass"
  },
  "Lab-5_2866_277796": {
   "lab": "Lab-5",
   "exit": 1,
-  "seconds": 158.1,
+  "seconds": 156.6,
   "status": "repair failed validation: 0/9 tests pass"
  },
  "Lab-5_2866_277798": {
@@ -2702,7 +2702,7 @@
  "Lab-5_2866_277802": {
   "lab": "Lab-5",
   "exit": 0,
-  "seconds": 4.8,
+  "seconds": 5.2,
   "status": "all tests pass",
   "tests_diff_ZB": "9/9",
   "differential": "40/40",
@@ -2712,37 +2712,37 @@
  "Lab-5_2866_277808": {
   "lab": "Lab-5",
   "exit": 1,
-  "seconds": 12.6,
+  "seconds": 13.0,
   "status": "repair failed validation: 7/9 tests pass"
  },
  "Lab-5_2866_277819": {
   "lab": "Lab-5",
   "exit": 1,
-  "seconds": 29.0,
+  "seconds": 32.0,
   "status": "repair failed validation: 7/9 tests pass"
  },
  "Lab-5_2866_277827": {
   "lab": "Lab-5",
   "exit": 1,
-  "seconds": 19.1,
+  "seconds": 20.8,
   "status": "repair failed validation: 7/9 tests pass"
  },
  "Lab-5_2866_277849": {
   "lab": "Lab-5",
   "exit": 1,
-  "seconds": 32.1,
+  "seconds": 37.4,
   "status": "repair failed validation: 5/9 tests pass"
  },
  "Lab-5_2866_277860": {
   "lab": "Lab-5",
   "exit": 1,
-  "seconds": 9.0,
+  "seconds": 10.4,
   "status": "repair failed validation: 5/9 tests pass"
  },
  "Lab-5_2866_277861": {
   "lab": "Lab-5",
   "exit": 0,
-  "seconds": 4.8,
+  "seconds": 5.8,
   "status": "all tests pass",
   "tests_diff_ZB": "9/9",
   "differential": "40/40",
@@ -2752,13 +2752,13 @@
  "Lab-5_2867_277912": {
   "lab": "Lab-5",
   "exit": 1,
-  "seconds": 4.6,
+  "seconds": 6.1,
   "status": "repair failed validation: 1/6 tests pass"
  },
  "Lab-5_2867_277924": {
   "lab": "Lab-5",
   "exit": 0,
-  "seconds": 3.5,
+  "seconds": 4.3,
   "status": "all tests pass",
   "tests_diff_ZB": "6/6",
   "differential": "20/20",
@@ -2768,7 +2768,7 @@
  "Lab-5_2867_277943": {
   "lab": "Lab-5",
   "exit": 0,
-  "seconds": 3.2,
+  "seconds": 4.0,
   "status": "all tests pass",
   "tests_diff_ZB": "6/6",
   "differential": "20/20",
@@ -2778,7 +2778,7 @@
  "Lab-5_2867_277945": {
   "lab": "Lab-5",
   "exit": 0,
-  "seconds": 4.1,
+  "seconds": 4.6,
   "status": "all tests pass",
   "tests_diff_ZB": "6/6",
   "differential": "20/20",
@@ -2788,7 +2788,7 @@
  "Lab-5_2867_277950": {
   "lab": "Lab-5",
   "exit": 0,
-  "seconds": 4.5,
+  "seconds": 5.5,
   "status": "all tests pass",
   "tests_diff_ZB": "6/6",
   "differential": "20/20",
@@ -2798,13 +2798,13 @@
  "Lab-5_2867_277962": {
   "lab": "Lab-5",
   "exit": 1,
-  "seconds": 6.8,
+  "seconds": 7.8,
   "status": "repair failed validation: 2/6 tests pass"
  },
  "Lab-5_2867_277966": {
   "lab": "Lab-5",
   "exit": 0,
-  "seconds": 0.5,
+  "seconds": 0.6,
   "status": "all tests pass",
   "tests_diff_ZB": "6/6",
   "differential": "20/20",
@@ -2814,7 +2814,7 @@
  "Lab-5_2868_278023": {
   "lab": "Lab-5",
   "exit": 0,
-  "seconds": 29.7,
+  "seconds": 30.5,
   "status": "all tests pass",
   "tests_diff_ZB": "6/6",
   "differential": "23/40",
@@ -2824,7 +2824,7 @@
  "Lab-5_2868_278042": {
   "lab": "Lab-5",
   "exit": 0,
-  "seconds": 7.1,
+  "seconds": 7.4,
   "status": "all tests pass",
   "tests_diff_ZB": "6/6",
   "differential": "26/40",
@@ -2834,7 +2834,7 @@
  "Lab-5_2868_278050": {
   "lab": "Lab-5",
   "exit": 0,
-  "seconds": 5.0,
+  "seconds": 5.2,
   "status": "all tests pass",
   "tests_diff_ZB": "6/6",
   "differential": "40/40",
@@ -2844,7 +2844,7 @@
  "Lab-5_2868_278051": {
   "lab": "Lab-5",
   "exit": 1,
-  "seconds": 14.7,
+  "seconds": 15.8,
   "status": "repair failed validation: 0/6 tests pass"
  },
  "Lab-5_2868_278052": {
@@ -2856,7 +2856,7 @@
  "Lab-5_2868_278098": {
   "lab": "Lab-5",
   "exit": 0,
-  "seconds": 10.9,
+  "seconds": 11.8,
   "status": "all tests pass",
   "tests_diff_ZB": "6/6",
   "differential": "40/40",
@@ -2866,7 +2866,7 @@
  "Lab-5_2868_278102": {
   "lab": "Lab-5",
   "exit": 0,
-  "seconds": 5.1,
+  "seconds": 5.5,
   "status": "all tests pass",
   "tests_diff_ZB": "6/6",
   "differential": "34/40",
@@ -2876,43 +2876,43 @@
  "Lab-5_2869_278146": {
   "lab": "Lab-5",
   "exit": 1,
-  "seconds": 21.7,
+  "seconds": 22.7,
   "status": "repair failed validation: 2/6 tests pass"
  },
  "Lab-5_2869_278197": {
   "lab": "Lab-5",
   "exit": 1,
-  "seconds": 0.6,
+  "seconds": 0.7,
   "status": "repair failed validation: 0/6 tests pass"
  },
  "Lab-5_2869_278216": {
   "lab": "Lab-5",
   "exit": 1,
-  "seconds": 17.4,
+  "seconds": 17.7,
   "status": "repair failed validation: 1/6 tests pass"
  },
  "Lab-5_2869_278223": {
   "lab": "Lab-5",
   "exit": 1,
-  "seconds": 37.6,
+  "seconds": 36.6,
   "status": "repair failed validation: 1/6 tests pass"
  },
  "Lab-5_2869_278232": {
   "lab": "Lab-5",
   "exit": 1,
-  "seconds": 21.9,
+  "seconds": 21.7,
   "status": "repair failed validation: 1/6 tests pass"
  },
  "Lab-5_2869_278243": {
   "lab": "Lab-5",
   "exit": 1,
-  "seconds": 8.3,
+  "seconds": 8.2,
   "status": "repair failed validation: 1/6 tests pass"
  },
  "Lab-5_2870_278270": {
   "lab": "Lab-5",
   "exit": 0,
-  "seconds": 4.2,
+  "seconds": 3.8,
   "status": "all tests pass",
   "tests_diff_ZB": "7/7",
   "differential": "39/40",
@@ -2922,13 +2922,13 @@
  "Lab-5_2870_278271": {
   "lab": "Lab-5",
   "exit": 1,
-  "seconds": 5.5,
+  "seconds": 5.4,
   "status": "repair failed validation: 6/7 tests pass"
  },
  "Lab-5_2870_278274": {
   "lab": "Lab-5",
   "exit": 0,
-  "seconds": 5.9,
+  "seconds": 5.4,
   "status": "all tests pass",
   "tests_diff_ZB": "7/7",
   "differential": "39/40",
@@ -2938,7 +2938,7 @@
  "Lab-5_2870_278279": {
   "lab": "Lab-5",
   "exit": 0,
-  "seconds": 4.2,
+  "seconds": 4.1,
   "status": "all tests pass",
   "tests_diff_ZB": "7/7",
   "differential": "40/40",
@@ -2948,7 +2948,7 @@
  "Lab-5_2870_278288": {
   "lab": "Lab-5",
   "exit": 1,
-  "seconds": 17.3,
+  "seconds": 17.7,
   "status": "repair failed validation: 2/7 tests pass"
  },
  "Lab-5_2870_278290": {
@@ -2960,13 +2960,13 @@
  "Lab-5_2870_278298": {
   "lab": "Lab-5",
   "exit": 1,
-  "seconds": 5.1,
+  "seconds": 5.3,
   "status": "repair failed validation: 5/7 tests pass"
  },
  "Lab-5_2870_278304": {
   "lab": "Lab-5",
   "exit": 0,
-  "seconds": 16.5,
+  "seconds": 16.7,
   "status": "all tests pass",
   "tests_diff_ZB": "7/7",
   "differential": "39/40",
@@ -2976,25 +2976,25 @@
  "Lab-5_2870_278321": {
   "lab": "Lab-5",
   "exit": 1,
-  "seconds": 26.2,
+  "seconds": 26.8,
   "status": "repair failed validation: 5/7 tests pass"
  },
  "Lab-5_2870_278324": {
   "lab": "Lab-5",
   "exit": 1,
-  "seconds": 21.3,
+  "seconds": 21.6,
   "status": "repair failed validation: 6/7 tests pass"
  },
  "Lab-5_2870_278331": {
   "lab": "Lab-5",
   "exit": 1,
-  "seconds": 16.2,
+  "seconds": 15.9,
   "status": "repair failed validation: 6/7 tests pass"
  },
  "Lab-5_2870_278343": {
   "lab": "Lab-5",
   "exit": 0,
-  "seconds": 8.2,
+  "seconds": 8.0,
   "status": "all tests pass",
   "tests_diff_ZB": "7/7",
   "differential": "40/40",
@@ -3004,7 +3004,7 @@
  "Lab-5_2870_278351": {
   "lab": "Lab-5",
   "exit": 0,
-  "seconds": 6.3,
+  "seconds": 6.0,
   "status": "all tests pass",
   "tests_diff_ZB": "7/7",
   "differential": "39/40",
@@ -3014,13 +3014,13 @@
  "Lab-5_2871_278396": {
   "lab": "Lab-5",
   "exit": 1,
-  "seconds": 7.6,
+  "seconds": 7.1,
   "status": "repair failed validation: 2/7 tests pass"
  },
  "Lab-5_2871_278398": {
   "lab": "Lab-5",
   "exit": 0,
-  "seconds": 6.0,
+  "seconds": 5.9,
   "status": "all tests pass",
   "tests_diff_ZB": "7/7",
   "differential": "40/40",
@@ -3030,19 +3030,19 @@
  "Lab-5_2871_278415": {
   "lab": "Lab-5",
   "exit": 1,
-  "seconds": 0.7,
+  "seconds": 0.6,
   "status": "repair failed validation: 0/7 tests pass"
  },
  "Lab-5_2871_278417": {
   "lab": "Lab-5",
   "exit": 1,
-  "seconds": 14.4,
+  "seconds": 14.3,
   "status": "repair failed validation: 0/7 tests pass"
  },
  "Lab-5_2871_278419": {
   "lab": "Lab-5",
   "exit": 0,
-  "seconds": 1.6,
+  "seconds": 1.5,
   "status": "all tests pass",
   "tests_diff_ZB": "7/7",
   "differential": "32/40",
@@ -3052,13 +3052,13 @@
  "Lab-5_2871_278446": {
   "lab": "Lab-5",
   "exit": 1,
-  "seconds": 19.7,
+  "seconds": 20.3,
   "status": "repair failed validation: 2/7 tests pass"
  },
  "Lab-5_2871_278451": {
   "lab": "Lab-5",
   "exit": 1,
-  "seconds": 32.6,
+  "seconds": 32.1,
   "status": "repair failed validation: 0/7 tests pass"
  },
  "Lab-5_2871_278454": {
@@ -3074,7 +3074,7 @@
  "Lab-5_2871_278457": {
   "lab": "Lab-5",
   "exit": 1,
-  "seconds": 25.3,
+  "seconds": 26.8,
   "status": "repair failed validation: 1/7 tests pass"
  },
  "Lab-5_2871_278458": {
@@ -3086,7 +3086,7 @@
  "Lab-5_2871_278461": {
   "lab": "Lab-5",
   "exit": 0,
-  "seconds": 5.7,
+  "seconds": 5.9,
   "status": "all tests pass",
   "tests_diff_ZB": "7/7",
   "differential": "36/40",
@@ -3096,13 +3096,13 @@
  "Lab-5_2871_278486": {
   "lab": "Lab-5",
   "exit": 1,
-  "seconds": 15.0,
+  "seconds": 15.7,
   "status": "repair failed validation: 1/7 tests pass"
  },
  "Lab-5_2871_278494": {
   "lab": "Lab-5",
   "exit": 0,
-  "seconds": 2.9,
+  "seconds": 3.0,
   "status": "all tests pass",
   "tests_diff_ZB": "7/7",
   "differential": "38/40",
@@ -3112,13 +3112,13 @@
  "Lab-5_2871_278496": {
   "lab": "Lab-5",
   "exit": 1,
-  "seconds": 24.6,
+  "seconds": 27.3,
   "status": "repair failed validation: 1/7 tests pass"
  },
  "Lab-6_2932_279945": {
   "lab": "Lab-6",
   "exit": 0,
-  "seconds": 21.4,
+  "seconds": 22.8,
   "status": "all tests pass",
   "tests_diff_ZB": "7/7",
   "differential": "38/40",
@@ -3128,7 +3128,7 @@
  "Lab-6_2932_279950": {
   "lab": "Lab-6",
   "exit": 0,
-  "seconds": 23.0,
+  "seconds": 25.3,
   "status": "all tests pass",
   "tests_diff_ZB": "3/7",
   "differential": "21/21",
@@ -3138,19 +3138,19 @@
  "Lab-6_2932_279952": {
   "lab": "Lab-6",
   "exit": 1,
-  "seconds": 22.0,
+  "seconds": 23.8,
   "status": "repair failed validation: 1/7 tests pass"
  },
  "Lab-6_2932_279969": {
   "lab": "Lab-6",
   "exit": 1,
-  "seconds": 23.0,
+  "seconds": 22.8,
   "status": "repair failed validation: 3/7 tests pass"
  },
  "Lab-6_2932_279986": {
   "lab": "Lab-6",
   "exit": 0,
-  "seconds": 3.6,
+  "seconds": 3.9,
   "status": "all tests pass",
   "tests_diff_ZB": "0/7",
   "differential": "0/0",
@@ -3160,7 +3160,7 @@
  "Lab-6_2932_279991": {
   "lab": "Lab-6",
   "exit": 0,
-  "seconds": 4.8,
+  "seconds": 5.5,
   "status": "all tests pass",
   "tests_diff_ZB": "7/7",
   "differential": "40/40",
@@ -3170,19 +3170,19 @@
  "Lab-6_2932_279994": {
   "lab": "Lab-6",
   "exit": 1,
-  "seconds": 23.7,
+  "seconds": 23.3,
   "status": "repair failed validation: 0/7 tests pass"
  },
  "Lab-6_2932_280004": {
   "lab": "Lab-6",
   "exit": 1,
-  "seconds": 27.8,
+  "seconds": 28.8,
   "status": "repair failed validation: 3/7 tests pass"
  },
  "Lab-6_2932_280010": {
   "lab": "Lab-6",
   "exit": 0,
-  "seconds": 34.8,
+  "seconds": 38.0,
   "status": "all tests pass",
   "tests_diff_ZB": "3/7",
   "differential": "21/21",
@@ -3192,19 +3192,19 @@
  "Lab-6_2932_280011": {
   "lab": "Lab-6",
   "exit": 1,
-  "seconds": 21.7,
+  "seconds": 22.7,
   "status": "repair failed validation: 1/7 tests pass"
  },
  "Lab-6_2932_280017": {
   "lab": "Lab-6",
   "exit": 1,
-  "seconds": 25.9,
+  "seconds": 27.3,
   "status": "repair failed validation: 2/7 tests pass"
  },
  "Lab-6_2932_280020": {
   "lab": "Lab-6",
   "exit": 0,
-  "seconds": 4.5,
+  "seconds": 4.9,
   "status": "all tests pass",
   "tests_diff_ZB": "7/7",
   "differential": "39/39",
@@ -3214,7 +3214,7 @@
  "Lab-6_2932_280035": {
   "lab": "Lab-6",
   "exit": 0,
-  "seconds": 6.2,
+  "seconds": 6.8,
   "status": "all tests pass",
   "tests_diff_ZB": "3/7",
   "differential": "21/21",
@@ -3224,19 +3224,19 @@
  "Lab-6_2933_280079": {
   "lab": "Lab-6",
   "exit": 1,
-  "seconds": 23.3,
+  "seconds": 27.8,
   "status": "repair failed validation: 2/5 tests pass"
  },
  "Lab-6_2933_280102": {
   "lab": "Lab-6",
   "exit": 1,
-  "seconds": 21.8,
+  "seconds": 25.7,
   "status": "repair failed validation: 0/5 tests pass"
  },
  "Lab-6_2933_280113": {
   "lab": "Lab-6",
   "exit": 0,
-  "seconds": 6.0,
+  "seconds": 6.9,
   "status": "all tests pass",
   "tests_diff_ZB": "5/5",
   "differential": "37/40",
@@ -3246,7 +3246,7 @@
  "Lab-6_2933_280127": {
   "lab": "Lab-6",
   "exit": 0,
-  "seconds": 5.3,
+  "seconds": 6.7,
   "status": "all tests pass",
   "tests_diff_ZB": "5/5",
   "differential": "40/40",
@@ -3256,7 +3256,7 @@
  "Lab-6_2933_280141": {
   "lab": "Lab-6",
   "exit": 0,
-  "seconds": 5.7,
+  "seconds": 7.6,
   "status": "all tests pass",
   "tests_diff_ZB": "5/5",
   "differential": "40/40",
@@ -3266,61 +3266,61 @@
  "Lab-6_2934_280188": {
   "lab": "Lab-6",
   "exit": 1,
-  "seconds": 24.7,
+  "seconds": 30.2,
   "status": "repair failed validation: 2/5 tests pass"
  },
  "Lab-6_2934_280208": {
   "lab": "Lab-6",
   "exit": 1,
-  "seconds": 28.7,
+  "seconds": 36.9,
   "status": "repair failed validation: 0/5 tests pass"
  },
  "Lab-6_2934_280215": {
   "lab": "Lab-6",
   "exit": 1,
-  "seconds": 32.5,
+  "seconds": 41.2,
   "status": "repair failed validation: 0/5 tests pass"
  },
  "Lab-6_2934_280223": {
   "lab": "Lab-6",
   "exit": 1,
-  "seconds": 24.2,
+  "seconds": 29.7,
   "status": "repair failed validation: 0/5 tests pass"
  },
  "Lab-6_2934_280226": {
   "lab": "Lab-6",
   "exit": 1,
-  "seconds": 30.5,
+  "seconds": 41.1,
   "status": "repair failed validation: 0/5 tests pass"
  },
  "Lab-6_2934_280231": {
   "lab": "Lab-6",
   "exit": 1,
-  "seconds": 43.4,
+  "seconds": 53.0,
   "status": "repair failed validation: 0/5 tests pass"
  },
  "Lab-6_2934_280235": {
   "lab": "Lab-6",
   "exit": 1,
-  "seconds": 74.1,
+  "seconds": 78.6,
   "status": "repair failed validation: 0/5 tests pass"
  },
  "Lab-6_2934_280238": {
   "lab": "Lab-6",
   "exit": 1,
-  "seconds": 30.3,
+  "seconds": 31.1,
   "status": "repair failed validation: 0/5 tests pass"
  },
  "Lab-6_2934_280259": {
   "lab": "Lab-6",
   "exit": 1,
-  "seconds": 77.3,
+  "seconds": 80.0,
   "status": "repair failed validation: 0/5 tests pass"
  },
  "Lab-6_2934_280288": {
   "lab": "Lab-6",
   "exit": 0,
-  "seconds": 4.1,
+  "seconds": 4.7,
   "status": "all tests pass",
   "tests_diff_ZB": "5/5",
   "differential": "40/40",
@@ -3330,19 +3330,19 @@
  "Lab-6_2935_280333": {
   "lab": "Lab-6",
   "exit": 1,
-  "seconds": 28.0,
+  "seconds": 29.6,
   "status": "repair failed validation: 0/4 tests pass"
  },
  "Lab-6_2935_280334": {
   "lab": "Lab-6",
   "exit": 1,
-  "seconds": 43.9,
+  "seconds": 48.0,
   "status": "repair failed validation: 0/4 tests pass"
  },
  "Lab-6_2935_280339": {
   "lab": "Lab-6",
   "exit": 1,
-  "seconds": 24.1,
+  "seconds": 24.6,
   "status": "repair failed validation: 0/4 tests pass"
  },
  "Lab-6_2935_280354": {
@@ -3358,55 +3358,55 @@
  "Lab-6_2935_280356": {
   "lab": "Lab-6",
   "exit": 1,
-  "seconds": 40.8,
+  "seconds": 42.5,
   "status": "repair failed validation: 2/4 tests pass"
  },
  "Lab-6_2935_280399": {
   "lab": "Lab-6",
   "exit": 1,
-  "seconds": 28.2,
+  "seconds": 28.5,
   "status": "repair failed validation: 1/4 tests pass"
  },
  "Lab-6_2935_280415": {
   "lab": "Lab-6",
   "exit": 1,
-  "seconds": 39.9,
+  "seconds": 42.6,
   "status": "repair failed validation: 0/4 tests pass"
  },
  "Lab-6_2936_280455": {
   "lab": "Lab-6",
   "exit": 1,
-  "seconds": 13.7,
+  "seconds": 15.5,
   "status": "repair failed validation: 2/5 tests pass"
  },
  "Lab-6_2936_280478": {
   "lab": "Lab-6",
   "exit": 1,
-  "seconds": 22.3,
+  "seconds": 26.4,
   "status": "repair failed validation: 0/5 tests pass"
  },
  "Lab-6_2936_280482": {
   "lab": "Lab-6",
   "exit": 1,
-  "seconds": 18.2,
+  "seconds": 19.4,
   "status": "repair failed validation: 0/5 tests pass"
  },
  "Lab-6_2936_280484": {
   "lab": "Lab-6",
   "exit": 1,
-  "seconds": 24.4,
+  "seconds": 25.8,
   "status": "repair failed validation: 2/5 tests pass"
  },
  "Lab-6_2936_280501": {
   "lab": "Lab-6",
   "exit": 1,
-  "seconds": 9.0,
+  "seconds": 9.6,
   "status": "repair failed validation: 4/5 tests pass"
  },
  "Lab-6_2936_280511": {
   "lab": "Lab-6",
   "exit": 0,
-  "seconds": 6.0,
+  "seconds": 6.3,
   "status": "all tests pass",
   "tests_diff_ZB": "3/5",
   "differential": "32/40",
@@ -3422,7 +3422,7 @@
  "Lab-6_2936_280520": {
   "lab": "Lab-6",
   "exit": 0,
-  "seconds": 11.3,
+  "seconds": 12.0,
   "status": "all tests pass",
   "tests_diff_ZB": "5/5",
   "differential": "40/40",
@@ -3432,7 +3432,7 @@
  "Lab-6_2936_280522": {
   "lab": "Lab-6",
   "exit": 0,
-  "seconds": 10.3,
+  "seconds": 11.1,
   "status": "all tests pass",
   "tests_diff_ZB": "5/5",
   "differential": "40/40",
@@ -3442,13 +3442,13 @@
  "Lab-6_2936_280530": {
   "lab": "Lab-6",
   "exit": 1,
-  "seconds": 54.5,
+  "seconds": 56.4,
   "status": "repair failed validation: 3/5 tests pass"
  },
  "Lab-6_2936_280534": {
   "lab": "Lab-6",
   "exit": 0,
-  "seconds": 13.7,
+  "seconds": 14.0,
   "status": "all tests pass",
   "tests_diff_ZB": "5/5",
   "differential": "40/40",
@@ -3458,19 +3458,19 @@
  "Lab-6_2937_280566": {
   "lab": "Lab-6",
   "exit": 1,
-  "seconds": 35.7,
+  "seconds": 35.1,
   "status": "repair failed validation: 0/5 tests pass"
  },
  "Lab-6_2937_280572": {
   "lab": "Lab-6",
   "exit": 1,
-  "seconds": 121.6,
+  "seconds": 120.6,
   "status": "repair failed validation: 0/5 tests pass"
  },
  "Lab-6_2937_280581": {
   "lab": "Lab-6",
   "exit": 1,
-  "seconds": 107.9,
+  "seconds": 101.1,
   "status": "repair failed validation: 2/5 tests pass"
  },
  "Lab-6_2937_280592": {
@@ -3482,7 +3482,7 @@
  "Lab-6_2937_280594": {
   "lab": "Lab-6",
   "exit": 0,
-  "seconds": 11.0,
+  "seconds": 10.5,
   "status": "all tests pass",
   "tests_diff_ZB": "5/5",
   "differential": "40/40",
@@ -3492,19 +3492,19 @@
  "Lab-6_2937_280596": {
   "lab": "Lab-6",
   "exit": 1,
-  "seconds": 115.7,
+  "seconds": 112.6,
   "status": "repair failed validation: 0/5 tests pass"
  },
  "Lab-6_2937_280609": {
   "lab": "Lab-6",
   "exit": 1,
-  "seconds": 25.1,
+  "seconds": 23.6,
   "status": "repair failed validation: 1/5 tests pass"
  },
  "Lab-6_2937_280631": {
   "lab": "Lab-6",
   "exit": 0,
-  "seconds": 5.5,
+  "seconds": 5.1,
   "status": "all tests pass",
   "tests_diff_ZB": "5/5",
   "differential": "31/40",
@@ -3524,7 +3524,7 @@
  "Lab-6_2938_280702": {
   "lab": "Lab-6",
   "exit": 0,
-  "seconds": 31.1,
+  "seconds": 31.2,
   "status": "all tests pass",
   "tests_diff_ZB": "5/5",
   "differential": "40/40",
@@ -3534,19 +3534,19 @@
  "Lab-6_2938_280707": {
   "lab": "Lab-6",
   "exit": 1,
-  "seconds": 47.8,
+  "seconds": 47.4,
   "status": "repair failed validation: 0/5 tests pass"
  },
  "Lab-6_2938_280710": {
   "lab": "Lab-6",
   "exit": 1,
-  "seconds": 11.3,
+  "seconds": 11.0,
   "status": "repair failed validation: 0/5 tests pass"
  },
  "Lab-6_2938_280715": {
   "lab": "Lab-6",
   "exit": 0,
-  "seconds": 16.7,
+  "seconds": 17.5,
   "status": "all tests pass",
   "tests_diff_ZB": "5/5",
   "differential": "40/40",
@@ -3556,13 +3556,13 @@
  "Lab-6_2938_280723": {
   "lab": "Lab-6",
   "exit": 1,
-  "seconds": 15.1,
+  "seconds": 16.2,
   "status": "repair failed validation: 0/5 tests pass"
  },
  "Lab-6_2938_280726": {
   "lab": "Lab-6",
   "exit": 0,
-  "seconds": 6.9,
+  "seconds": 7.3,
   "status": "all tests pass",
   "tests_diff_ZB": "5/5",
   "differential": "40/40",
@@ -3572,13 +3572,13 @@
  "Lab-6_2938_280727": {
   "lab": "Lab-6",
   "exit": 1,
-  "seconds": 40.1,
+  "seconds": 43.7,
   "status": "repair failed validation: 0/5 tests pass"
  },
  "Lab-6_2938_280734": {
   "lab": "Lab-6",
   "exit": 0,
-  "seconds": 12.9,
+  "seconds": 15.7,
   "status": "all tests pass",
   "tests_diff_ZB": "5/5",
   "differential": "24/40",
@@ -3588,19 +3588,19 @@
  "Lab-6_2938_280735": {
   "lab": "Lab-6",
   "exit": 1,
-  "seconds": 81.6,
+  "seconds": 99.4,
   "status": "repair failed validation: 0/5 tests pass"
  },
  "Lab-6_2938_280740": {
   "lab": "Lab-6",
   "exit": 1,
-  "seconds": 74.4,
+  "seconds": 95.4,
   "status": "repair failed validation: 0/5 tests pass"
  },
  "Lab-6_2938_280747": {
   "lab": "Lab-6",
   "exit": 0,
-  "seconds": 9.1,
+  "seconds": 11.4,
   "status": "all tests pass",
   "tests_diff_ZB": "5/5",
   "differential": "40/40",
@@ -3610,7 +3610,7 @@
  "Lab-6_2938_280754": {
   "lab": "Lab-6",
   "exit": 0,
-  "seconds": 6.0,
+  "seconds": 8.2,
   "status": "all tests pass",
   "tests_diff_ZB": "5/5",
   "differential": "40/40",
@@ -3620,25 +3620,25 @@
  "Lab-6_2938_280776": {
   "lab": "Lab-6",
   "exit": 1,
-  "seconds": 13.4,
+  "seconds": 17.4,
   "status": "repair failed validation: 2/5 tests pass"
  },
  "Lab-6_2938_280785": {
   "lab": "Lab-6",
   "exit": 1,
-  "seconds": 32.2,
+  "seconds": 39.9,
   "status": "repair failed validation: 0/5 tests pass"
  },
  "Lab-6_2938_280787": {
   "lab": "Lab-6",
   "exit": 1,
-  "seconds": 40.1,
+  "seconds": 53.0,
   "status": "repair failed validation: 2/5 tests pass"
  },
  "Lab-6_2938_280796": {
   "lab": "Lab-6",
   "exit": 0,
-  "seconds": 7.3,
+  "seconds": 9.2,
   "status": "all tests pass",
   "tests_diff_ZB": "5/5",
   "differential": "40/40",
@@ -3648,13 +3648,13 @@
  "Lab-6_2939_280834": {
   "lab": "Lab-6",
   "exit": 1,
-  "seconds": 21.4,
+  "seconds": 26.2,
   "status": "repair failed validation: 6/7 tests pass"
  },
  "Lab-6_2939_280855": {
   "lab": "Lab-6",
   "exit": 0,
-  "seconds": 12.0,
+  "seconds": 15.6,
   "status": "all tests pass",
   "tests_diff_ZB": "7/7",
   "differential": "40/40",
@@ -3664,7 +3664,7 @@
  "Lab-6_2939_280857": {
   "lab": "Lab-6",
   "exit": 0,
-  "seconds": 38.0,
+  "seconds": 46.5,
   "status": "all tests pass",
   "tests_diff_ZB": "7/7",
   "differential": "27/40",
@@ -3674,13 +3674,13 @@
  "Lab-6_2939_280874": {
   "lab": "Lab-6",
   "exit": 1,
-  "seconds": 19.5,
+  "seconds": 23.7,
   "status": "repair failed validation: 5/7 tests pass"
  },
  "Lab-6_2939_280884": {
   "lab": "Lab-6",
   "exit": 0,
-  "seconds": 4.2,
+  "seconds": 4.3,
   "status": "all tests pass",
   "tests_diff_ZB": "7/7",
   "differential": "39/40",
@@ -3690,7 +3690,7 @@
  "Lab-6_2939_280886": {
   "lab": "Lab-6",
   "exit": 0,
-  "seconds": 6.1,
+  "seconds": 7.4,
   "status": "all tests pass",
   "tests_diff_ZB": "7/7",
   "differential": "40/40",
@@ -3700,7 +3700,7 @@
  "Lab-6_2939_280896": {
   "lab": "Lab-6",
   "exit": 0,
-  "seconds": 10.1,
+  "seconds": 11.2,
   "status": "all tests pass",
   "tests_diff_ZB": "7/7",
   "differential": "37/40",
@@ -3710,7 +3710,7 @@
  "Lab-6_2939_280902": {
   "lab": "Lab-6",
   "exit": 0,
-  "seconds": 17.5,
+  "seconds": 19.7,
   "status": "all tests pass",
   "tests_diff_ZB": "7/7",
   "differential": "40/40",
@@ -3720,7 +3720,7 @@
  "Lab-7_3075_295396": {
   "lab": "Lab-7",
   "exit": 0,
-  "seconds": 4.3,
+  "seconds": 4.8,
   "status": "all tests pass",
   "tests_diff_ZB": "9/9",
   "differential": "40/40",
@@ -3730,61 +3730,61 @@
  "Lab-7_3075_295416": {
   "lab": "Lab-7",
   "exit": 1,
-  "seconds": 12.5,
+  "seconds": 13.3,
   "status": "repair failed validation: 8/9 tests pass"
  },
  "Lab-7_3075_295418": {
   "lab": "Lab-7",
   "exit": 1,
-  "seconds": 8.2,
+  "seconds": 9.8,
   "status": "repair failed validation: 8/9 tests pass"
  },
  "Lab-7_3075_295443": {
   "lab": "Lab-7",
   "exit": 1,
-  "seconds": 17.3,
+  "seconds": 19.8,
   "status": "repair failed validation: 8/9 tests pass"
  },
  "Lab-7_3075_295450": {
   "lab": "Lab-7",
   "exit": 1,
-  "seconds": 19.0,
+  "seconds": 21.0,
   "status": "repair failed validation: 8/9 tests pass"
  },
  "Lab-7_3075_295455": {
   "lab": "Lab-7",
   "exit": 1,
-  "seconds": 33.3,
+  "seconds": 39.0,
   "status": "repair failed validation: 2/9 tests pass"
  },
  "Lab-7_3075_295459": {
   "lab": "Lab-7",
   "exit": 1,
-  "seconds": 21.9,
+  "seconds": 24.8,
   "status": "repair failed validation: 0/9 tests pass"
  },
  "Lab-7_3075_295460": {
   "lab": "Lab-7",
   "exit": 1,
-  "seconds": 17.3,
+  "seconds": 20.5,
   "status": "repair failed validation: 8/9 tests pass"
  },
  "Lab-7_3076_295637": {
   "lab": "Lab-7",
   "exit": 1,
-  "seconds": 16.3,
+  "seconds": 19.2,
   "status": "repair failed validation: 2/9 tests pass"
  },
  "Lab-7_3076_295639": {
   "lab": "Lab-7",
   "exit": 1,
-  "seconds": 49.1,
+  "seconds": 59.0,
   "status": "repair failed validation: 1/9 tests pass"
  },
  "Lab-7_3076_295675": {
   "lab": "Lab-7",
   "exit": 0,
-  "seconds": 4.1,
+  "seconds": 5.2,
   "status": "all tests pass",
   "tests_diff_ZB": "9/9",
   "differential": "0/0",
@@ -3794,7 +3794,7 @@
  "Lab-7_3076_295679": {
   "lab": "Lab-7",
   "exit": 0,
-  "seconds": 19.0,
+  "seconds": 22.3,
   "status": "all tests pass",
   "tests_diff_ZB": "7/9",
   "differential": "0/0",
@@ -3804,13 +3804,13 @@
  "Lab-7_3076_295685": {
   "lab": "Lab-7",
   "exit": 1,
-  "seconds": 26.8,
+  "seconds": 29.3,
   "status": "repair failed validation: 4/9 tests pass"
  },
  "Lab-7_3076_295686": {
   "lab": "Lab-7",
   "exit": 0,
-  "seconds": 19.7,
+  "seconds": 21.9,
   "status": "all tests pass",
   "tests_diff_ZB": "9/9",
   "differential": "0/0",
@@ -3820,25 +3820,25 @@
  "Lab-7_3076_295687": {
   "lab": "Lab-7",
   "exit": 1,
-  "seconds": 20.5,
+  "seconds": 21.6,
   "status": "repair failed validation: 2/9 tests pass"
  },
  "Lab-7_3076_295696": {
   "lab": "Lab-7",
   "exit": 1,
-  "seconds": 25.0,
+  "seconds": 26.4,
   "status": "repair failed validation: 4/9 tests pass"
  },
  "Lab-7_3076_295698": {
   "lab": "Lab-7",
   "exit": 1,
-  "seconds": 18.8,
+  "seconds": 19.9,
   "status": "repair failed validation: 4/9 tests pass"
  },
  "Lab-7_3076_295711": {
   "lab": "Lab-7",
   "exit": 0,
-  "seconds": 9.6,
+  "seconds": 10.7,
   "status": "all tests pass",
   "tests_diff_ZB": "9/9",
   "differential": "0/0",
@@ -3854,7 +3854,7 @@
  "Lab-7_3076_295738": {
   "lab": "Lab-7",
   "exit": 1,
-  "seconds": 17.8,
+  "seconds": 18.9,
   "status": "repair failed validation: 4/9 tests pass"
  },
  "Lab-7_3077_295888": {
@@ -3866,109 +3866,109 @@
  "Lab-7_3077_295903": {
   "lab": "Lab-7",
   "exit": 1,
-  "seconds": 5.7,
+  "seconds": 6.2,
   "status": "repair failed validation: 6/8 tests pass"
  },
  "Lab-7_3077_295929": {
   "lab": "Lab-7",
   "exit": 1,
-  "seconds": 25.7,
+  "seconds": 27.9,
   "status": "repair failed validation: 2/8 tests pass"
  },
  "Lab-7_3077_295934": {
   "lab": "Lab-7",
   "exit": 1,
-  "seconds": 2.5,
+  "seconds": 3.0,
   "status": "repair failed validation: 2/8 tests pass"
  },
  "Lab-7_3077_295938": {
   "lab": "Lab-7",
   "exit": 1,
-  "seconds": 11.1,
+  "seconds": 12.4,
   "status": "repair failed validation: 6/8 tests pass"
  },
  "Lab-7_3077_295949": {
   "lab": "Lab-7",
   "exit": 1,
-  "seconds": 9.4,
+  "seconds": 11.7,
   "status": "repair failed validation: 5/8 tests pass"
  },
  "Lab-7_3077_295962": {
   "lab": "Lab-7",
   "exit": 1,
-  "seconds": 29.0,
+  "seconds": 32.7,
   "status": "repair failed validation: 5/8 tests pass"
  },
  "Lab-7_3077_295964": {
   "lab": "Lab-7",
   "exit": 1,
-  "seconds": 31.8,
+  "seconds": 35.3,
   "status": "repair failed validation: 6/8 tests pass"
  },
  "Lab-7_3077_295971": {
   "lab": "Lab-7",
   "exit": 1,
-  "seconds": 81.1,
+  "seconds": 93.5,
   "status": "repair failed validation: 7/8 tests pass"
  },
  "Lab-7_3077_295981": {
   "lab": "Lab-7",
   "exit": 1,
-  "seconds": 22.0,
+  "seconds": 22.8,
   "status": "repair failed validation: 6/8 tests pass"
  },
  "Lab-7_3077_295985": {
   "lab": "Lab-7",
   "exit": 1,
-  "seconds": 9.5,
+  "seconds": 9.4,
   "status": "repair failed validation: 6/8 tests pass"
  },
  "Lab-7_3078_296153": {
   "lab": "Lab-7",
   "exit": 1,
-  "seconds": 19.7,
+  "seconds": 20.2,
   "status": "repair failed validation: 1/9 tests pass"
  },
  "Lab-7_3078_296158": {
   "lab": "Lab-7",
   "exit": 1,
-  "seconds": 7.1,
+  "seconds": 7.3,
   "status": "repair failed validation: 1/9 tests pass"
  },
  "Lab-7_3078_296161": {
   "lab": "Lab-7",
   "exit": 1,
-  "seconds": 24.4,
+  "seconds": 24.6,
   "status": "repair failed validation: 5/9 tests pass"
  },
  "Lab-7_3078_296175": {
   "lab": "Lab-7",
   "exit": 1,
-  "seconds": 14.7,
+  "seconds": 16.1,
   "status": "repair failed validation: 0/9 tests pass"
  },
  "Lab-7_3078_296185": {
   "lab": "Lab-7",
   "exit": 1,
-  "seconds": 8.2,
+  "seconds": 9.3,
   "status": "repair failed validation: 1/9 tests pass"
  },
  "Lab-7_3078_296186": {
   "lab": "Lab-7",
   "exit": 1,
-  "seconds": 13.5,
+  "seconds": 15.6,
   "status": "repair failed validation: 1/9 tests pass"
  },
  "Lab-7_3078_296191": {
   "lab": "Lab-7",
   "exit": 1,
-  "seconds": 19.6,
+  "seconds": 19.9,
   "status": "repair failed validation: 3/9 tests pass"
  },
  "Lab-7_3078_296198": {
   "lab": "Lab-7",
   "exit": 0,
-  "seconds": 3.8,
+  "seconds": 4.1,
   "status": "all tests pass",
   "tests_diff_ZB": "9/9",
   "differential": "0/0",
@@ -3978,19 +3978,19 @@
  "Lab-7_3078_296208": {
   "lab": "Lab-7",
   "exit": 1,
-  "seconds": 6.0,
+  "seconds": 6.9,
   "status": "repair failed validation: 1/9 tests pass"
  },
  "Lab-7_3078_296211": {
   "lab": "Lab-7",
   "exit": 1,
-  "seconds": 18.0,
+  "seconds": 19.3,
   "status": "repair failed validation: 1/9 tests pass"
  },
  "Lab-7_3078_296215": {
   "lab": "Lab-7",
   "exit": 0,
-  "seconds": 6.6,
+  "seconds": 7.3,
   "status": "all tests pass",
   "tests_diff_ZB": "9/9",
   "differential": "0/0",
@@ -4000,13 +4000,13 @@
  "Lab-7_3078_296218": {
   "lab": "Lab-7",
   "exit": 1,
-  "seconds": 8.4,
+  "seconds": 8.9,
   "status": "repair failed validation: 1/9 tests pass"
  },
  "Lab-7_3078_296227": {
   "lab": "Lab-7",
   "exit": 0,
-  "seconds": 2.7,
+  "seconds": 3.0,
   "status": "all tests pass",
   "tests_diff_ZB": "9/9",
   "differential": "0/0",
@@ -4016,31 +4016,31 @@
  "Lab-7_3078_296230": {
   "lab": "Lab-7",
   "exit": 1,
-  "seconds": 11.1,
+  "seconds": 12.3,
   "status": "repair failed validation: 0/9 tests pass"
  },
  "Lab-7_3078_296236": {
   "lab": "Lab-7",
   "exit": 1,
-  "seconds": 16.3,
+  "seconds": 18.6,
   "status": "repair failed validation: 1/9 tests pass"
  },
  "Lab-7_3079_295515": {
   "lab": "Lab-7",
   "exit": 1,
-  "seconds": 42.3,
+  "seconds": 46.2,
   "status": "repair failed validation: 0/8 tests pass"
  },
  "Lab-7_3079_295540": {
   "lab": "Lab-7",
   "exit": 1,
-  "seconds": 24.2,
+  "seconds": 26.4,
   "status": "repair failed validation: 7/8 tests pass"
  },
  "Lab-7_3079_295576": {
   "lab": "Lab-7",
   "exit": 0,
-  "seconds": 6.4,
+  "seconds": 7.8,
   "status": "all tests pass",
   "tests_diff_ZB": "8/8",
   "differential": "0/0",
@@ -4050,13 +4050,13 @@
  "Lab-7_3079_295587": {
   "lab": "Lab-7",
   "exit": 1,
-  "seconds": 54.1,
+  "seconds": 60.5,
   "status": "repair failed validation: 6/8 tests pass"
  },
  "Lab-7_3080_295769": {
   "lab": "Lab-7",
   "exit": 0,
-  "seconds": 9.7,
+  "seconds": 13.3,
   "status": "all tests pass",
   "tests_diff_ZB": "8/8",
   "differential": "40/40",
@@ -4066,7 +4066,7 @@
  "Lab-7_3080_295775": {
   "lab": "Lab-7",
   "exit": 0,
-  "seconds": 16.1,
+  "seconds": 17.6,
   "status": "all tests pass",
   "tests_diff_ZB": "8/8",
   "differential": "31/40",
@@ -4076,37 +4076,37 @@
  "Lab-7_3080_295783": {
   "lab": "Lab-7",
   "exit": 1,
-  "seconds": 50.5,
+  "seconds": 55.8,
   "status": "repair failed validation: 7/8 tests pass"
  },
  "Lab-7_3080_295784": {
   "lab": "Lab-7",
   "exit": 1,
-  "seconds": 23.1,
+  "seconds": 26.4,
   "status": "repair failed validation: 0/8 tests pass"
  },
  "Lab-7_3080_295814": {
   "lab": "Lab-7",
   "exit": 1,
-  "seconds": 28.5,
+  "seconds": 31.5,
   "status": "repair failed validation: 7/8 tests pass"
  },
  "Lab-7_3080_295815": {
   "lab": "Lab-7",
   "exit": 1,
-  "seconds": 30.8,
+  "seconds": 32.2,
   "status": "repair failed validation: 0/8 tests pass"
  },
  "Lab-7_3080_295825": {
   "lab": "Lab-7",
   "exit": 1,
-  "seconds": 29.9,
+  "seconds": 31.1,
   "status": "repair failed validation: 0/8 tests pass"
  },
  "Lab-7_3080_295842": {
   "lab": "Lab-7",
   "exit": 0,
-  "seconds": 5.6,
+  "seconds": 6.0,
   "status": "all tests pass",
   "tests_diff_ZB": "8/8",
   "differential": "40/40",
@@ -4116,7 +4116,7 @@
  "Lab-7_3080_295849": {
   "lab": "Lab-7",
   "exit": 0,
-  "seconds": 7.2,
+  "seconds": 7.4,
   "status": "all tests pass",
   "tests_diff_ZB": "8/8",
   "differential": "40/40",
@@ -4132,19 +4132,19 @@
  "Lab-7_3089_296017": {
   "lab": "Lab-7",
   "exit": 1,
-  "seconds": 20.6,
+  "seconds": 22.8,
   "status": "repair failed validation: 8/9 tests pass"
  },
  "Lab-7_3089_296032": {
   "lab": "Lab-7",
   "exit": 1,
-  "seconds": 87.2,
+  "seconds": 53.6,
   "status": "function signatures changed during repair"
  },
  "Lab-7_3089_296043": {
   "lab": "Lab-7",
   "exit": 0,
-  "seconds": 0.3,
+  "seconds": 0.4,
   "status": "all tests pass",
   "tests_diff_ZB": "9/9",
   "differential": "0/0",
@@ -4154,7 +4154,7 @@
  "Lab-7_3089_296049": {
   "lab": "Lab-7",
   "exit": 0,
-  "seconds": 17.8,
+  "seconds": 18.5,
   "status": "all tests pass",
   "tests_diff_ZB": "9/9",
   "differential": "0/0",
@@ -4164,25 +4164,25 @@
  "Lab-7_3089_296082": {
   "lab": "Lab-7",
   "exit": 1,
-  "seconds": 30.4,
+  "seconds": 32.0,
   "status": "repair failed validation: 0/9 tests pass"
  },
  "Lab-7_3089_296092": {
   "lab": "Lab-7",
   "exit": 1,
-  "seconds": 8.5,
+  "seconds": 8.8,
   "status": "repair failed validation: 7/9 tests pass"
  },
  "Lab-7_3089_296108": {
   "lab": "Lab-7",
   "exit": 1,
-  "seconds": 19.4,
+  "seconds": 20.2,
   "status": "repair failed validation: 2/9 tests pass"
  },
  "Lab-7_3090_296304": {
   "lab": "Lab-7",
   "exit": 0,
-  "seconds": 14.0,
+  "seconds": 13.9,
   "status": "all tests pass",
   "tests_diff_ZB": "9/9",
   "differential": "0/0",
@@ -4192,13 +4192,13 @@
  "Lab-7_3090_296308": {
   "lab": "Lab-7",
   "exit": 1,
-  "seconds": 19.3,
+  "seconds": 20.3,
   "status": "repair failed validation: 1/9 tests pass"
  },
  "Lab-7_3090_296325": {
   "lab": "Lab-7",
   "exit": 0,
-  "seconds": 0.3,
+  "seconds": 0.4,
   "status": "all tests pass",
   "tests_diff_ZB": "9/9",
   "differential": "0/0",
@@ -4208,13 +4208,13 @@
  "Lab-7_3090_296350": {
   "lab": "Lab-7",
   "exit": 1,
-  "seconds": 25.0,
+  "seconds": 27.8,
   "status": "repair failed validation: 0/9 tests pass"
  },
  "Lab-8_3081_297279": {
   "lab": "Lab-8",
   "exit": 0,
-  "seconds": 12.6,
+  "seconds": 13.0,
   "status": "all tests pass",
   "tests_diff_ZB": "8/8",
   "differential": "33/40",
@@ -4224,25 +4224,25 @@
  "Lab-8_3081_297318": {
   "lab": "Lab-8",
   "exit": 1,
-  "seconds": 28.7,
+  "seconds": 28.1,
   "status": "repair failed validation: 7/8 tests pass"
  },
  "Lab-8_3081_297336": {
   "lab": "Lab-8",
   "exit": 1,
-  "seconds": 73.8,
+  "seconds": 81.0,
   "status": "repair failed validation: 2/8 tests pass"
  },
  "Lab-8_3081_297338": {
   "lab": "Lab-8",
   "exit": 1,
-  "seconds": 61.4,
+  "seconds": 65.7,
   "status": "repair failed validation: 6/8 tests pass"
  },
  "Lab-8_3081_297349": {
   "lab": "Lab-8",
   "exit": 0,
-  "seconds": 10.0,
+  "seconds": 11.1,
   "status": "all tests pass",
   "tests_diff_ZB": "8/8",
   "differential": "40/40",
@@ -4252,7 +4252,7 @@
  "Lab-8_3082_297405": {
   "lab": "Lab-8",
   "exit": 0,
-  "seconds": 7.3,
+  "seconds": 8.8,
   "status": "all tests pass",
   "tests_diff_ZB": "5/5",
   "differential": "23/40",
@@ -4262,55 +4262,55 @@
  "Lab-8_3082_297411": {
   "lab": "Lab-8",
   "exit": 1,
-  "seconds": 35.2,
+  "seconds": 38.8,
   "status": "repair failed validation: 1/5 tests pass"
  },
  "Lab-8_3082_297430": {
   "lab": "Lab-8",
   "exit": 1,
-  "seconds": 54.1,
+  "seconds": 63.8,
   "status": "repair failed validation: 3/5 tests pass"
  },
  "Lab-8_3082_297432": {
   "lab": "Lab-8",
   "exit": 1,
-  "seconds": 49.8,
+  "seconds": 55.5,
   "status": "repair failed validation: 2/5 tests pass"
  },
  "Lab-8_3082_297445": {
   "lab": "Lab-8",
   "exit": 1,
-  "seconds": 84.4,
+  "seconds": 79.5,
   "status": "repair failed validation: 4/5 tests pass"
  },
  "Lab-8_3082_297453": {
   "lab": "Lab-8",
   "exit": 1,
-  "seconds": 25.2,
+  "seconds": 21.9,
   "status": "repair failed validation: 2/5 tests pass"
  },
  "Lab-8_3082_297459": {
   "lab": "Lab-8",
   "exit": 1,
-  "seconds": 27.0,
+  "seconds": 24.8,
   "status": "repair failed validation: 4/5 tests pass"
  },
  "Lab-8_3082_297462": {
   "lab": "Lab-8",
   "exit": 1,
-  "seconds": 49.5,
+  "seconds": 52.2,
   "status": "repair failed validation: 1/5 tests pass"
  },
  "Lab-8_3082_297466": {
   "lab": "Lab-8",
   "exit": 1,
-  "seconds": 0.7,
+  "seconds": 0.6,
   "status": "repair failed validation: 0/5 tests pass"
  },
  "Lab-8_3082_297468": {
   "lab": "Lab-8",
   "exit": 0,
-  "seconds": 9.2,
+  "seconds": 10.0,
   "status": "all tests pass",
   "tests_diff_ZB": "5/5",
   "differential": "24/40",
@@ -4326,7 +4326,7 @@
  "Lab-8_3083_297563": {
   "lab": "Lab-8",
   "exit": 0,
-  "seconds": 10.0,
+  "seconds": 11.4,
   "status": "all tests pass",
   "tests_diff_ZB": "7/7",
   "differential": "40/40",
@@ -4336,13 +4336,13 @@
  "Lab-8_3084_297652": {
   "lab": "Lab-8",
   "exit": 1,
-  "seconds": 27.4,
+  "seconds": 28.7,
   "status": "repair failed validation: 2/4 tests pass"
  },
  "Lab-8_3084_297655": {
   "lab": "Lab-8",
   "exit": 0,
-  "seconds": 12.3,
+  "seconds": 14.4,
   "status": "all tests pass",
   "tests_diff_ZB": "4/4",
   "differential": "30/39",
@@ -4352,7 +4352,7 @@
  "Lab-8_3084_297672": {
   "lab": "Lab-8",
   "exit": 0,
-  "seconds": 14.9,
+  "seconds": 17.2,
   "status": "all tests pass",
   "tests_diff_ZB": "4/4",
   "differential": "22/38",
@@ -4362,13 +4362,13 @@
  "Lab-8_3084_297687": {
   "lab": "Lab-8",
   "exit": 1,
-  "seconds": 30.1,
+  "seconds": 34.2,
   "status": "repair failed validation: 2/4 tests pass"
  },
  "Lab-8_3084_297697": {
   "lab": "Lab-8",
   "exit": 0,
-  "seconds": 6.9,
+  "seconds": 9.1,
   "status": "all tests pass",
   "tests_diff_ZB": "4/4",
   "differential": "39/39",
@@ -4378,7 +4378,7 @@
  "Lab-8_3084_297698": {
   "lab": "Lab-8",
   "exit": 0,
-  "seconds": 42.5,
+  "seconds": 49.3,
   "status": "all tests pass",
   "tests_diff_ZB": "3/4",
   "differential": "32/39",
@@ -4388,7 +4388,7 @@
  "Lab-8_3084_297706": {
   "lab": "Lab-8",
   "exit": 0,
-  "seconds": 10.9,
+  "seconds": 11.8,
   "status": "all tests pass",
   "tests_diff_ZB": "3/4",
   "differential": "31/40",
@@ -4398,7 +4398,7 @@
  "Lab-8_3084_297708": {
   "lab": "Lab-8",
   "exit": 0,
-  "seconds": 10.3,
+  "seconds": 11.2,
   "status": "all tests pass",
   "tests_diff_ZB": "4/4",
   "differential": "29/39",
@@ -4408,7 +4408,7 @@
  "Lab-8_3084_297732": {
   "lab": "Lab-8",
   "exit": 0,
-  "seconds": 7.2,
+  "seconds": 7.8,
   "status": "all tests pass",
   "tests_diff_ZB": "4/4",
   "differential": "33/40",
@@ -4418,19 +4418,19 @@
  "Lab-8_3084_297733": {
   "lab": "Lab-8",
   "exit": 1,
-  "seconds": 24.9,
+  "seconds": 28.6,
   "status": "repair failed validation: 2/4 tests pass"
  },
  "Lab-8_3084_297746": {
   "lab": "Lab-8",
   "exit": 1,
-  "seconds": 18.9,
+  "seconds": 19.1,
   "status": "repair failed validation: 3/4 tests pass"
  },
  "Lab-8_3084_297748": {
   "lab": "Lab-8",
   "exit": 0,
-  "seconds": 4.1,
+  "seconds": 4.3,
   "status": "all tests pass",
   "tests_diff_ZB": "4/4",
   "differential": "15/40",
@@ -4440,7 +4440,7 @@
  "Lab-8_3086_297913": {
   "lab": "Lab-8",
   "exit": 0,
-  "seconds": 23.2,
+  "seconds": 22.8,
   "status": "all tests pass",
   "tests_diff_ZB": "5/5",
   "differential": "31/40",
@@ -4450,7 +4450,7 @@
  "Lab-8_3086_297958": {
   "lab": "Lab-8",
   "exit": 0,
-  "seconds": 36.4,
+  "seconds": 39.1,
   "status": "all tests pass",
   "tests_diff_ZB": "5/5",
   "differential": "40/40",
@@ -4460,7 +4460,7 @@
  "Lab-8_3087_298068": {
   "lab": "Lab-8",
   "exit": 0,
-  "seconds": 16.9,
+  "seconds": 16.2,
   "status": "all tests pass",
   "tests_diff_ZB": "8/8",
   "differential": "31/40",
@@ -4470,25 +4470,25 @@
  "Lab-8_3087_298110": {
   "lab": "Lab-8",
   "exit": 1,
-  "seconds": 34.2,
+  "seconds": 33.1,
   "status": "repair failed validation: 7/8 tests pass"
  },
  "Lab-9_3105_299999": {
   "lab": "Lab-9",
   "exit": 1,
-  "seconds": 16.8,
+  "seconds": 15.9,
   "status": "repair failed validation: 0/4 tests pass"
  },
  "Lab-9_3105_300001": {
   "lab": "Lab-9",
   "exit": 1,
-  "seconds": 12.9,
+  "seconds": 15.7,
   "status": "repair failed validation: 0/4 tests pass"
  },
  "Lab-9_3105_300014": {
   "lab": "Lab-9",
   "exit": 0,
-  "seconds": 4.5,
+  "seconds": 4.1,
   "status": "all tests pass",
   "tests_diff_ZB": "4/4",
   "differential": "39/39",
@@ -4498,7 +4498,7 @@
  "Lab-9_3105_300016": {
   "lab": "Lab-9",
   "exit": 0,
-  "seconds": 4.8,
+  "seconds": 4.3,
   "status": "all tests pass",
   "tests_diff_ZB": "4/4",
   "differential": "25/36",
@@ -4508,19 +4508,19 @@
  "Lab-9_3105_300019": {
   "lab": "Lab-9",
   "exit": 1,
-  "seconds": 16.2,
+  "seconds": 13.9,
   "status": "repair failed validation: 0/4 tests pass"
  },
  "Lab-9_3105_300048": {
   "lab": "Lab-9",
   "exit": 1,
-  "seconds": 17.6,
+  "seconds": 15.3,
   "status": "repair failed validation: 0/4 tests pass"
  },
  "Lab-9_3105_300051": {
   "lab": "Lab-9",
   "exit": 0,
-  "seconds": 17.4,
+  "seconds": 16.5,
   "status": "all tests pass",
   "tests_diff_ZB": "4/4",
   "differential": "31/32",
@@ -4530,7 +4530,7 @@
  "Lab-9_3105_300058": {
   "lab": "Lab-9",
   "exit": 0,
-  "seconds": 6.2,
+  "seconds": 6.0,
   "status": "all tests pass",
   "tests_diff_ZB": "4/4",
   "differential": "40/40",
@@ -4550,19 +4550,19 @@
  "Lab-9_3106_300237": {
   "lab": "Lab-9",
   "exit": 1,
-  "seconds": 1.7,
+  "seconds": 1.3,
   "status": "repair failed validation: 0/4 tests pass"
  },
  "Lab-9_3106_300255": {
   "lab": "Lab-9",
   "exit": 1,
-  "seconds": 16.4,
+  "seconds": 14.1,
   "status": "repair failed validation: 2/4 tests pass"
  },
  "Lab-9_3106_300273": {
   "lab": "Lab-9",
   "exit": 0,
-  "seconds": 1.5,
+  "seconds": 1.2,
   "status": "all tests pass",
   "tests_diff_ZB": "4/4",
   "differential": "0/0",
@@ -4572,31 +4572,31 @@
  "Lab-9_3106_300283": {
   "lab": "Lab-9",
   "exit": 1,
-  "seconds": 16.1,
+  "seconds": 13.9,
   "status": "repair failed validation: 2/4 tests pass"
  },
  "Lab-9_3106_300294": {
   "lab": "Lab-9",
   "exit": 1,
-  "seconds": 21.6,
+  "seconds": 16.5,
   "status": "repair failed validation: 0/4 tests pass"
  },
  "Lab-9_3106_300296": {
   "lab": "Lab-9",
   "exit": 1,
-  "seconds": 22.2,
+  "seconds": 19.2,
   "status": "repair failed validation: 3/4 tests pass"
  },
  "Lab-9_3106_300309": {
   "lab": "Lab-9",
   "exit": 1,
-  "seconds": 1.0,
+  "seconds": 0.8,
   "status": "repair failed validation: 0/4 tests pass"
  },
  "Lab-9_3106_300324": {
   "lab": "Lab-9",
   "exit": 0,
-  "seconds": 0.4,
+  "seconds": 0.3,
   "status": "all tests pass",
   "tests_diff_ZB": "4/4",
   "differential": "0/0",
@@ -4606,13 +4606,13 @@
  "Lab-9_3106_300336": {
   "lab": "Lab-9",
   "exit": 1,
-  "seconds": 14.9,
+  "seconds": 12.3,
   "status": "repair failed validation: 2/4 tests pass"
  },
  "Lab-9_3107_300486": {
   "lab": "Lab-9",
   "exit": 0,
-  "seconds": 8.9,
+  "seconds": 7.7,
   "status": "all tests pass",
   "tests_diff_ZB": "9/9",
   "differential": "38/40",
@@ -4622,7 +4622,7 @@
  "Lab-9_3107_300501": {
   "lab": "Lab-9",
   "exit": 1,
-  "seconds": 26.7,
+  "seconds": 24.1,
   "status": "repair failed validation: 8/9 tests pass"
  },
  "Lab-9_3107_300527": {
@@ -4634,13 +4634,13 @@
  "Lab-9_3107_300531": {
   "lab": "Lab-9",
   "exit": 1,
-  "seconds": 120.7,
+  "seconds": 121.0,
   "status": "repair failed validation: 8/9 tests pass"
  },
  "Lab-9_3107_300536": {
   "lab": "Lab-9",
   "exit": 0,
-  "seconds": 10.2,
+  "seconds": 9.4,
   "status": "all tests pass",
   "tests_diff_ZB": "9/9",
   "differential": "40/40",
@@ -4650,13 +4650,13 @@
  "Lab-9_3107_300560": {
   "lab": "Lab-9",
   "exit": 1,
-  "seconds": 64.6,
+  "seconds": 60.3,
   "status": "repair failed validation: 8/9 tests pass"
  },
  "Lab-9_3107_300562": {
   "lab": "Lab-9",
   "exit": 0,
-  "seconds": 8.5,
+  "seconds": 8.6,
   "status": "all tests pass",
   "tests_diff_ZB": "9/9",
   "differential": "40/40",
@@ -4672,13 +4672,13 @@
  "Lab-9_3107_300581": {
   "lab": "Lab-9",
   "exit": 1,
-  "seconds": 18.8,
+  "seconds": 18.2,
   "status": "repair failed validation: 5/9 tests pass"
  },
  "Lab-9_3107_300583": {
   "lab": "Lab-9",
   "exit": 1,
-  "seconds": 35.2,
+  "seconds": 31.9,
   "status": "repair failed validation: 8/9 tests pass"
  },
  "Lab-9_3108_300755": {
@@ -4694,7 +4694,7 @@
  "Lab-9_3108_300772": {
   "lab": "Lab-9",
   "exit": 0,
-  "seconds": 5.7,
+  "seconds": 5.1,
   "status": "all tests pass",
   "tests_diff_ZB": "7/7",
   "differential": "40/40",
@@ -4704,25 +4704,25 @@
  "Lab-9_3108_300775": {
   "lab": "Lab-9",
   "exit": 1,
-  "seconds": 41.8,
+  "seconds": 40.9,
   "status": "repair failed validation: 5/7 tests pass"
  },
  "Lab-9_3108_300783": {
   "lab": "Lab-9",
   "exit": 1,
-  "seconds": 18.7,
+  "seconds": 17.9,
   "status": "repair failed validation: 6/7 tests pass"
  },
  "Lab-9_3108_300784": {
   "lab": "Lab-9",
   "exit": 1,
-  "seconds": 18.0,
+  "seconds": 17.9,
   "status": "repair failed validation: 3/7 tests pass"
  },
  "Lab-9_3108_300796": {
   "lab": "Lab-9",
   "exit": 0,
-  "seconds": 5.8,
+  "seconds": 6.2,
   "status": "all tests pass",
   "tests_diff_ZB": "7/7",
   "differential": "40/40",
@@ -4732,19 +4732,19 @@
  "Lab-9_3108_300816": {
   "lab": "Lab-9",
   "exit": 1,
-  "seconds": 15.8,
+  "seconds": 16.4,
   "status": "repair failed validation: 3/7 tests pass"
  },
  "Lab-9_3109_300126": {
   "lab": "Lab-9",
   "exit": 1,
-  "seconds": 13.2,
+  "seconds": 13.6,
   "status": "repair failed validation: 0/6 tests pass"
  },
  "Lab-9_3109_300147": {
   "lab": "Lab-9",
   "exit": 0,
-  "seconds": 9.4,
+  "seconds": 9.8,
   "status": "all tests pass",
   "tests_diff_ZB": "6/6",
   "differential": "9/9",
@@ -4754,7 +4754,7 @@
  "Lab-9_3109_300149": {
   "lab": "Lab-9",
   "exit": 1,
-  "seconds": 33.1,
+  "seconds": 33.6,
   "status": "repair failed validation: 1/6 tests pass"
  },
  "Lab-9_3109_300188": {
@@ -4766,7 +4766,7 @@
  "Lab-9_3110_300440": {
   "lab": "Lab-9",
   "exit": 0,
-  "seconds": 0.6,
+  "seconds": 0.7,
   "status": "all tests pass",
   "tests_diff_ZB": "7/7",
   "differential": "0/0",
@@ -4776,19 +4776,19 @@
  "Lab-9_3110_300448": {
   "lab": "Lab-9",
   "exit": 1,
-  "seconds": 56.7,
+  "seconds": 62.4,
   "status": "repair failed validation: 2/7 tests pass"
  },
  "Lab-9_3111_300617": {
   "lab": "Lab-9",
   "exit": 1,
-  "seconds": 31.0,
+  "seconds": 32.4,
   "status": "repair failed validation: 1/5 tests pass"
  },
  "Lab-9_3111_300628": {
   "lab": "Lab-9",
   "exit": 0,
-  "seconds": 30.0,
+  "seconds": 29.5,
   "status": "all tests pass",
   "tests_diff_ZB": "5/5",
   "differential": "40/40",
@@ -4798,31 +4798,31 @@
  "Lab-9_3111_300643": {
   "lab": "Lab-9",
   "exit": 1,
-  "seconds": 33.4,
+  "seconds": 37.9,
   "status": "repair failed validation: 1/5 tests pass"
  },
  "Lab-9_3111_300673": {
   "lab": "Lab-9",
   "exit": 1,
-  "seconds": 32.6,
+  "seconds": 35.7,
   "status": "repair failed validation: 1/5 tests pass"
  },
  "Lab-9_3111_300706": {
   "lab": "Lab-9",
   "exit": 1,
-  "seconds": 29.1,
+  "seconds": 30.1,
   "status": "repair failed validation: 1/5 tests pass"
  },
  "Lab-9_3111_300715": {
   "lab": "Lab-9",
   "exit": 1,
-  "seconds": 89.8,
+  "seconds": 87.3,
   "status": "repair failed validation: 0/5 tests pass"
  },
  "Lab-9_3112_300874": {
   "lab": "Lab-9",
   "exit": 1,
-  "seconds": 118.0,
+  "seconds": 121.8,
   "status": "repair failed validation: 0/5 tests pass"
  }
 }

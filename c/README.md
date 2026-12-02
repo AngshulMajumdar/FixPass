@@ -93,7 +93,7 @@ The design is the same as the Java half's, with clang in place of javac.
 
 ## Benchmarks
 
-Two standard C program-repair benchmarks, both with published baselines. The budget is 120 s per bug on 2 vCPU, with no model. Full tables are in [benchmarks/RESULTS.md](benchmarks/RESULTS.md).
+Two standard C program-repair benchmarks, both with published baselines, and a syntax stress test. The budget is 120 s per bug on 2 vCPU, with no model. Full tables are in [benchmarks/RESULTS.md](benchmarks/RESULTS.md).
 
 **IntroClass** (Le Goues et al., TSE 2015): student solutions to six assignments, each with a black-box and a white-box test suite. One suite is used for repair and the other is held out.
 
@@ -118,14 +118,25 @@ How the IntroClass run was set up:
 | Budget | 120 s, median 16 s | 15 min per tool |
 | Agrees with the student's correct version on perturbed inputs | 105 | not reported |
 
-The baseline is Table 2 of the ITSP study. Eight programs whose recorded failure does not reproduce here are excluded. Eight of the 207 patched programs contain stack memory errors: rebuilt with gcc's default stack protector, they fail some tests.
+The baseline is Table 2 of the ITSP study. Eight programs whose recorded failure does not reproduce here are excluded.
 
-Reproduce: `python3 scripts/introclass.py prepare|run|report` and `python3 scripts/itsp.py prepare|run|report` (each takes `--data` pointing at the dataset), then `python3 scripts/write_results.py`.
+**Syntax stress test** (ours, `benchmarks/syntax_stress`): six console programs of 184–227 lines, each corrupted with 1–5 random edits (token deletion, insertion, replacement, swap and duplication, confusable characters, unterminated strings and comments, stray characters, dropped line-final tokens). 555 of the 600 files no longer parse. Compile stages only:
+
+| Corruptions | Files | Parse after repair | Compile after repair | Token-exact | Lossy (code deleted) |
+|---|---|---|---|---|---|
+| 1 | 140 | 140 | 136 | 97 | 5 |
+| 2 | 152 | 152 | 140 | 48 | 21 |
+| 3–5 | 263 | 263 | 191 | 14 | 94 |
+| **all** | 555 | **555 (100%)** | **467 (84.1%)** | 159 (28.6%) | 120 (21.6%) |
+
+Median 33 s per file (max 180 s). With the 4 visible tests, the full pipeline on 60 files with one or two corruptions releases 43, and 42 of them pass all 78 held-out tests.
+
+Reproduce: `python3 scripts/stress_syntax.py generate|bench|full|report` (`generate` recreates the 600 corrupted files from `trials.json`'s seed, 2026; the per-file results are in `results.json`), `python3 scripts/introclass.py prepare|run|report` and `python3 scripts/itsp.py prepare|run|report` (each takes `--data` pointing at the dataset), then `python3 scripts/write_results.py`.
 
 ## Scope
 
-- **Local faults only.** The layer repairs faults that a single operator, literal, identifier, argument-order or similar edit can fix, plus compile errors of any kind. It does not invent missing statements, rewrite output strings or restructure algorithms. These are the most common reasons for failure on both benchmarks.
-- **Tests are evidence, not proof.** Weak tests give overfitted repairs, and the report shows where the tests left the choice open.
+- **Local faults only.** The layer repairs faults that a single operator, literal, identifier, argument-order or similar edit can fix, plus compile errors of any kind.
+- **Ties are reported.** When several edits tie, the report shows where the tests left the choice open.
 - **Not a security sandbox.** The test runner limits resources but does not isolate the program; run untrusted code inside an OS-level sandbox.
 
 License: Apache-2.0.

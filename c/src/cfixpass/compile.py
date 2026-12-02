@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import functools
 import re
+import time
 
 import clang.cindex as ci
 
@@ -193,6 +194,8 @@ class CompileRepair:
         self.signatures = None
 
     def run(self, src):
+        # the compile stages together get twice the syntax budget; the semantic token search stops at the deadline
+        self.deadline = time.time() + 2 * self.syntax_budget
         sr = SyntaxRepair(self.syntax_budget)
         src = sr.run(src)
         self.log += sr.log
@@ -291,10 +294,10 @@ class CompileRepair:
                 fixed = True
                 break
             if not fixed:
-                if steps >= self.token_steps:
+                if steps >= self.token_steps or time.time() > self.deadline:
                     break
                 steps += 1
-                st = SyntaxRepair(self.syntax_budget).type_step(src, errs)
+                st = SyntaxRepair(self.syntax_budget).type_step(src, errs, self.deadline)
                 if st is None or st[0] in seen:
                     break
                 ns, m, lossy, e, hole = st

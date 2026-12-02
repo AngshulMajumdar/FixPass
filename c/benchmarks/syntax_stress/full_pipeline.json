@@ -1,0 +1,812 @@
+[
+ {
+  "id": "t0000_expression_parser",
+  "k": 1,
+  "corruptions": [
+   "replace '{' with '-='"
+  ],
+  "exit": 0,
+  "heldout": "78/78",
+  "token_exact": true,
+  "lossy": false,
+  "seconds": 1.8,
+  "status": "all tests pass"
+ },
+ {
+  "id": "t0003_inventory",
+  "k": 2,
+  "corruptions": [
+   "delete '}'",
+   "insert '^' before 'price'"
+  ],
+  "exit": 0,
+  "heldout": "78/78",
+  "token_exact": true,
+  "lossy": false,
+  "seconds": 22.2,
+  "status": "all tests pass"
+ },
+ {
+  "id": "t0006_expression_parser",
+  "k": 2,
+  "corruptions": [
+   "stray character U+005C",
+   "replace '{' with '--'"
+  ],
+  "exit": 0,
+  "heldout": "78/78",
+  "token_exact": true,
+  "lossy": false,
+  "seconds": 17.3,
+  "status": "all tests pass"
+ },
+ {
+  "id": "t0008_graph_engine",
+  "k": 1,
+  "corruptions": [
+   "swap '{' '0'"
+  ],
+  "exit": 0,
+  "heldout": "78/78",
+  "token_exact": true,
+  "lossy": false,
+  "seconds": 0.7,
+  "status": "all tests pass"
+ },
+ {
+  "id": "t0009_inventory",
+  "k": 2,
+  "corruptions": [
+   "delete ') {'",
+   "replace '.' with 'double'"
+  ],
+  "exit": 1,
+  "heldout": "0/78",
+  "token_exact": false,
+  "lossy": true,
+  "seconds": 112.5,
+  "status": "repaired source left the supported subset: no main function"
+ },
+ {
+  "id": "t0010_lru_cache",
+  "k": 2,
+  "corruptions": [
+   "duplicate '}'",
+   "replace '[' with '%'"
+  ],
+  "exit": 0,
+  "heldout": "78/78",
+  "token_exact": true,
+  "lossy": false,
+  "seconds": 19.5,
+  "status": "all tests pass"
+ },
+ {
+  "id": "t0012_expression_parser",
+  "k": 2,
+  "corruptions": [
+   "confusable for ')'",
+   "duplicate ';'"
+  ],
+  "exit": 0,
+  "heldout": "78/78",
+  "token_exact": false,
+  "lossy": false,
+  "seconds": 0.3,
+  "status": "all tests pass"
+ },
+ {
+  "id": "t0013_gradebook",
+  "k": 1,
+  "corruptions": [
+   "insert ']' before 'order'"
+  ],
+  "exit": 0,
+  "heldout": "78/78",
+  "token_exact": true,
+  "lossy": false,
+  "seconds": 0.4,
+  "status": "all tests pass"
+ },
+ {
+  "id": "t0014_graph_engine",
+  "k": 2,
+  "corruptions": [
+   "insert '>' before '=='",
+   "drop closing quote of \"%d%d\""
+  ],
+  "exit": 1,
+  "heldout": "0/78",
+  "token_exact": false,
+  "lossy": false,
+  "seconds": 120.1,
+  "status": "repair failed validation: 1/4 tests pass"
+ },
+ {
+  "id": "t0015_inventory",
+  "k": 1,
+  "corruptions": [
+   "stray character U+005C"
+  ],
+  "exit": 0,
+  "heldout": "78/78",
+  "token_exact": true,
+  "lossy": false,
+  "seconds": 0.3,
+  "status": "all tests pass"
+ },
+ {
+  "id": "t0016_lru_cache",
+  "k": 1,
+  "corruptions": [
+   "delete 'count --'"
+  ],
+  "exit": 1,
+  "heldout": "0/78",
+  "token_exact": false,
+  "lossy": false,
+  "seconds": 120.1,
+  "status": "repair failed validation: 0/4 tests pass"
+ },
+ {
+  "id": "t0017_sparse_matrix",
+  "k": 2,
+  "corruptions": [
+   "replace 'column' with ';'",
+   "delete 'if'"
+  ],
+  "exit": 1,
+  "heldout": "0/78",
+  "token_exact": false,
+  "lossy": false,
+  "seconds": 120.8,
+  "status": "repair failed validation: 1/4 tests pass"
+ },
+ {
+  "id": "t0025_gradebook",
+  "k": 1,
+  "corruptions": [
+   "swap '100' '&&'"
+  ],
+  "exit": 0,
+  "heldout": "78/78",
+  "token_exact": true,
+  "lossy": false,
+  "seconds": 0.8,
+  "status": "all tests pass"
+ },
+ {
+  "id": "t0026_graph_engine",
+  "k": 2,
+  "corruptions": [
+   "duplicate ')'",
+   "replace ']' with '.'"
+  ],
+  "exit": 0,
+  "heldout": "78/78",
+  "token_exact": true,
+  "lossy": false,
+  "seconds": 21.0,
+  "status": "all tests pass"
+ },
+ {
+  "id": "t0027_inventory",
+  "k": 1,
+  "corruptions": [
+   "delete '0'"
+  ],
+  "exit": 0,
+  "heldout": "78/78",
+  "token_exact": false,
+  "lossy": false,
+  "seconds": 0.6,
+  "status": "all tests pass"
+ },
+ {
+  "id": "t0032_graph_engine",
+  "k": 2,
+  "corruptions": [
+   "replace ')' with 'double'",
+   "drop line-final ';'"
+  ],
+  "exit": 0,
+  "heldout": "78/78",
+  "token_exact": true,
+  "lossy": false,
+  "seconds": 10.4,
+  "status": "all tests pass"
+ },
+ {
+  "id": "t0033_inventory",
+  "k": 2,
+  "corruptions": [
+   "insert 'double' before '}'",
+   "delete ','"
+  ],
+  "exit": 0,
+  "heldout": "78/78",
+  "token_exact": true,
+  "lossy": false,
+  "seconds": 23.4,
+  "status": "all tests pass"
+ },
+ {
+  "id": "t0035_sparse_matrix",
+  "k": 2,
+  "corruptions": [
+   "unterminated /* comment",
+   "delete ';'"
+  ],
+  "exit": 1,
+  "heldout": "0/78",
+  "token_exact": false,
+  "lossy": true,
+  "seconds": 92.4,
+  "status": "repaired source left the supported subset: no main function"
+ },
+ {
+  "id": "t0036_expression_parser",
+  "k": 1,
+  "corruptions": [
+   "insert '>' before '\"%lld\\n\"'"
+  ],
+  "exit": 0,
+  "heldout": "78/78",
+  "token_exact": true,
+  "lossy": false,
+  "seconds": 0.5,
+  "status": "all tests pass"
+ },
+ {
+  "id": "t0038_graph_engine",
+  "k": 2,
+  "corruptions": [
+   "delete 'size'",
+   "delete 'queue'"
+  ],
+  "exit": 1,
+  "heldout": "0/78",
+  "token_exact": false,
+  "lossy": false,
+  "seconds": 120.1,
+  "status": "repair failed validation: 1/4 tests pass"
+ },
+ {
+  "id": "t0039_inventory",
+  "k": 1,
+  "corruptions": [
+   "duplicate '{'"
+  ],
+  "exit": 0,
+  "heldout": "78/78",
+  "token_exact": false,
+  "lossy": false,
+  "seconds": 0.4,
+  "status": "all tests pass"
+ },
+ {
+  "id": "t0041_sparse_matrix",
+  "k": 2,
+  "corruptions": [
+   "duplicate ']'",
+   "duplicate ','"
+  ],
+  "exit": 0,
+  "heldout": "78/78",
+  "token_exact": true,
+  "lossy": false,
+  "seconds": 26.0,
+  "status": "all tests pass"
+ },
+ {
+  "id": "t0042_expression_parser",
+  "k": 2,
+  "corruptions": [
+   "insert '^' before 'right'",
+   "delete '; }'"
+  ],
+  "exit": 0,
+  "heldout": "78/78",
+  "token_exact": true,
+  "lossy": false,
+  "seconds": 34.2,
+  "status": "all tests pass"
+ },
+ {
+  "id": "t0043_gradebook",
+  "k": 2,
+  "corruptions": [
+   "insert '|' before 'i'",
+   "delete '] ;'"
+  ],
+  "exit": 1,
+  "heldout": "0/78",
+  "token_exact": false,
+  "lossy": false,
+  "seconds": 120.2,
+  "status": "repair failed validation: 3/4 tests pass"
+ },
+ {
+  "id": "t0045_inventory",
+  "k": 1,
+  "corruptions": [
+   "delete ';'"
+  ],
+  "exit": 0,
+  "heldout": "78/78",
+  "token_exact": true,
+  "lossy": false,
+  "seconds": 0.5,
+  "status": "all tests pass"
+ },
+ {
+  "id": "t0047_sparse_matrix",
+  "k": 2,
+  "corruptions": [
+   "confusable for ';'",
+   "replace 'b' with 'char'"
+  ],
+  "exit": 0,
+  "heldout": "78/78",
+  "token_exact": true,
+  "lossy": false,
+  "seconds": 20.7,
+  "status": "all tests pass"
+ },
+ {
+  "id": "t0049_gradebook",
+  "k": 2,
+  "corruptions": [
+   "delete 'i'",
+   "drop closing quote of \"DROP\""
+  ],
+  "exit": 0,
+  "heldout": "78/78",
+  "token_exact": true,
+  "lossy": false,
+  "seconds": 41.3,
+  "status": "all tests pass"
+ },
+ {
+  "id": "t0052_lru_cache",
+  "k": 1,
+  "corruptions": [
+   "delete '}'"
+  ],
+  "exit": 0,
+  "heldout": "78/78",
+  "token_exact": true,
+  "lossy": false,
+  "seconds": 0.4,
+  "status": "all tests pass"
+ },
+ {
+  "id": "t0053_sparse_matrix",
+  "k": 1,
+  "corruptions": [
+   "drop closing quote of \"%d%d%d%d%d\""
+  ],
+  "exit": 0,
+  "heldout": "78/78",
+  "token_exact": true,
+  "lossy": false,
+  "seconds": 0.4,
+  "status": "all tests pass"
+ },
+ {
+  "id": "t0055_gradebook",
+  "k": 2,
+  "corruptions": [
+   "confusable for '('",
+   "delete 'id'"
+  ],
+  "exit": 1,
+  "heldout": "0/78",
+  "token_exact": false,
+  "lossy": false,
+  "seconds": 61.4,
+  "status": "repair failed validation: 3/4 tests pass"
+ },
+ {
+  "id": "t0056_graph_engine",
+  "k": 2,
+  "corruptions": [
+   "replace ';' with ','",
+   "confusable for '('"
+  ],
+  "exit": 0,
+  "heldout": "78/78",
+  "token_exact": true,
+  "lossy": false,
+  "seconds": 1.8,
+  "status": "all tests pass"
+ },
+ {
+  "id": "t0059_sparse_matrix",
+  "k": 1,
+  "corruptions": [
+   "delete '{'"
+  ],
+  "exit": 0,
+  "heldout": "78/78",
+  "token_exact": true,
+  "lossy": false,
+  "seconds": 0.6,
+  "status": "all tests pass"
+ },
+ {
+  "id": "t0060_expression_parser",
+  "k": 2,
+  "corruptions": [
+   "replace ''-'' with '%'",
+   "delete 'char )'"
+  ],
+  "exit": 1,
+  "heldout": "0/78",
+  "token_exact": false,
+  "lossy": false,
+  "seconds": 66.3,
+  "status": "repair failed validation: 0/4 tests pass"
+ },
+ {
+  "id": "t0063_inventory",
+  "k": 2,
+  "corruptions": [
+   "delete 'price'",
+   "replace ')' with 'break'"
+  ],
+  "exit": 1,
+  "heldout": "0/78",
+  "token_exact": false,
+  "lossy": true,
+  "seconds": 113.9,
+  "status": "repaired source left the supported subset: no main function"
+ },
+ {
+  "id": "t0065_sparse_matrix",
+  "k": 2,
+  "corruptions": [
+   "delete '}'",
+   "insert 'int' before ';'"
+  ],
+  "exit": 0,
+  "heldout": "78/78",
+  "token_exact": false,
+  "lossy": false,
+  "seconds": 41.8,
+  "status": "all tests pass"
+ },
+ {
+  "id": "t0066_expression_parser",
+  "k": 2,
+  "corruptions": [
+   "delete ';'",
+   "stray character U+0040"
+  ],
+  "exit": 0,
+  "heldout": "78/78",
+  "token_exact": true,
+  "lossy": false,
+  "seconds": 16.8,
+  "status": "all tests pass"
+ },
+ {
+  "id": "t0068_graph_engine",
+  "k": 1,
+  "corruptions": [
+   "confusable for ')'"
+  ],
+  "exit": 0,
+  "heldout": "78/78",
+  "token_exact": true,
+  "lossy": false,
+  "seconds": 0.4,
+  "status": "all tests pass"
+ },
+ {
+  "id": "t0075_inventory",
+  "k": 1,
+  "corruptions": [
+   "delete 'scanf ('"
+  ],
+  "exit": 1,
+  "heldout": "0/78",
+  "token_exact": false,
+  "lossy": false,
+  "seconds": 120.2,
+  "status": "repair failed validation: 0/4 tests pass"
+ },
+ {
+  "id": "t0076_lru_cache",
+  "k": 1,
+  "corruptions": [
+   "replace ')' with '*'"
+  ],
+  "exit": 0,
+  "heldout": "78/78",
+  "token_exact": true,
+  "lossy": false,
+  "seconds": 1.5,
+  "status": "all tests pass"
+ },
+ {
+  "id": "t0077_sparse_matrix",
+  "k": 1,
+  "corruptions": [
+   "swap 'for' '('"
+  ],
+  "exit": 1,
+  "heldout": "0/78",
+  "token_exact": false,
+  "lossy": false,
+  "seconds": 120.2,
+  "status": "repair failed validation: 3/4 tests pass"
+ },
+ {
+  "id": "t0079_gradebook",
+  "k": 1,
+  "corruptions": [
+   "duplicate ')'"
+  ],
+  "exit": 0,
+  "heldout": "78/78",
+  "token_exact": true,
+  "lossy": false,
+  "seconds": 0.6,
+  "status": "all tests pass"
+ },
+ {
+  "id": "t0084_expression_parser",
+  "k": 1,
+  "corruptions": [
+   "stray character U+0040"
+  ],
+  "exit": 0,
+  "heldout": "78/78",
+  "token_exact": true,
+  "lossy": false,
+  "seconds": 0.4,
+  "status": "all tests pass"
+ },
+ {
+  "id": "t0085_gradebook",
+  "k": 1,
+  "corruptions": [
+   "delete 'else if'"
+  ],
+  "exit": 1,
+  "heldout": "0/78",
+  "token_exact": false,
+  "lossy": false,
+  "seconds": 120.1,
+  "status": "repair failed validation: 0/4 tests pass"
+ },
+ {
+  "id": "t0086_graph_engine",
+  "k": 1,
+  "corruptions": [
+   "duplicate '('"
+  ],
+  "exit": 0,
+  "heldout": "78/78",
+  "token_exact": false,
+  "lossy": false,
+  "seconds": 0.5,
+  "status": "all tests pass"
+ },
+ {
+  "id": "t0087_inventory",
+  "k": 2,
+  "corruptions": [
+   "insert 'for' before 'read_command'",
+   "insert '&' before '('"
+  ],
+  "exit": 0,
+  "heldout": "78/78",
+  "token_exact": true,
+  "lossy": false,
+  "seconds": 25.2,
+  "status": "all tests pass"
+ },
+ {
+  "id": "t0089_sparse_matrix",
+  "k": 1,
+  "corruptions": [
+   "drop closing quote of \"TRANS\""
+  ],
+  "exit": 0,
+  "heldout": "78/78",
+  "token_exact": true,
+  "lossy": false,
+  "seconds": 0.5,
+  "status": "all tests pass"
+ },
+ {
+  "id": "t0093_inventory",
+  "k": 1,
+  "corruptions": [
+   "confusable for ')'"
+  ],
+  "exit": 0,
+  "heldout": "78/78",
+  "token_exact": true,
+  "lossy": false,
+  "seconds": 0.4,
+  "status": "all tests pass"
+ },
+ {
+  "id": "t0094_lru_cache",
+  "k": 1,
+  "corruptions": [
+   "insert 'static' before '=='"
+  ],
+  "exit": 0,
+  "heldout": "78/78",
+  "token_exact": true,
+  "lossy": false,
+  "seconds": 1.6,
+  "status": "all tests pass"
+ },
+ {
+  "id": "t0095_sparse_matrix",
+  "k": 2,
+  "corruptions": [
+   "swap 'a' ';'",
+   "delete '\"ADD\"'"
+  ],
+  "exit": 1,
+  "heldout": "0/78",
+  "token_exact": false,
+  "lossy": true,
+  "seconds": 75.9,
+  "status": "repaired source left the supported subset: no main function"
+ },
+ {
+  "id": "t0097_gradebook",
+  "k": 2,
+  "corruptions": [
+   "unterminated /* comment",
+   "delete ';'"
+  ],
+  "exit": 1,
+  "heldout": "0/78",
+  "token_exact": false,
+  "lossy": false,
+  "seconds": 93.3,
+  "status": "repair failed validation: 1/4 tests pass"
+ },
+ {
+  "id": "t0100_lru_cache",
+  "k": 1,
+  "corruptions": [
+   "delete 'if'"
+  ],
+  "exit": 0,
+  "heldout": "78/78",
+  "token_exact": true,
+  "lossy": false,
+  "seconds": 14.7,
+  "status": "all tests pass"
+ },
+ {
+  "id": "t0102_expression_parser",
+  "k": 1,
+  "corruptions": [
+   "delete ')'"
+  ],
+  "exit": 0,
+  "heldout": "78/78",
+  "token_exact": true,
+  "lossy": false,
+  "seconds": 0.4,
+  "status": "all tests pass"
+ },
+ {
+  "id": "t0104_graph_engine",
+  "k": 2,
+  "corruptions": [
+   "delete '} }'",
+   "swap ';' '++'"
+  ],
+  "exit": 1,
+  "heldout": "0/78",
+  "token_exact": false,
+  "lossy": false,
+  "seconds": 120.3,
+  "status": "repair failed validation: 0/4 tests pass"
+ },
+ {
+  "id": "t0105_inventory",
+  "k": 2,
+  "corruptions": [
+   "delete 'commands'",
+   "delete '( \"ERR\"'"
+  ],
+  "exit": 0,
+  "heldout": "10/78",
+  "token_exact": false,
+  "lossy": false,
+  "seconds": 26.2,
+  "status": "all tests pass"
+ },
+ {
+  "id": "t0106_lru_cache",
+  "k": 1,
+  "corruptions": [
+   "insert 'double' before 'key'"
+  ],
+  "exit": 0,
+  "heldout": "78/78",
+  "token_exact": true,
+  "lossy": false,
+  "seconds": 1.6,
+  "status": "all tests pass"
+ },
+ {
+  "id": "t0108_expression_parser",
+  "k": 1,
+  "corruptions": [
+   "drop line-final ';'"
+  ],
+  "exit": 0,
+  "heldout": "78/78",
+  "token_exact": true,
+  "lossy": false,
+  "seconds": 0.4,
+  "status": "all tests pass"
+ },
+ {
+  "id": "t0110_graph_engine",
+  "k": 1,
+  "corruptions": [
+   "replace 'step' with '^'"
+  ],
+  "exit": 0,
+  "heldout": "78/78",
+  "token_exact": false,
+  "lossy": false,
+  "seconds": 10.5,
+  "status": "all tests pass"
+ },
+ {
+  "id": "t0111_inventory",
+  "k": 2,
+  "corruptions": [
+   "swap '(' 'strcmp'",
+   "stray character U+005C"
+  ],
+  "exit": 0,
+  "heldout": "78/78",
+  "token_exact": true,
+  "lossy": false,
+  "seconds": 24.2,
+  "status": "all tests pass"
+ },
+ {
+  "id": "t0113_sparse_matrix",
+  "k": 2,
+  "corruptions": [
+   "delete 'columns'",
+   "confusable for ')'"
+  ],
+  "exit": 0,
+  "heldout": "78/78",
+  "token_exact": true,
+  "lossy": false,
+  "seconds": 19.9,
+  "status": "all tests pass"
+ },
+ {
+  "id": "t0117_inventory",
+  "k": 1,
+  "corruptions": [
+   "delete 'item_count ;'"
+  ],
+  "exit": 1,
+  "heldout": "0/78",
+  "token_exact": false,
+  "lossy": false,
+  "seconds": 53.3,
+  "status": "repair failed validation: 2/4 tests pass"
+ }
+]

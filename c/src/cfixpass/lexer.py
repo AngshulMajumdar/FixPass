@@ -1,6 +1,8 @@
 """A tolerant C lexer: never fails, marks unterminated literals and comments as ERROR tokens."""
 from __future__ import annotations
 
+import functools
+import re
 from dataclasses import dataclass
 
 KEYWORDS = frozenset('''auto break case char const continue default do double else enum extern float for goto if inline int long
@@ -30,24 +32,39 @@ def _ident_part(c):
     return c.isalnum() or c == '_'
 
 
+_OPS_RE = '|'.join(re.escape(o) for o in OPS)
+_MASTER = re.compile(r"""
+  (?P<nl>\n)
+| (?P<ws>[^\S\n]+)
+| (?P<lc>//[^\n]*)
+| (?P<bc>/\*)
+| (?P<pref>(?:u8|[LuU])(?=["']))
+| (?P<id>[^\W\d]\w*)
+| (?P<num>(?:\d|\.\d))
+| (?P<q>["'])
+| (?P<op>""" + _OPS_RE + r""")
+""", re.X)
+
+
+@functools.lru_cache(maxsize=256)
 def lex(src: str):
+    """Tokens of ``src`` (cached: the syntax search lexes the same candidate for the locality check and the score;
+    callers must not modify the returned list)."""
     toks = []
     i, n = 0, len(src)
     at_line_start = True
+    match = _MASTER.match
     while i < n:
-        c = src[i]
-        if c == '\n':
+        m = match(src, i)
+        kind = m.lastgroup if m else None
+        if kind == 'nl':
             at_line_start = True
             i += 1
             continue
-        if c.isspace():
-            i += 1
+        if kind == 'ws' or kind == 'lc':
+            i = m.end()
             continue
-        if c == '/' and i + 1 < n and src[i + 1] == '/':
-            j = src.find('\n', i)
-            i = n if j < 0 else j
-            continue
-        if c == '/' and i + 1 < n and src[i + 1] == '*':
+        if kind == 'bc':
             j = src.find('*/', i + 2)
             if j < 0:
                 toks.append(Tok(ERROR, src[i:i + 2], i, i + 2, True))
@@ -55,6 +72,7 @@ def lex(src: str):
                 continue
             i = j + 2
             continue
+        c = src[i]
         if c == '#' and at_line_start:
             # a preprocessor directive is one token (line splices included)
             j = i
@@ -68,27 +86,27 @@ def lex(src: str):
                     continue
                 break
             text = src[i:k]
-            # strip a trailing // comment from the token text
             toks.append(Tok(PP, text.rstrip(), i, i + len(text.rstrip())))
             i = k
             continue
         at_line_start = False
-        if _ident_start(c):
+        if kind == 'pref':
+            i0 = i
+            q = src[m.end()]
+            tok = _quoted(src, m.end(), q)
+            toks.append(Tok(tok.kind, src[i0:tok.end], i0, tok.end, tok.unterminated))
+            i = tok.end
+            continue
+        if kind == 'id' and _ident_start(c):
             j = i + 1
             while j < n and _ident_part(src[j]):
                 j += 1
-            # string/char prefixes L"", u8"" etc.
-            if j < n and src[j] in '"\'' and src[i:j] in ('L', 'u', 'U', 'u8'):
-                i0 = i
-                i = j
-                tok = _quoted(src, i, src[j])
-                toks.append(Tok(tok.kind, src[i0:tok.end], i0, tok.end, tok.unterminated))
-                i = tok.end
-                continue
             w = src[i:j]
             toks.append(Tok(KEYWORD if w in KEYWORDS else IDENT, w, i, j))
             i = j
             continue
+        if kind == 'num' or (kind == 'id' and not _ident_start(c)):
+            pass
         if c.isdigit() or (c == '.' and i + 1 < n and src[i + 1].isdigit()):
             # pp-number: digits, letters, '_', '.', and a sign after an exponent letter
             hexnum = src[i:i + 2].lower() == '0x'
@@ -109,14 +127,15 @@ def lex(src: str):
             toks.append(tok)
             i = tok.end
             continue
-        for op in OPS:
-            if src.startswith(op, i):
-                toks.append(Tok(OP, op, i, i + len(op)))
-                i += len(op)
-                break
-        else:
-            toks.append(Tok(ERROR, c, i, i + 1))
+        if kind == 'op':
+            toks.append(Tok(OP, m.group(), i, m.end()))
+            i = m.end()
+            continue
+        if c.isspace():
             i += 1
+            continue
+        toks.append(Tok(ERROR, c, i, i + 1))
+        i += 1
     return toks
 
 

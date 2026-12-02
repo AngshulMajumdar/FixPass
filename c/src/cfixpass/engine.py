@@ -23,6 +23,9 @@ WINDOW = int(os.environ.get('CFIXPASS_WINDOW', 80))
 MAX_ROUNDS = int(os.environ.get('CFIXPASS_MAX_ROUNDS', 30))
 PAIR_POOL = int(os.environ.get('CFIXPASS_PAIR_POOL', 24))
 BACKTRACK_BUDGET = int(os.environ.get('CFIXPASS_BACKTRACK_BUDGET', 400))
+# Ablation switches, for the evaluation only (comma-separated): rules, localization, crash, partial, pairs,
+# backtrack, ties, holes. Each turns off one component; the default is none.
+ABLATE = frozenset(x.strip() for x in os.environ.get('CFIXPASS_ABLATE', '').split(',') if x.strip())
 
 
 class Eval:
@@ -113,7 +116,7 @@ class Engine:
                 with self.lock:
                     self.test_runs += 1
                 e.res[i] = o
-                e.score += o.score()
+                e.score += o.score() if 'partial' not in ABLATE else (2.0 if o.passed else 0.0)
                 if o.passed:
                     e.passed.add(i)
                 if o.timeout:
@@ -207,8 +210,9 @@ class Engine:
             self.report['lossy_syntax_repair'] = True
         if cr.failure:
             return self.finish(1, cr.failure, src, None)
-        holes = cr.holes
-        src = self.static_rules(src, holes)
+        holes = cr.holes if 'holes' not in ABLATE else []
+        if 'rules' not in ABLATE:
+            src = self.static_rules(src, holes)
         if self.tests:
             src = self.search(src, holes)
         return self.finalize(original, src, out_binary, cr.signatures)
@@ -246,7 +250,7 @@ class Engine:
                 ns = best.apply(src)
                 entry['after'] = line_text(ns, best.start)
                 shift_all(holes, best)
-                if len(ties) > 1 and all((t.start, t.end) == (best.start, best.end) for t in ties):
+                if 'holes' not in ABLATE and len(ties) > 1 and all((t.start, t.end) == (best.start, best.end) for t in ties):
                     holes.append(Hole(best.start, best.start + len(best.text), [t.text for t in ties], f.rule))
                     entry['tied_alternatives'] = len(ties)
                 src = ns
@@ -259,7 +263,7 @@ class Engine:
     def rank(self, base, base_eval, holes):
         cov = self.evaluate(base, coverage=True)
         susp, stmts = None, []
-        if cov is not None and cov.inst is not None and cov.inst.stmts:
+        if 'localization' not in ABLATE and cov is not None and cov.inst is not None and cov.inst.stmts:
             stmts = cov.inst.stmts
             n = len(stmts)
             failing_total = len(self.tests) - len(base_eval.passed)
@@ -275,7 +279,8 @@ class Engine:
                         else:
                             ef[k] += 1
             susp = [ef[k] / math.sqrt(failing_total * (ef[k] + ep[k])) if failing_total and ef[k] else 0.0 for k in range(n)]
-            self.crash_boost(cov, base_eval, stmts, susp)
+            if 'crash' not in ABLATE:
+                self.crash_boost(cov, base_eval, stmts, susp)
         unit = self.front.analyze(base)
         cands = mutations.generate(unit)
         for h in holes:
@@ -484,11 +489,11 @@ class Engine:
             stats = [0, 0]
             best = self.scan(src, ranked, cur, None, tried, viable, ROUND_BUDGET, stats)
             log = {}
-            if best is not None:
+            if best is not None and 'ties' not in ABLATE:
                 best = self.disambiguate(best, log)
             bstats = [0, 0]
             bt_log = []
-            if best is None and undo:
+            if best is None and undo and 'backtrack' not in ABLATE:
                 for ui in range(len(undo) - 1, -1, -1):
                     if best is not None or self.out_of_time():
                         break
@@ -515,7 +520,7 @@ class Engine:
                         best = hb
                         del undo[ui]
             pairs = 0
-            if best is None and len(viable) >= 2:
+            if best is None and len(viable) >= 2 and 'pairs' not in ABLATE:
                 viable.sort(key=lambda h: -h.s)
                 pool = viable[:PAIR_POOL]
                 combos = []

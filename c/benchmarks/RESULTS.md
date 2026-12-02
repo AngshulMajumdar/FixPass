@@ -17,7 +17,7 @@ Standard C program-repair benchmarks. No model is used: every repair comes from 
 | syllables | 21 | 2 | 0 | 55.0% |
 | **all** | 532 | 204 (38.3%) | 108 (20.3%) | 90.6% |
 
-228 distinct sources; median 17.2 s per source; 9 defects excluded because the original passes here.
+228 distinct sources; median 17.0 s per source; 9 defects excluded because the original passes here.
 
 ### Repair with the white-box suite, black-box suite held out
 
@@ -31,7 +31,7 @@ Standard C program-repair benchmarks. No model is used: every repair comes from 
 | syllables | 29 | 16 | 16 | 100.0% |
 | **all** | 606 | 311 (51.3%) | 155 (25.6%) | 90.6% |
 
-264 distinct sources; median 7.7 s per source; 15 defects excluded because the original passes here.
+264 distinct sources; median 7.5 s per source; 15 defects excluded because the original passes here.
 
 ### Published baselines (IntroClass)
 
@@ -63,8 +63,37 @@ GenProg and TrpAutoRepair ran 20 random seeds per defect, AE one deterministic r
 | Lab-12 | 60 | 25 | 12 |
 | **all** | 653 | 207 (31.7%) | 105 (16.1%) |
 
-8 programs whose recorded failure does not reproduce here are excluded; median 15.9 s per program.
+8 programs whose recorded failure does not reproduce here are excluded; median 16.8 s per program.
 
-Of the plausible patches, 8 fail some tests when the program is rebuilt with gcc's default flags: the programs have stack memory errors, and with the default stack protector (the tool builds with -fno-stack-protector) 5 of them abort and 3 print different output. For 13 plausible patches the student's correct version itself fails on every perturbed input, so differential testing has nothing to compare; they are counted as not agreeing.
+For 13 plausible patches the student's correct version itself fails on every perturbed input, so differential testing has nothing to compare; they are counted as not agreeing.
 
 Published baseline (ITSP study, Table 2): GenProg, AE, Prophet and Angelix together, each with 15 minutes per program, repaired **208 of 661 (31%)**.
+
+## Ablation
+
+`python3 scripts/introclass.py run --suite blackbox --ablate X` and `python3 scripts/itsp.py run --ablate X`, then `report --ablate X`, switch off one component of the search (environment variable `CFIXPASS_ABLATE`) and write `benchmarks/*/ablation/X.json`; per-source results are in `results_blackbox_ablate_X.json` and `ablate_X_part0.json`. Same protocol and budget as above.
+
+| Switched off | Benchmark | Full FixPass | Switched off |
+|---|---|---|---|
+| pairs | IntroClass black-box (plausible / all held-out) | 204 / 108 | 117 / 92 |
+| partial (0/1 test scores) | ITSP (plausible / agree) | 207 / 105 | 204 / 102 |
+| crash (crash-site boost) | ITSP (plausible / agree) | 207 / 105 | 206 / 104 |
+
+Without the pair search, *median* drops from 88 to 11 defects: its bugs typically need two operators of one condition changed together, and all 77 lost defects end one test short. On ITSP, partial credit is worth 3 repairs and the crash-site boost 1 (a loop that runs past the end of a string, failing all 8 tests).
+
+## Syntax stress test
+
+`scripts/stress_syntax.py`. Six console programs of 184-227 lines (`benchmarks/syntax_programs`: expression parser, grade book, graph algorithms, inventory, LRU cache, sparse matrices), each with 4 visible and 78 validation tests. 600 files, each one of the programs with 1-5 random corruptions (seed 2026): token deletion, insertion, replacement, swap, duplication, smart quotes and other confusable characters, unterminated strings and comments, string literals in single quotes, stray characters, dropped line-final tokens. 555 of them fail to parse (the other 45 remain valid C and are excluded). Compile stages only, no tests. *Compile* means clang reports no error and gcc builds the file. *Token-exact* means the repaired file has the same token sequence as the original program.
+
+| Corruptions | Files | Parse after repair | Compile after repair | Token-exact | Lossy (code deleted) |
+|---|---|---|---|---|---|
+| 1 | 140 | 140 | 136 | 97 | 5 |
+| 2 | 152 | 152 | 140 | 48 | 21 |
+| 3 | 92 | 92 | 76 | 7 | 23 |
+| 4 | 82 | 82 | 58 | 4 | 31 |
+| 5 | 89 | 89 | 57 | 3 | 40 |
+| **all** | 555 | 555 (100.0%) | 467 (84.1%) | 159 (28.6%) | 120 (21.6%) |
+
+Time per file: median 33.43 s, mean 40.47 s, max 180.08 s (2 vCPU, one file per process).
+
+Full pipeline with the 4 visible tests on 60 of the files with 1-2 corruptions: 43 are released (compile and pass all visible tests), 42 pass all 78 held-out tests (25 of 30 with a single corruption), 36 are token-exact and 4 lossy (`benchmarks/syntax_stress/full_pipeline.json`).

@@ -58,7 +58,7 @@
   "pass_all_heldout": 108,
   "rejected_by_gate": 0,
   "mean_heldout_pass_rate": 0.906,
-  "median_seconds_per_distinct_source": 17.2
+  "median_seconds_per_distinct_source": 17.0
  },
  "whitebox": {
   "defects": 606,
@@ -119,6 +119,6 @@
   "pass_all_heldout": 155,
   "rejected_by_gate": 0,
   "mean_heldout_pass_rate": 0.906,
-  "median_seconds_per_distinct_source": 7.7
+  "median_seconds_per_distinct_source": 7.5
  }
 }

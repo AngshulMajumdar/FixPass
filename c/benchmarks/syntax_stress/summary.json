@@ -1,0 +1,107 @@
+{
+ "trials_run": 600,
+ "with_syntax_error": 555,
+ "corrupted_but_still_parsing": 45,
+ "all": {
+  "n": 555,
+  "parse": 555,
+  "compiles": 467,
+  "token_exact": 159,
+  "lossy": 120
+ },
+ "mean_seconds": 40.47,
+ "median_seconds": 33.43,
+ "max_seconds": 180.08,
+ "by_corruption_count": {
+  "1": {
+   "n": 140,
+   "parse": 140,
+   "compiles": 136,
+   "token_exact": 97,
+   "lossy": 5
+  },
+  "2": {
+   "n": 152,
+   "parse": 152,
+   "compiles": 140,
+   "token_exact": 48,
+   "lossy": 21
+  },
+  "3": {
+   "n": 92,
+   "parse": 92,
+   "compiles": 76,
+   "token_exact": 7,
+   "lossy": 23
+  },
+  "4": {
+   "n": 82,
+   "parse": 82,
+   "compiles": 58,
+   "token_exact": 4,
+   "lossy": 31
+  },
+  "5": {
+   "n": 89,
+   "parse": 89,
+   "compiles": 57,
+   "token_exact": 3,
+   "lossy": 40
+  }
+ },
+ "by_case": {
+  "expression_parser": {
+   "n": 93,
+   "parse": 93,
+   "compiles": 74,
+   "token_exact": 26,
+   "lossy": 26
+  },
+  "gradebook": {
+   "n": 95,
+   "parse": 95,
+   "compiles": 82,
+   "token_exact": 27,
+   "lossy": 14
+  },
+  "graph_engine": {
+   "n": 89,
+   "parse": 89,
+   "compiles": 78,
+   "token_exact": 20,
+   "lossy": 17
+  },
+  "inventory": {
+   "n": 91,
+   "parse": 91,
+   "compiles": 84,
+   "token_exact": 33,
+   "lossy": 13
+  },
+  "lru_cache": {
+   "n": 93,
+   "parse": 93,
+   "compiles": 77,
+   "token_exact": 28,
+   "lossy": 17
+  },
+  "sparse_matrix": {
+   "n": 94,
+   "parse": 94,
+   "compiles": 72,
+   "token_exact": 25,
+   "lossy": 33
+  }
+ },
+ "full_pipeline": {
+  "n": 60,
+  "exit_0_all_visible_pass": 43,
+  "all_heldout_pass": 42,
+  "token_exact": 36,
+  "lossy": 4,
+  "k1": {
+   "n": 30,
+   "all_heldout_pass": 25
+  }
+ }
+}

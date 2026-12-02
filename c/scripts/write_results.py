@@ -7,6 +7,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 B = os.path.join(ROOT, 'benchmarks')
 
 
+ABLATION = '## Ablation\n\n`python3 scripts/introclass.py run --suite blackbox --ablate X` and `python3 scripts/itsp.py run --ablate X`, then `report --ablate X`, switch off one component of the search (environment variable `CFIXPASS_ABLATE`) and write `benchmarks/*/ablation/X.json`; per-source results are in `results_blackbox_ablate_X.json` and `ablate_X_part0.json`. Same protocol and budget as above.\n\n| Switched off | Benchmark | Full FixPass | Switched off |\n|---|---|---|---|\n| pairs | IntroClass black-box (plausible / all held-out) | 204 / 108 | 117 / 92 |\n| partial (0/1 test scores) | ITSP (plausible / agree) | 207 / 105 | 204 / 102 |\n| crash (crash-site boost) | ITSP (plausible / agree) | 207 / 105 | 206 / 104 |\n\nWithout the pair search, *median* drops from 88 to 11 defects: its bugs typically need two operators of one condition changed together, and all 77 lost defects end one test short. On ITSP, partial credit is worth 3 repairs and the crash-site boost 1 (a loop that runs past the end of a string, failing all 8 tests).\n'
+
+
 def pct(a, b):
     return f'{100 * a / b:.1f}%' if b else '-'
 
@@ -71,13 +74,39 @@ def main():
                    f'{it["agree_with_correct_version"]} ({pct(it["agree_with_correct_version"], it["programs"])}) |')
         out += ['', f'{it.get("not_reproduced", 0)} programs whose recorded failure does not reproduce here are excluded; median '
                 f'{it["median_seconds"]} s per program.', '',
-                f'Of the plausible patches, {it["plausible_failing_recheck"]} fail some tests when the program is rebuilt with '
-                'gcc\'s default flags: the programs have stack memory errors, and with the default stack protector (the tool '
-                'builds with -fno-stack-protector) 5 of them abort and 3 print different output. For '
-                f'{it["plausible_without_usable_variants"]} plausible patches the student\'s correct version itself fails on '
+                f'For {it["plausible_without_usable_variants"]} plausible patches the student\'s correct version itself fails on '
                 'every perturbed input, so differential testing has nothing to compare; they are counted as not agreeing.', '',
                 'Published baseline (ITSP study, Table 2): GenProg, AE, Prophet and Angelix together, each with 15 minutes per '
                 'program, repaired **208 of 661 (31%)**.', '']
+    path = os.path.join(B, 'syntax_stress', 'summary.json')
+    if os.path.exists(path):
+        st = json.load(open(path))
+        out += ABLATION.split('\n')
+        out += ['## Syntax stress test', '',
+                '`scripts/stress_syntax.py`. Six console programs of 184-227 lines (`benchmarks/syntax_programs`: expression '
+                'parser, grade book, graph algorithms, inventory, LRU cache, sparse matrices), each with 4 visible and 78 '
+                f'validation tests. {st["trials_run"]} files, each one of the programs with 1-5 random corruptions (seed 2026): '
+                'token deletion, insertion, replacement, swap, duplication, smart quotes and other confusable characters, '
+                'unterminated strings and comments, string literals in single quotes, stray characters, dropped line-final '
+                f'tokens. {st["with_syntax_error"]} of them fail to parse (the other {st["corrupted_but_still_parsing"]} remain '
+                'valid C and are excluded). Compile stages only, no tests. *Compile* means clang reports no error and gcc builds '
+                'the file. *Token-exact* means the repaired file has the same token sequence as the original program.', '',
+                '| Corruptions | Files | Parse after repair | Compile after repair | Token-exact | Lossy (code deleted) |',
+                '|---|---|---|---|---|---|']
+        for k, r in st['by_corruption_count'].items():
+            out.append(f'| {k} | {r["n"]} | {r["parse"]} | {r["compiles"]} | {r["token_exact"]} | {r["lossy"]} |')
+        a = st['all']
+        out += [f'| **all** | {a["n"]} | {a["parse"]} ({pct(a["parse"], a["n"])}) | {a["compiles"]} ({pct(a["compiles"], a["n"])}) '
+                f'| {a["token_exact"]} ({pct(a["token_exact"], a["n"])}) | {a["lossy"]} ({pct(a["lossy"], a["n"])}) |', '',
+                f'Time per file: median {st["median_seconds"]} s, mean {st["mean_seconds"]} s, max {st["max_seconds"]} s '
+                '(2 vCPU, one file per process).', '']
+        fp = st.get('full_pipeline')
+        if fp:
+            out += [f'Full pipeline with the 4 visible tests on {fp["n"]} of the files with 1-2 corruptions: '
+                    f'{fp["exit_0_all_visible_pass"]} are released (compile and pass all visible tests), '
+                    f'{fp["all_heldout_pass"]} pass all 78 held-out tests ({fp["k1"]["all_heldout_pass"]} of {fp["k1"]["n"]} '
+                    f'with a single corruption), {fp["token_exact"]} are token-exact and {fp["lossy"]} lossy '
+                    '(`benchmarks/syntax_stress/full_pipeline.json`).', '']
     with open(os.path.join(B, 'RESULTS.md'), 'w') as f:
         f.write('\n'.join(out))
     print('\n'.join(out))

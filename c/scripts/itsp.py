@@ -114,7 +114,7 @@ def prepare(args):
 def run(args):
     cases = json.load(open(os.path.join(OUT, 'cases.json')))
     problems = json.load(open(os.path.join(OUT, 'tests.json')))
-    res_path = os.path.join(OUT, f'results_part{args.part}.json')
+    res_path = os.path.join(OUT, f'results_part{args.part}.json' if not args.ablate else f'ablate_{args.ablate}_part{args.part}.json')
     results = json.load(open(res_path)) if os.path.exists(res_path) else {}
     todo = [c for i, c in enumerate(cases) if i % args.parts == args.part]
     for n, c in enumerate(todo):
@@ -128,7 +128,7 @@ def run(args):
         t0 = time.time()
         p = subprocess.run([sys.executable, '-m', 'cfixpass.cli', src_path, '--tests', tfile, '--work-dir',
                             os.path.join(work, 'w'), '--time-budget', str(args.budget)], capture_output=True, text=True,
-                           cwd=work, env=dict(os.environ, PYTHONPATH=os.path.join(ROOT, 'src')))
+                           cwd=work, env=dict(os.environ, PYTHONPATH=os.path.join(ROOT, 'src'), CFIXPASS_ABLATE=args.ablate))
         secs = time.time() - t0
         rep = {}
         rp = os.path.join(work, 'w', 'report.json')
@@ -174,7 +174,7 @@ def unified(a, b):
 def report(args):
     cases = json.load(open(os.path.join(OUT, 'cases.json')))
     results = {}
-    for f in glob.glob(os.path.join(OUT, 'results_part*.json')):
+    for f in glob.glob(os.path.join(OUT, 'results_part*.json' if not args.ablate else f'ablate_{args.ablate}_part*.json')):
         results.update(json.load(open(f)))
     labs = sorted({c['lab'] for c in cases}, key=lambda l: int(l.split('-')[1]))
     s = {'programs': len(cases), 'attempted': len(results), 'by_lab': {}}
@@ -197,6 +197,12 @@ def report(args):
             s['median_seconds'] = secs[len(secs) // 2] if secs else None
         else:
             s['by_lab'][lab] = row
+    if args.ablate:
+        s['ablate'] = args.ablate
+        os.makedirs(os.path.join(OUT, 'ablation'), exist_ok=True)
+        json.dump(s, open(os.path.join(OUT, 'ablation', f'{args.ablate}.json'), 'w'), indent=1)
+        print(json.dumps(s, indent=1))
+        return
     json.dump(s, open(os.path.join(OUT, 'summary.json'), 'w'), indent=1)
     print(json.dumps(s, indent=1))
 
@@ -209,6 +215,7 @@ def main():
     ap.add_argument('--part', type=int, default=0)
     ap.add_argument('--parts', type=int, default=1)
     ap.add_argument('--redo', action='store_true')
+    ap.add_argument('--ablate', default='', help='turn off one component (evaluation only; see engine.ABLATE)')
     a = ap.parse_args()
     {'prepare': prepare, 'run': run, 'report': report}[a.cmd](a)
 

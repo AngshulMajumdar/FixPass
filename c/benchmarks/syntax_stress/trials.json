@@ -1,0 +1,5753 @@
+[
+ {
+  "id": "t0000_expression_parser",
+  "case": "expression_parser",
+  "k": 1,
+  "corruptions": [
+   "replace '{' with '-='"
+  ]
+ },
+ {
+  "id": "t0001_gradebook",
+  "case": "gradebook",
+  "k": 4,
+  "corruptions": [
+   "string \"SCORE\" written with single quotes",
+   "replace 'class_summary' with 'else'",
+   "drop closing quote of \"RANK\"",
+   "delete '} }'"
+  ]
+ },
+ {
+  "id": "t0002_graph_engine",
+  "case": "graph_engine",
+  "k": 3,
+  "corruptions": [
+   "insert 'int' before ';'",
+   "delete ')'",
+   "replace 'i' with 'double'"
+  ]
+ },
+ {
+  "id": "t0003_inventory",
+  "case": "inventory",
+  "k": 2,
+  "corruptions": [
+   "delete '}'",
+   "insert '^' before 'price'"
+  ]
+ },
+ {
+  "id": "t0004_lru_cache",
+  "case": "lru_cache",
+  "k": 5,
+  "corruptions": [
+   "drop line-final ';'",
+   "swap '&' 'commands'",
+   "delete ')'",
+   "insert '=' before '('",
+   "delete 'cache'"
+  ]
+ },
+ {
+  "id": "t0005_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 4,
+  "corruptions": [
+   "insert '>=' before '('",
+   "insert 'if' before 'column'",
+   "replace '&' with '{'",
+   "replace '->' with 'int'"
+  ]
+ },
+ {
+  "id": "t0006_expression_parser",
+  "case": "expression_parser",
+  "k": 2,
+  "corruptions": [
+   "stray character U+005C",
+   "replace '{' with '--'"
+  ]
+ },
+ {
+  "id": "t0007_gradebook",
+  "case": "gradebook",
+  "k": 3,
+  "corruptions": [
+   "confusable for ')'",
+   "confusable for ';'",
+   "replace '<=' with '--'"
+  ]
+ },
+ {
+  "id": "t0008_graph_engine",
+  "case": "graph_engine",
+  "k": 1,
+  "corruptions": [
+   "swap '{' '0'"
+  ]
+ },
+ {
+  "id": "t0009_inventory",
+  "case": "inventory",
+  "k": 2,
+  "corruptions": [
+   "delete ') {'",
+   "replace '.' with 'double'"
+  ]
+ },
+ {
+  "id": "t0010_lru_cache",
+  "case": "lru_cache",
+  "k": 2,
+  "corruptions": [
+   "duplicate '}'",
+   "replace '[' with '%'"
+  ]
+ },
+ {
+  "id": "t0011_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 5,
+  "corruptions": [
+   "delete '>='",
+   "duplicate ';'",
+   "drop line-final ';'",
+   "stray character U+005C",
+   "insert '--' before ';'"
+  ]
+ },
+ {
+  "id": "t0012_expression_parser",
+  "case": "expression_parser",
+  "k": 2,
+  "corruptions": [
+   "confusable for ')'",
+   "duplicate ';'"
+  ]
+ },
+ {
+  "id": "t0013_gradebook",
+  "case": "gradebook",
+  "k": 1,
+  "corruptions": [
+   "insert ']' before 'order'"
+  ]
+ },
+ {
+  "id": "t0014_graph_engine",
+  "case": "graph_engine",
+  "k": 2,
+  "corruptions": [
+   "insert '>' before '=='",
+   "drop closing quote of \"%d%d\""
+  ]
+ },
+ {
+  "id": "t0015_inventory",
+  "case": "inventory",
+  "k": 1,
+  "corruptions": [
+   "stray character U+005C"
+  ]
+ },
+ {
+  "id": "t0016_lru_cache",
+  "case": "lru_cache",
+  "k": 1,
+  "corruptions": [
+   "delete 'count --'"
+  ]
+ },
+ {
+  "id": "t0017_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 2,
+  "corruptions": [
+   "replace 'column' with ';'",
+   "delete 'if'"
+  ]
+ },
+ {
+  "id": "t0018_expression_parser",
+  "case": "expression_parser",
+  "k": 3,
+  "corruptions": [
+   "stray character U+0040",
+   "confusable for '('",
+   "delete 'char'"
+  ]
+ },
+ {
+  "id": "t0019_gradebook",
+  "case": "gradebook",
+  "k": 3,
+  "corruptions": [
+   "duplicate ';'",
+   "delete '0'",
+   "duplicate 'students'"
+  ]
+ },
+ {
+  "id": "t0020_graph_engine",
+  "case": "graph_engine",
+  "k": 3,
+  "corruptions": [
+   "duplicate 'source'",
+   "replace ']' with '--'",
+   "delete '{'"
+  ]
+ },
+ {
+  "id": "t0021_inventory",
+  "case": "inventory",
+  "k": 3,
+  "corruptions": [
+   "insert '<=' before '}'",
+   "stray character U+005C",
+   "insert '=' before '('"
+  ]
+ },
+ {
+  "id": "t0022_lru_cache",
+  "case": "lru_cache",
+  "k": 3,
+  "corruptions": [
+   "insert ']' before 'static'",
+   "string \"%d\\n\" written with single quotes",
+   "duplicate '{'"
+  ]
+ },
+ {
+  "id": "t0023_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 5,
+  "corruptions": [
+   "delete 'matrix'",
+   "insert '%' before 'printf'",
+   "insert '{' before ')'",
+   "unterminated /* comment",
+   "swap 'b' ','"
+  ]
+ },
+ {
+  "id": "t0024_expression_parser",
+  "case": "expression_parser",
+  "k": 1,
+  "corruptions": [
+   "swap 'Parser' '*'"
+  ]
+ },
+ {
+  "id": "t0025_gradebook",
+  "case": "gradebook",
+  "k": 1,
+  "corruptions": [
+   "swap '100' '&&'"
+  ]
+ },
+ {
+  "id": "t0026_graph_engine",
+  "case": "graph_engine",
+  "k": 2,
+  "corruptions": [
+   "duplicate ')'",
+   "replace ']' with '.'"
+  ]
+ },
+ {
+  "id": "t0027_inventory",
+  "case": "inventory",
+  "k": 1,
+  "corruptions": [
+   "delete '0'"
+  ]
+ },
+ {
+  "id": "t0028_lru_cache",
+  "case": "lru_cache",
+  "k": 3,
+  "corruptions": [
+   "replace 'next' with 'static'",
+   "replace '(' with 'while'",
+   "delete 'capacity'"
+  ]
+ },
+ {
+  "id": "t0029_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 3,
+  "corruptions": [
+   "confusable for ';'",
+   "duplicate 'a'",
+   "insert '>=' before 'static'"
+  ]
+ },
+ {
+  "id": "t0030_expression_parser",
+  "case": "expression_parser",
+  "k": 3,
+  "corruptions": [
+   "drop closing quote of \"ERROR\"",
+   "delete '('",
+   "insert '--' before '('"
+  ]
+ },
+ {
+  "id": "t0031_gradebook",
+  "case": "gradebook",
+  "k": 5,
+  "corruptions": [
+   "insert '>' before '&'",
+   "replace '(' with '||'",
+   "replace '(' with '->'",
+   "confusable for ';'",
+   "unterminated /* comment"
+  ]
+ },
+ {
+  "id": "t0032_graph_engine",
+  "case": "graph_engine",
+  "k": 2,
+  "corruptions": [
+   "replace ')' with 'double'",
+   "drop line-final ';'"
+  ]
+ },
+ {
+  "id": "t0033_inventory",
+  "case": "inventory",
+  "k": 2,
+  "corruptions": [
+   "insert 'double' before '}'",
+   "delete ','"
+  ]
+ },
+ {
+  "id": "t0034_lru_cache",
+  "case": "lru_cache",
+  "k": 4,
+  "corruptions": [
+   "replace '.' with 'if'",
+   "swap '*' 'node'",
+   "duplicate ';'",
+   "delete 'previous'"
+  ]
+ },
+ {
+  "id": "t0035_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 2,
+  "corruptions": [
+   "unterminated /* comment",
+   "delete ';'"
+  ]
+ },
+ {
+  "id": "t0036_expression_parser",
+  "case": "expression_parser",
+  "k": 1,
+  "corruptions": [
+   "insert '>' before '\"%lld\\n\"'"
+  ]
+ },
+ {
+  "id": "t0037_gradebook",
+  "case": "gradebook",
+  "k": 4,
+  "corruptions": [
+   "replace 'if' with '*'",
+   "insert '&' before 'student'",
+   "insert ')' before ';'",
+   "replace 'locate_student' with '-'"
+  ]
+ },
+ {
+  "id": "t0038_graph_engine",
+  "case": "graph_engine",
+  "k": 2,
+  "corruptions": [
+   "delete 'size'",
+   "delete 'queue'"
+  ]
+ },
+ {
+  "id": "t0039_inventory",
+  "case": "inventory",
+  "k": 1,
+  "corruptions": [
+   "duplicate '{'"
+  ]
+ },
+ {
+  "id": "t0040_lru_cache",
+  "case": "lru_cache",
+  "k": 3,
+  "corruptions": [
+   "insert '||' before 'capacity'",
+   "stray character U+005C",
+   "swap 'node' '='"
+  ]
+ },
+ {
+  "id": "t0041_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 2,
+  "corruptions": [
+   "duplicate ']'",
+   "duplicate ','"
+  ]
+ },
+ {
+  "id": "t0042_expression_parser",
+  "case": "expression_parser",
+  "k": 2,
+  "corruptions": [
+   "insert '^' before 'right'",
+   "delete '; }'"
+  ]
+ },
+ {
+  "id": "t0043_gradebook",
+  "case": "gradebook",
+  "k": 2,
+  "corruptions": [
+   "insert '|' before 'i'",
+   "delete '] ;'"
+  ]
+ },
+ {
+  "id": "t0044_graph_engine",
+  "case": "graph_engine",
+  "k": 5,
+  "corruptions": [
+   "insert '<=' before '0'",
+   "swap 'distance' '['",
+   "replace 'vertices' with '|'",
+   "swap 'source' ','",
+   "delete 'void'"
+  ]
+ },
+ {
+  "id": "t0045_inventory",
+  "case": "inventory",
+  "k": 1,
+  "corruptions": [
+   "delete ';'"
+  ]
+ },
+ {
+  "id": "t0046_lru_cache",
+  "case": "lru_cache",
+  "k": 3,
+  "corruptions": [
+   "swap 'cache' '.'",
+   "delete '->'",
+   "insert '==' before 'node'"
+  ]
+ },
+ {
+  "id": "t0047_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 2,
+  "corruptions": [
+   "confusable for ';'",
+   "replace 'b' with 'char'"
+  ]
+ },
+ {
+  "id": "t0048_expression_parser",
+  "case": "expression_parser",
+  "k": 4,
+  "corruptions": [
+   "duplicate ''-''",
+   "string \"%lld\\n\" written with single quotes",
+   "delete '='",
+   "replace 'parser' with '<='"
+  ]
+ },
+ {
+  "id": "t0049_gradebook",
+  "case": "gradebook",
+  "k": 2,
+  "corruptions": [
+   "delete 'i'",
+   "drop closing quote of \"DROP\""
+  ]
+ },
+ {
+  "id": "t0050_graph_engine",
+  "case": "graph_engine",
+  "k": 1,
+  "corruptions": [
+   "confusable for ';'"
+  ]
+ },
+ {
+  "id": "t0051_inventory",
+  "case": "inventory",
+  "k": 1,
+  "corruptions": [
+   "swap 'int' 'item_count'"
+  ]
+ },
+ {
+  "id": "t0052_lru_cache",
+  "case": "lru_cache",
+  "k": 1,
+  "corruptions": [
+   "delete '}'"
+  ]
+ },
+ {
+  "id": "t0053_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 1,
+  "corruptions": [
+   "drop closing quote of \"%d%d%d%d%d\""
+  ]
+ },
+ {
+  "id": "t0054_expression_parser",
+  "case": "expression_parser",
+  "k": 4,
+  "corruptions": [
+   "unterminated /* comment",
+   "swap 'digit' ';'",
+   "insert '!' before 'take'",
+   "insert 'void' before 'right'"
+  ]
+ },
+ {
+  "id": "t0055_gradebook",
+  "case": "gradebook",
+  "k": 2,
+  "corruptions": [
+   "confusable for '('",
+   "delete 'id'"
+  ]
+ },
+ {
+  "id": "t0056_graph_engine",
+  "case": "graph_engine",
+  "k": 2,
+  "corruptions": [
+   "replace ';' with ','",
+   "confusable for '('"
+  ]
+ },
+ {
+  "id": "t0057_inventory",
+  "case": "inventory",
+  "k": 5,
+  "corruptions": [
+   "swap ';' '}'",
+   "insert '->' before ')'",
+   "delete 'for'",
+   "drop line-final ';'",
+   "replace ')' with 'struct'"
+  ]
+ },
+ {
+  "id": "t0058_lru_cache",
+  "case": "lru_cache",
+  "k": 3,
+  "corruptions": [
+   "swap '=' 'NULL'",
+   "insert '-=' before 'next'",
+   "drop line-final ';'"
+  ]
+ },
+ {
+  "id": "t0059_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 1,
+  "corruptions": [
+   "delete '{'"
+  ]
+ },
+ {
+  "id": "t0060_expression_parser",
+  "case": "expression_parser",
+  "k": 2,
+  "corruptions": [
+   "replace ''-'' with '%'",
+   "delete 'char )'"
+  ]
+ },
+ {
+  "id": "t0061_gradebook",
+  "case": "gradebook",
+  "k": 4,
+  "corruptions": [
+   "delete '('",
+   "insert '/' before '['",
+   "delete ')'",
+   "delete 'index'"
+  ]
+ },
+ {
+  "id": "t0062_graph_engine",
+  "case": "graph_engine",
+  "k": 4,
+  "corruptions": [
+   "drop closing quote of \"ROUND\"",
+   "stray character U+005C",
+   "delete 'int'",
+   "delete '=='"
+  ]
+ },
+ {
+  "id": "t0063_inventory",
+  "case": "inventory",
+  "k": 2,
+  "corruptions": [
+   "delete 'price'",
+   "replace ')' with 'break'"
+  ]
+ },
+ {
+  "id": "t0064_lru_cache",
+  "case": "lru_cache",
+  "k": 4,
+  "corruptions": [
+   "drop closing quote of \"MISS\"",
+   "insert '->' before 'release_node'",
+   "swap '!=' 'NULL'",
+   "delete ')'"
+  ]
+ },
+ {
+  "id": "t0065_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 2,
+  "corruptions": [
+   "delete '}'",
+   "insert 'int' before ';'"
+  ]
+ },
+ {
+  "id": "t0066_expression_parser",
+  "case": "expression_parser",
+  "k": 2,
+  "corruptions": [
+   "delete ';'",
+   "stray character U+0040"
+  ]
+ },
+ {
+  "id": "t0067_gradebook",
+  "case": "gradebook",
+  "k": 3,
+  "corruptions": [
+   "insert '^' before 'if'",
+   "stray character U+005C",
+   "delete 'marks'"
+  ]
+ },
+ {
+  "id": "t0068_graph_engine",
+  "case": "graph_engine",
+  "k": 1,
+  "corruptions": [
+   "confusable for ')'"
+  ]
+ },
+ {
+  "id": "t0069_inventory",
+  "case": "inventory",
+  "k": 1,
+  "corruptions": [
+   "replace 'int' with 'return'"
+  ]
+ },
+ {
+  "id": "t0070_lru_cache",
+  "case": "lru_cache",
+  "k": 2,
+  "corruptions": [
+   "stray character U+0024",
+   "insert '!' before '16'"
+  ]
+ },
+ {
+  "id": "t0071_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 5,
+  "corruptions": [
+   "insert 'while' before ';'",
+   "delete ', entry'",
+   "replace '.' with 'for'",
+   "delete 'b'",
+   "delete ') ;'"
+  ]
+ },
+ {
+  "id": "t0072_expression_parser",
+  "case": "expression_parser",
+  "k": 4,
+  "corruptions": [
+   "delete ')'",
+   "insert '{' before 'parse_expression'",
+   "insert '&&' before ')'",
+   "delete '{'"
+  ]
+ },
+ {
+  "id": "t0073_gradebook",
+  "case": "gradebook",
+  "k": 4,
+  "corruptions": [
+   "insert '=' before ';'",
+   "confusable for ')'",
+   "replace '(' with '<='",
+   "delete 'id'"
+  ]
+ },
+ {
+  "id": "t0074_graph_engine",
+  "case": "graph_engine",
+  "k": 4,
+  "corruptions": [
+   "duplicate 'i'",
+   "delete '('",
+   "stray character U+0060",
+   "insert '|' before ')'"
+  ]
+ },
+ {
+  "id": "t0075_inventory",
+  "case": "inventory",
+  "k": 1,
+  "corruptions": [
+   "delete 'scanf ('"
+  ]
+ },
+ {
+  "id": "t0076_lru_cache",
+  "case": "lru_cache",
+  "k": 1,
+  "corruptions": [
+   "replace ')' with '*'"
+  ]
+ },
+ {
+  "id": "t0077_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 1,
+  "corruptions": [
+   "swap 'for' '('"
+  ]
+ },
+ {
+  "id": "t0078_expression_parser",
+  "case": "expression_parser",
+  "k": 3,
+  "corruptions": [
+   "drop closing quote of \"ERROR\"",
+   "string \"%d\" written with single quotes",
+   "delete 'bad'"
+  ]
+ },
+ {
+  "id": "t0079_gradebook",
+  "case": "gradebook",
+  "k": 1,
+  "corruptions": [
+   "duplicate ')'"
+  ]
+ },
+ {
+  "id": "t0080_graph_engine",
+  "case": "graph_engine",
+  "k": 2,
+  "corruptions": [
+   "delete 'printf'",
+   "confusable for '('"
+  ]
+ },
+ {
+  "id": "t0081_inventory",
+  "case": "inventory",
+  "k": 3,
+  "corruptions": [
+   "delete 'argument'",
+   "replace '++' with ';'",
+   "delete ';'"
+  ]
+ },
+ {
+  "id": "t0082_lru_cache",
+  "case": "lru_cache",
+  "k": 1,
+  "corruptions": [
+   "delete '&'"
+  ]
+ },
+ {
+  "id": "t0083_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 4,
+  "corruptions": [
+   "delete 'if ('",
+   "swap 'long' 'value'",
+   "duplicate '*'",
+   "delete '\"%d%d%d%d%d\"'"
+  ]
+ },
+ {
+  "id": "t0084_expression_parser",
+  "case": "expression_parser",
+  "k": 1,
+  "corruptions": [
+   "stray character U+0040"
+  ]
+ },
+ {
+  "id": "t0085_gradebook",
+  "case": "gradebook",
+  "k": 1,
+  "corruptions": [
+   "delete 'else if'"
+  ]
+ },
+ {
+  "id": "t0086_graph_engine",
+  "case": "graph_engine",
+  "k": 1,
+  "corruptions": [
+   "duplicate '('"
+  ]
+ },
+ {
+  "id": "t0087_inventory",
+  "case": "inventory",
+  "k": 2,
+  "corruptions": [
+   "insert 'for' before 'read_command'",
+   "insert '&' before '('"
+  ]
+ },
+ {
+  "id": "t0088_lru_cache",
+  "case": "lru_cache",
+  "k": 5,
+  "corruptions": [
+   "delete '.'",
+   "delete '.'",
+   "confusable for ')'",
+   "insert '+=' before ')'",
+   "insert 'if' before '{'"
+  ]
+ },
+ {
+  "id": "t0089_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 1,
+  "corruptions": [
+   "drop closing quote of \"TRANS\""
+  ]
+ },
+ {
+  "id": "t0090_expression_parser",
+  "case": "expression_parser",
+  "k": 4,
+  "corruptions": [
+   "duplicate 'parse_term'",
+   "drop closing quote of \"ERROR\"",
+   "delete 'evaluate'",
+   "drop line-final ';'"
+  ]
+ },
+ {
+  "id": "t0091_gradebook",
+  "case": "gradebook",
+  "k": 3,
+  "corruptions": [
+   "replace 'void' with 'double'",
+   "insert ')' before 'i'",
+   "drop closing quote of \"%d\\n\""
+  ]
+ },
+ {
+  "id": "t0092_graph_engine",
+  "case": "graph_engine",
+  "k": 5,
+  "corruptions": [
+   "drop line-final '{'",
+   "replace '==' with '!='",
+   "stray character U+0060",
+   "replace ')' with ':'",
+   "replace '\"%d%d%d\"' with '-='"
+  ]
+ },
+ {
+  "id": "t0093_inventory",
+  "case": "inventory",
+  "k": 1,
+  "corruptions": [
+   "confusable for ')'"
+  ]
+ },
+ {
+  "id": "t0094_lru_cache",
+  "case": "lru_cache",
+  "k": 1,
+  "corruptions": [
+   "insert 'static' before '=='"
+  ]
+ },
+ {
+  "id": "t0095_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 2,
+  "corruptions": [
+   "swap 'a' ';'",
+   "delete '\"ADD\"'"
+  ]
+ },
+ {
+  "id": "t0096_expression_parser",
+  "case": "expression_parser",
+  "k": 3,
+  "corruptions": [
+   "delete '; right'",
+   "delete '( Parser'",
+   "confusable for ';'"
+  ]
+ },
+ {
+  "id": "t0097_gradebook",
+  "case": "gradebook",
+  "k": 2,
+  "corruptions": [
+   "unterminated /* comment",
+   "delete ';'"
+  ]
+ },
+ {
+  "id": "t0098_graph_engine",
+  "case": "graph_engine",
+  "k": 3,
+  "corruptions": [
+   "delete 'if'",
+   "delete ')'",
+   "delete '< vertices'"
+  ]
+ },
+ {
+  "id": "t0099_inventory",
+  "case": "inventory",
+  "k": 4,
+  "corruptions": [
+   "replace '0' with 'int'",
+   "stray character U+0040",
+   "insert '~' before '{'",
+   "replace 'quantity' with '<='"
+  ]
+ },
+ {
+  "id": "t0100_lru_cache",
+  "case": "lru_cache",
+  "k": 1,
+  "corruptions": [
+   "delete 'if'"
+  ]
+ },
+ {
+  "id": "t0101_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 3,
+  "corruptions": [
+   "replace 'entries' with '('",
+   "insert 'struct' before ')'",
+   "insert ',' before ','"
+  ]
+ },
+ {
+  "id": "t0102_expression_parser",
+  "case": "expression_parser",
+  "k": 1,
+  "corruptions": [
+   "delete ')'"
+  ]
+ },
+ {
+  "id": "t0103_gradebook",
+  "case": "gradebook",
+  "k": 5,
+  "corruptions": [
+   "replace '*' with '&&'",
+   "drop closing quote of \"%d\\n\"",
+   "insert '--' before 'right'",
+   "insert '->' before 'static'",
+   "delete 'b ,'"
+  ]
+ },
+ {
+  "id": "t0104_graph_engine",
+  "case": "graph_engine",
+  "k": 2,
+  "corruptions": [
+   "delete '} }'",
+   "swap ';' '++'"
+  ]
+ },
+ {
+  "id": "t0105_inventory",
+  "case": "inventory",
+  "k": 2,
+  "corruptions": [
+   "delete 'commands'",
+   "delete '( \"ERR\"'"
+  ]
+ },
+ {
+  "id": "t0106_lru_cache",
+  "case": "lru_cache",
+  "k": 1,
+  "corruptions": [
+   "insert 'double' before 'key'"
+  ]
+ },
+ {
+  "id": "t0107_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 3,
+  "corruptions": [
+   "delete ')'",
+   "duplicate 'entries'",
+   "string \"%d\" written with single quotes"
+  ]
+ },
+ {
+  "id": "t0108_expression_parser",
+  "case": "expression_parser",
+  "k": 1,
+  "corruptions": [
+   "drop line-final ';'"
+  ]
+ },
+ {
+  "id": "t0109_gradebook",
+  "case": "gradebook",
+  "k": 4,
+  "corruptions": [
+   "insert '~' before '++'",
+   "delete ']'",
+   "replace ',' with '/'",
+   "replace '}' with '='"
+  ]
+ },
+ {
+  "id": "t0110_graph_engine",
+  "case": "graph_engine",
+  "k": 1,
+  "corruptions": [
+   "replace 'step' with '^'"
+  ]
+ },
+ {
+  "id": "t0111_inventory",
+  "case": "inventory",
+  "k": 2,
+  "corruptions": [
+   "swap '(' 'strcmp'",
+   "stray character U+005C"
+  ]
+ },
+ {
+  "id": "t0112_lru_cache",
+  "case": "lru_cache",
+  "k": 5,
+  "corruptions": [
+   "drop line-final ')'",
+   "replace 'key' with '^'",
+   "drop closing quote of \"OK\"",
+   "insert '[' before 'head'",
+   "delete 'key'"
+  ]
+ },
+ {
+  "id": "t0113_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 2,
+  "corruptions": [
+   "delete 'columns'",
+   "confusable for ')'"
+  ]
+ },
+ {
+  "id": "t0114_expression_parser",
+  "case": "expression_parser",
+  "k": 3,
+  "corruptions": [
+   "delete 'Parser'",
+   "delete '{'",
+   "insert '<' before ')'"
+  ]
+ },
+ {
+  "id": "t0115_gradebook",
+  "case": "gradebook",
+  "k": 3,
+  "corruptions": [
+   "delete '0'",
+   "delete '( const'",
+   "delete '|| student'"
+  ]
+ },
+ {
+  "id": "t0116_graph_engine",
+  "case": "graph_engine",
+  "k": 3,
+  "corruptions": [
+   "delete '[ LIMIT'",
+   "delete 'int reachable_count'",
+   "unterminated /* comment"
+  ]
+ },
+ {
+  "id": "t0117_inventory",
+  "case": "inventory",
+  "k": 1,
+  "corruptions": [
+   "delete 'item_count ;'"
+  ]
+ },
+ {
+  "id": "t0118_lru_cache",
+  "case": "lru_cache",
+  "k": 2,
+  "corruptions": [
+   "replace 'node' with '+='",
+   "replace '.' with '+='"
+  ]
+ },
+ {
+  "id": "t0119_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 1,
+  "corruptions": [
+   "delete 'b'"
+  ]
+ },
+ {
+  "id": "t0120_expression_parser",
+  "case": "expression_parser",
+  "k": 1,
+  "corruptions": [
+   "delete '\"ERROR\"'"
+  ]
+ },
+ {
+  "id": "t0121_gradebook",
+  "case": "gradebook",
+  "k": 2,
+  "corruptions": [
+   "replace '\"ERR\"' with ','",
+   "unterminated /* comment"
+  ]
+ },
+ {
+  "id": "t0122_graph_engine",
+  "case": "graph_engine",
+  "k": 2,
+  "corruptions": [
+   "replace 'i' with '}'",
+   "insert '-=' before 'source'"
+  ]
+ },
+ {
+  "id": "t0123_inventory",
+  "case": "inventory",
+  "k": 2,
+  "corruptions": [
+   "confusable for ')'",
+   "unterminated /* comment"
+  ]
+ },
+ {
+  "id": "t0124_lru_cache",
+  "case": "lru_cache",
+  "k": 1,
+  "corruptions": [
+   "confusable for ')'"
+  ]
+ },
+ {
+  "id": "t0125_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 3,
+  "corruptions": [
+   "replace ';' with '}'",
+   "confusable for ';'",
+   "insert '(' before 'value'"
+  ]
+ },
+ {
+  "id": "t0126_expression_parser",
+  "case": "expression_parser",
+  "k": 2,
+  "corruptions": [
+   "confusable for ')'",
+   "delete ')'"
+  ]
+ },
+ {
+  "id": "t0127_gradebook",
+  "case": "gradebook",
+  "k": 1,
+  "corruptions": [
+   "delete 'int'"
+  ]
+ },
+ {
+  "id": "t0128_graph_engine",
+  "case": "graph_engine",
+  "k": 5,
+  "corruptions": [
+   "delete '<'",
+   "replace ')' with '.'",
+   "unterminated /* comment",
+   "drop closing quote of \"%d\\n\"",
+   "unterminated /* comment"
+  ]
+ },
+ {
+  "id": "t0129_inventory",
+  "case": "inventory",
+  "k": 5,
+  "corruptions": [
+   "duplicate '['",
+   "delete 'int'",
+   "delete '0'",
+   "insert ';' before 'id'",
+   "swap '<' 'item_count'"
+  ]
+ },
+ {
+  "id": "t0130_lru_cache",
+  "case": "lru_cache",
+  "k": 1,
+  "corruptions": [
+   "stray character U+0040"
+  ]
+ },
+ {
+  "id": "t0131_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 4,
+  "corruptions": [
+   "delete ','",
+   "replace ')' with 'return'",
+   "replace '(' with ')'",
+   "insert '->' before '{'"
+  ]
+ },
+ {
+  "id": "t0132_expression_parser",
+  "case": "expression_parser",
+  "k": 2,
+  "corruptions": [
+   "delete 'right'",
+   "delete '*'"
+  ]
+ },
+ {
+  "id": "t0133_gradebook",
+  "case": "gradebook",
+  "k": 2,
+  "corruptions": [
+   "delete '{'",
+   "delete 'mark'"
+  ]
+ },
+ {
+  "id": "t0134_graph_engine",
+  "case": "graph_engine",
+  "k": 1,
+  "corruptions": [
+   "delete '('"
+  ]
+ },
+ {
+  "id": "t0135_inventory",
+  "case": "inventory",
+  "k": 5,
+  "corruptions": [
+   "insert 'static' before ','",
+   "replace '=' with ','",
+   "delete 'void'",
+   "drop line-final ';'",
+   "drop closing quote of \"DROP\""
+  ]
+ },
+ {
+  "id": "t0136_lru_cache",
+  "case": "lru_cache",
+  "k": 5,
+  "corruptions": [
+   "duplicate '='",
+   "delete '('",
+   "delete 'head'",
+   "delete 'cache'",
+   "swap 'cache_keys' '('"
+  ]
+ },
+ {
+  "id": "t0137_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 4,
+  "corruptions": [
+   "insert '^' before '&'",
+   "delete ', long'",
+   "delete ')'",
+   "insert '==' before ';'"
+  ]
+ },
+ {
+  "id": "t0138_expression_parser",
+  "case": "expression_parser",
+  "k": 1,
+  "corruptions": [
+   "swap 'parse_unary' '('"
+  ]
+ },
+ {
+  "id": "t0139_gradebook",
+  "case": "gradebook",
+  "k": 3,
+  "corruptions": [
+   "delete '('",
+   "delete 'id'",
+   "insert '>' before 'id'"
+  ]
+ },
+ {
+  "id": "t0140_graph_engine",
+  "case": "graph_engine",
+  "k": 4,
+  "corruptions": [
+   "swap 'distance' '['",
+   "duplicate ';'",
+   "swap 'used' '['",
+   "stray character U+0024"
+  ]
+ },
+ {
+  "id": "t0141_inventory",
+  "case": "inventory",
+  "k": 1,
+  "corruptions": [
+   "delete 'items'"
+  ]
+ },
+ {
+  "id": "t0142_lru_cache",
+  "case": "lru_cache",
+  "k": 3,
+  "corruptions": [
+   "insert '<=' before ';'",
+   "delete '1'",
+   "unterminated /* comment"
+  ]
+ },
+ {
+  "id": "t0143_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 2,
+  "corruptions": [
+   "swap 'scanf' '('",
+   "swap ')' ';'"
+  ]
+ },
+ {
+  "id": "t0144_expression_parser",
+  "case": "expression_parser",
+  "k": 1,
+  "corruptions": [
+   "drop closing quote of \"ERROR\""
+  ]
+ },
+ {
+  "id": "t0145_gradebook",
+  "case": "gradebook",
+  "k": 5,
+  "corruptions": [
+   "drop closing quote of \"%d%d%d%d\"",
+   "confusable for '('",
+   "delete 'a ,'",
+   "replace ',' with '|'",
+   "delete '!'"
+  ]
+ },
+ {
+  "id": "t0146_graph_engine",
+  "case": "graph_engine",
+  "k": 3,
+  "corruptions": [
+   "delete '['",
+   "delete '{ long'",
+   "insert 'while' before 'process_command'"
+  ]
+ },
+ {
+  "id": "t0147_inventory",
+  "case": "inventory",
+  "k": 4,
+  "corruptions": [
+   "delete 'k'",
+   "insert '}' before '1'",
+   "duplicate 'k'",
+   "delete 'strcmp'"
+  ]
+ },
+ {
+  "id": "t0148_lru_cache",
+  "case": "lru_cache",
+  "k": 3,
+  "corruptions": [
+   "stray character U+0024",
+   "insert '&&' before '=='",
+   "delete 'node'"
+  ]
+ },
+ {
+  "id": "t0149_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 2,
+  "corruptions": [
+   "delete '0 ,'",
+   "insert '>=' before ';'"
+  ]
+ },
+ {
+  "id": "t0150_expression_parser",
+  "case": "expression_parser",
+  "k": 4,
+  "corruptions": [
+   "delete ';'",
+   "swap '{' 'parser'",
+   "delete 'line'",
+   "delete '* parser'"
+  ]
+ },
+ {
+  "id": "t0151_gradebook",
+  "case": "gradebook",
+  "k": 5,
+  "corruptions": [
+   "insert '%' before 'else'",
+   "insert 'while' before 'scanf'",
+   "string \"OK\" written with single quotes",
+   "confusable for '('",
+   "delete '50 )'"
+  ]
+ },
+ {
+  "id": "t0152_graph_engine",
+  "case": "graph_engine",
+  "k": 3,
+  "corruptions": [
+   "delete ']'",
+   "replace '(' with 'void'",
+   "drop closing quote of \"%d%d%d\""
+  ]
+ },
+ {
+  "id": "t0153_inventory",
+  "case": "inventory",
+  "k": 1,
+  "corruptions": [
+   "insert ',' before 'strcmp'"
+  ]
+ },
+ {
+  "id": "t0154_lru_cache",
+  "case": "lru_cache",
+  "k": 1,
+  "corruptions": [
+   "delete ';'"
+  ]
+ },
+ {
+  "id": "t0155_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 2,
+  "corruptions": [
+   "insert '<' before ','",
+   "replace '->' with '~'"
+  ]
+ },
+ {
+  "id": "t0156_expression_parser",
+  "case": "expression_parser",
+  "k": 1,
+  "corruptions": [
+   "delete ';'"
+  ]
+ },
+ {
+  "id": "t0157_gradebook",
+  "case": "gradebook",
+  "k": 1,
+  "corruptions": [
+   "delete '('"
+  ]
+ },
+ {
+  "id": "t0158_graph_engine",
+  "case": "graph_engine",
+  "k": 1,
+  "corruptions": [
+   "swap 'print_distance' '('"
+  ]
+ },
+ {
+  "id": "t0159_inventory",
+  "case": "inventory",
+  "k": 4,
+  "corruptions": [
+   "replace '.' with '|'",
+   "string \"%d\\n\" written with single quotes",
+   "confusable for '('",
+   "delete '\"PRICE\"'"
+  ]
+ },
+ {
+  "id": "t0160_lru_cache",
+  "case": "lru_cache",
+  "k": 1,
+  "corruptions": [
+   "string \"OK\" written with single quotes"
+  ]
+ },
+ {
+  "id": "t0161_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 5,
+  "corruptions": [
+   "insert '>' before 'static'",
+   "delete '}'",
+   "delete 'void'",
+   "unterminated /* comment",
+   "stray character U+0024"
+  ]
+ },
+ {
+  "id": "t0162_expression_parser",
+  "case": "expression_parser",
+  "k": 5,
+  "corruptions": [
+   "delete ')'",
+   "replace '=' with ')'",
+   "replace '}' with '||'",
+   "insert ']' before 'parser'",
+   "replace 'parser' with '>='"
+  ]
+ },
+ {
+  "id": "t0163_gradebook",
+  "case": "gradebook",
+  "k": 4,
+  "corruptions": [
+   "insert '->' before '->'",
+   "insert ']' before ')'",
+   "unterminated /* comment",
+   "drop closing quote of \"OK\""
+  ]
+ },
+ {
+  "id": "t0164_graph_engine",
+  "case": "graph_engine",
+  "k": 3,
+  "corruptions": [
+   "insert '>=' before 'i'",
+   "duplicate 'best'",
+   "stray character U+0040"
+  ]
+ },
+ {
+  "id": "t0165_inventory",
+  "case": "inventory",
+  "k": 2,
+  "corruptions": [
+   "swap ',' 'int'",
+   "insert 'int' before '('"
+  ]
+ },
+ {
+  "id": "t0166_lru_cache",
+  "case": "lru_cache",
+  "k": 5,
+  "corruptions": [
+   "insert 'for' before '='",
+   "delete 'commands'",
+   "insert 'return' before 'key'",
+   "replace 'return' with '/'",
+   "delete ', \"PUT\"'"
+  ]
+ },
+ {
+  "id": "t0167_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 5,
+  "corruptions": [
+   "delete '&'",
+   "replace '0' with '^'",
+   "insert '-' before 'result'",
+   "delete 'entry'",
+   "insert '!' before '('"
+  ]
+ },
+ {
+  "id": "t0168_expression_parser",
+  "case": "expression_parser",
+  "k": 3,
+  "corruptions": [
+   "insert '&' before '{'",
+   "stray character U+0040",
+   "insert 'static' before '.'"
+  ]
+ },
+ {
+  "id": "t0169_gradebook",
+  "case": "gradebook",
+  "k": 2,
+  "corruptions": [
+   "swap 'id' ','",
+   "drop line-final '{'"
+  ]
+ },
+ {
+  "id": "t0170_graph_engine",
+  "case": "graph_engine",
+  "k": 5,
+  "corruptions": [
+   "delete 'source ,'",
+   "swap 'shortest_paths' '('",
+   "insert ';' before '\"%d%d%d\"'",
+   "insert '^' before '{'",
+   "confusable for ';'"
+  ]
+ },
+ {
+  "id": "t0171_inventory",
+  "case": "inventory",
+  "k": 2,
+  "corruptions": [
+   "delete '('",
+   "drop closing quote of \"RECEIVE\""
+  ]
+ },
+ {
+  "id": "t0172_lru_cache",
+  "case": "lru_cache",
+  "k": 3,
+  "corruptions": [
+   "delete 'key'",
+   "replace '{' with '!='",
+   "stray character U+005C"
+  ]
+ },
+ {
+  "id": "t0173_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 1,
+  "corruptions": [
+   "delete 'value'"
+  ]
+ },
+ {
+  "id": "t0174_expression_parser",
+  "case": "expression_parser",
+  "k": 1,
+  "corruptions": [
+   "delete 'value'"
+  ]
+ },
+ {
+  "id": "t0175_gradebook",
+  "case": "gradebook",
+  "k": 4,
+  "corruptions": [
+   "stray character U+0024",
+   "duplicate ')'",
+   "replace ')' with 'void'",
+   "insert ']' before '||'"
+  ]
+ },
+ {
+  "id": "t0176_graph_engine",
+  "case": "graph_engine",
+  "k": 5,
+  "corruptions": [
+   "insert 'while' before ';'",
+   "stray character U+0040",
+   "string \"OK\" written with single quotes",
+   "delete '{'",
+   "drop line-final ';'"
+  ]
+ },
+ {
+  "id": "t0177_inventory",
+  "case": "inventory",
+  "k": 3,
+  "corruptions": [
+   "delete '< item_count'",
+   "replace '++' with '~'",
+   "delete 'else'"
+  ]
+ },
+ {
+  "id": "t0178_lru_cache",
+  "case": "lru_cache",
+  "k": 1,
+  "corruptions": [
+   "insert '*' before '0'"
+  ]
+ },
+ {
+  "id": "t0179_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 4,
+  "corruptions": [
+   "delete 'if'",
+   "delete 'i ='",
+   "replace ']' with 'if'",
+   "drop closing quote of \"ADD\""
+  ]
+ },
+ {
+  "id": "t0180_expression_parser",
+  "case": "expression_parser",
+  "k": 4,
+  "corruptions": [
+   "delete ','",
+   "insert ']' before 'typedef'",
+   "delete ','",
+   "insert '||' before 'return'"
+  ]
+ },
+ {
+  "id": "t0181_gradebook",
+  "case": "gradebook",
+  "k": 3,
+  "corruptions": [
+   "delete 'static'",
+   "confusable for ';'",
+   "delete ')'"
+  ]
+ },
+ {
+  "id": "t0182_graph_engine",
+  "case": "graph_engine",
+  "k": 2,
+  "corruptions": [
+   "insert ')' before '['",
+   "insert 'char' before 'size'"
+  ]
+ },
+ {
+  "id": "t0183_inventory",
+  "case": "inventory",
+  "k": 1,
+  "corruptions": [
+   "replace '=' with '?'"
+  ]
+ },
+ {
+  "id": "t0184_lru_cache",
+  "case": "lru_cache",
+  "k": 2,
+  "corruptions": [
+   "delete 'key'",
+   "drop closing quote of \"MISS\""
+  ]
+ },
+ {
+  "id": "t0185_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 4,
+  "corruptions": [
+   "replace '(' with '~'",
+   "delete 'entries'",
+   "replace '(' with 'while'",
+   "insert 'if' before '='"
+  ]
+ },
+ {
+  "id": "t0186_expression_parser",
+  "case": "expression_parser",
+  "k": 4,
+  "corruptions": [
+   "insert '!' before 'right'",
+   "delete '\"%lld\\n\"'",
+   "replace ',' with 'static'",
+   "delete '{'"
+  ]
+ },
+ {
+  "id": "t0187_gradebook",
+  "case": "gradebook",
+  "k": 2,
+  "corruptions": [
+   "delete '('",
+   "insert ':' before 'class_summary'"
+  ]
+ },
+ {
+  "id": "t0188_graph_engine",
+  "case": "graph_engine",
+  "k": 4,
+  "corruptions": [
+   "replace 'static' with '.'",
+   "delete 'i'",
+   "insert 'struct' before 'source'",
+   "delete '{'"
+  ]
+ },
+ {
+  "id": "t0189_inventory",
+  "case": "inventory",
+  "k": 1,
+  "corruptions": [
+   "drop line-final ';'"
+  ]
+ },
+ {
+  "id": "t0190_lru_cache",
+  "case": "lru_cache",
+  "k": 5,
+  "corruptions": [
+   "delete '=='",
+   "insert '}' before 'static'",
+   "stray character U+005C",
+   "delete ')'",
+   "duplicate 'cache'"
+  ]
+ },
+ {
+  "id": "t0191_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 3,
+  "corruptions": [
+   "delete 'columns'",
+   "delete ';'",
+   "drop closing quote of \"%d %d %d\\n\""
+  ]
+ },
+ {
+  "id": "t0192_expression_parser",
+  "case": "expression_parser",
+  "k": 2,
+  "corruptions": [
+   "drop line-final ')'",
+   "replace ';' with '^'"
+  ]
+ },
+ {
+  "id": "t0193_gradebook",
+  "case": "gradebook",
+  "k": 3,
+  "corruptions": [
+   "delete '='",
+   "delete 'i <'",
+   "duplicate '('"
+  ]
+ },
+ {
+  "id": "t0194_graph_engine",
+  "case": "graph_engine",
+  "k": 1,
+  "corruptions": [
+   "string \"%15s\" written with single quotes"
+  ]
+ },
+ {
+  "id": "t0195_inventory",
+  "case": "inventory",
+  "k": 3,
+  "corruptions": [
+   "replace ';' with '->'",
+   "confusable for ')'",
+   "replace 'for' with 'while'"
+  ]
+ },
+ {
+  "id": "t0196_lru_cache",
+  "case": "lru_cache",
+  "k": 1,
+  "corruptions": [
+   "replace '{' with 'double'"
+  ]
+ },
+ {
+  "id": "t0197_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 2,
+  "corruptions": [
+   "delete '{'",
+   "drop closing quote of \"%d %d %d\\n\""
+  ]
+ },
+ {
+  "id": "t0198_expression_parser",
+  "case": "expression_parser",
+  "k": 2,
+  "corruptions": [
+   "insert ':' before '('",
+   "delete '('"
+  ]
+ },
+ {
+  "id": "t0199_gradebook",
+  "case": "gradebook",
+  "k": 1,
+  "corruptions": [
+   "unterminated /* comment"
+  ]
+ },
+ {
+  "id": "t0200_graph_engine",
+  "case": "graph_engine",
+  "k": 1,
+  "corruptions": [
+   "delete '='"
+  ]
+ },
+ {
+  "id": "t0201_inventory",
+  "case": "inventory",
+  "k": 3,
+  "corruptions": [
+   "insert '!=' before ')'",
+   "confusable for ';'",
+   "delete '[ j'"
+  ]
+ },
+ {
+  "id": "t0202_lru_cache",
+  "case": "lru_cache",
+  "k": 2,
+  "corruptions": [
+   "drop closing quote of \"OK\"",
+   "delete '\"GET\"'"
+  ]
+ },
+ {
+  "id": "t0203_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 2,
+  "corruptions": [
+   "drop closing quote of \"%d%d%d\"",
+   "replace ';' with 'int'"
+  ]
+ },
+ {
+  "id": "t0204_expression_parser",
+  "case": "expression_parser",
+  "k": 3,
+  "corruptions": [
+   "delete '( \"ERROR\"'",
+   "insert '&' before '}'",
+   "insert '|' before ']'"
+  ]
+ },
+ {
+  "id": "t0205_gradebook",
+  "case": "gradebook",
+  "k": 3,
+  "corruptions": [
+   "drop closing quote of \"%d\"",
+   "delete 'student_count'",
+   "delete ','"
+  ]
+ },
+ {
+  "id": "t0206_graph_engine",
+  "case": "graph_engine",
+  "k": 4,
+  "corruptions": [
+   "stray character U+0024",
+   "drop closing quote of \"%lld\"",
+   "drop closing quote of \"%d%d%d\"",
+   "duplicate 'lld'"
+  ]
+ },
+ {
+  "id": "t0207_inventory",
+  "case": "inventory",
+  "k": 4,
+  "corruptions": [
+   "insert '||' before ';'",
+   "duplicate ']'",
+   "confusable for '('",
+   "replace '}' with '{'"
+  ]
+ },
+ {
+  "id": "t0208_lru_cache",
+  "case": "lru_cache",
+  "k": 4,
+  "corruptions": [
+   "delete 'cache'",
+   "replace ',' with '='",
+   "unterminated /* comment",
+   "unterminated /* comment"
+  ]
+ },
+ {
+  "id": "t0209_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 2,
+  "corruptions": [
+   "duplicate 'int'",
+   "duplicate ';'"
+  ]
+ },
+ {
+  "id": "t0210_expression_parser",
+  "case": "expression_parser",
+  "k": 1,
+  "corruptions": [
+   "stray character U+0024"
+  ]
+ },
+ {
+  "id": "t0211_gradebook",
+  "case": "gradebook",
+  "k": 2,
+  "corruptions": [
+   "drop line-final ';'",
+   "confusable for ')'"
+  ]
+ },
+ {
+  "id": "t0212_graph_engine",
+  "case": "graph_engine",
+  "k": 5,
+  "corruptions": [
+   "insert '>' before '1'",
+   "drop line-final '{'",
+   "replace 'long' with 'return'",
+   "delete 'static void'",
+   "delete 'static'"
+  ]
+ },
+ {
+  "id": "t0213_inventory",
+  "case": "inventory",
+  "k": 1,
+  "corruptions": [
+   "swap '(' 'ok'"
+  ]
+ },
+ {
+  "id": "t0214_lru_cache",
+  "case": "lru_cache",
+  "k": 4,
+  "corruptions": [
+   "delete '='",
+   "delete ','",
+   "swap ';' 'int'",
+   "replace '->' with '('"
+  ]
+ },
+ {
+  "id": "t0215_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 1,
+  "corruptions": [
+   "delete ','"
+  ]
+ },
+ {
+  "id": "t0216_expression_parser",
+  "case": "expression_parser",
+  "k": 1,
+  "corruptions": [
+   "delete '['"
+  ]
+ },
+ {
+  "id": "t0217_gradebook",
+  "case": "gradebook",
+  "k": 2,
+  "corruptions": [
+   "delete '}'",
+   "replace '&' with '-='"
+  ]
+ },
+ {
+  "id": "t0218_graph_engine",
+  "case": "graph_engine",
+  "k": 2,
+  "corruptions": [
+   "duplicate '('",
+   "string \"RESET\" written with single quotes"
+  ]
+ },
+ {
+  "id": "t0219_inventory",
+  "case": "inventory",
+  "k": 2,
+  "corruptions": [
+   "string \"%d%d\" written with single quotes",
+   "insert '[' before ''%d%d''"
+  ]
+ },
+ {
+  "id": "t0220_lru_cache",
+  "case": "lru_cache",
+  "k": 1,
+  "corruptions": [
+   "delete 'int'"
+  ]
+ },
+ {
+  "id": "t0221_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 1,
+  "corruptions": [
+   "insert '.' before ';'"
+  ]
+ },
+ {
+  "id": "t0222_expression_parser",
+  "case": "expression_parser",
+  "k": 1,
+  "corruptions": [
+   "insert 'void' before 'sizeof'"
+  ]
+ },
+ {
+  "id": "t0223_gradebook",
+  "case": "gradebook",
+  "k": 1,
+  "corruptions": [
+   "unterminated /* comment"
+  ]
+ },
+ {
+  "id": "t0224_graph_engine",
+  "case": "graph_engine",
+  "k": 2,
+  "corruptions": [
+   "insert '&&' before ';'",
+   "string \"%d%d\" written with single quotes"
+  ]
+ },
+ {
+  "id": "t0225_inventory",
+  "case": "inventory",
+  "k": 1,
+  "corruptions": [
+   "stray character U+0060"
+  ]
+ },
+ {
+  "id": "t0226_lru_cache",
+  "case": "lru_cache",
+  "k": 5,
+  "corruptions": [
+   "stray character U+0040",
+   "replace '=' with '.'",
+   "delete '\"%d%d\" ,'",
+   "confusable for ')'",
+   "drop closing quote of \"RESIZE\""
+  ]
+ },
+ {
+  "id": "t0227_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 3,
+  "corruptions": [
+   "swap '!=' 'b'",
+   "delete 'operations'",
+   "drop closing quote of \"%d %d %d\\n\""
+  ]
+ },
+ {
+  "id": "t0228_expression_parser",
+  "case": "expression_parser",
+  "k": 4,
+  "corruptions": [
+   "delete ';'",
+   "drop closing quote of \"ERROR\"",
+   "drop closing quote of \"%d\"",
+   "insert '{' before 'char'"
+  ]
+ },
+ {
+  "id": "t0229_gradebook",
+  "case": "gradebook",
+  "k": 1,
+  "corruptions": [
+   "drop closing quote of \"OK\""
+  ]
+ },
+ {
+  "id": "t0230_graph_engine",
+  "case": "graph_engine",
+  "k": 3,
+  "corruptions": [
+   "stray character U+0024",
+   "duplicate 'for'",
+   "drop closing quote of \"DIST\""
+  ]
+ },
+ {
+  "id": "t0231_inventory",
+  "case": "inventory",
+  "k": 2,
+  "corruptions": [
+   "delete '}'",
+   "drop line-final '{'"
+  ]
+ },
+ {
+  "id": "t0232_lru_cache",
+  "case": "lru_cache",
+  "k": 1,
+  "corruptions": [
+   "delete ';'"
+  ]
+ },
+ {
+  "id": "t0233_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 2,
+  "corruptions": [
+   "confusable for '('",
+   "swap '}' 'static'"
+  ]
+ },
+ {
+  "id": "t0234_expression_parser",
+  "case": "expression_parser",
+  "k": 1,
+  "corruptions": [
+   "replace 'if' with '['"
+  ]
+ },
+ {
+  "id": "t0235_gradebook",
+  "case": "gradebook",
+  "k": 1,
+  "corruptions": [
+   "delete ';'"
+  ]
+ },
+ {
+  "id": "t0236_graph_engine",
+  "case": "graph_engine",
+  "k": 4,
+  "corruptions": [
+   "insert ':' before '='",
+   "insert '=' before '('",
+   "confusable for ';'",
+   "delete '<'"
+  ]
+ },
+ {
+  "id": "t0237_inventory",
+  "case": "inventory",
+  "k": 4,
+  "corruptions": [
+   "delete ') quantity'",
+   "delete ']'",
+   "delete 'return'",
+   "delete 'items'"
+  ]
+ },
+ {
+  "id": "t0238_lru_cache",
+  "case": "lru_cache",
+  "k": 1,
+  "corruptions": [
+   "insert '||' before ';'"
+  ]
+ },
+ {
+  "id": "t0239_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 4,
+  "corruptions": [
+   "confusable for '('",
+   "insert 'static' before '('",
+   "replace '=' with '->'",
+   "duplicate '('"
+  ]
+ },
+ {
+  "id": "t0240_expression_parser",
+  "case": "expression_parser",
+  "k": 2,
+  "corruptions": [
+   "insert '&' before 'int'",
+   "replace '*' with 'return'"
+  ]
+ },
+ {
+  "id": "t0241_gradebook",
+  "case": "gradebook",
+  "k": 1,
+  "corruptions": [
+   "insert 'void' before 'student'"
+  ]
+ },
+ {
+  "id": "t0242_graph_engine",
+  "case": "graph_engine",
+  "k": 1,
+  "corruptions": [
+   "drop closing quote of \"ALL\""
+  ]
+ },
+ {
+  "id": "t0243_inventory",
+  "case": "inventory",
+  "k": 3,
+  "corruptions": [
+   "string \"%d\" written with single quotes",
+   "drop line-final ';'",
+   "replace '(' with '='"
+  ]
+ },
+ {
+  "id": "t0244_lru_cache",
+  "case": "lru_cache",
+  "k": 2,
+  "corruptions": [
+   "duplicate ''\\n''",
+   "delete ','"
+  ]
+ },
+ {
+  "id": "t0245_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 4,
+  "corruptions": [
+   "replace '(' with '{'",
+   "delete ')'",
+   "drop line-final ';'",
+   "delete '++'"
+  ]
+ },
+ {
+  "id": "t0246_expression_parser",
+  "case": "expression_parser",
+  "k": 1,
+  "corruptions": [
+   "delete 'parse_expression'"
+  ]
+ },
+ {
+  "id": "t0247_gradebook",
+  "case": "gradebook",
+  "k": 1,
+  "corruptions": [
+   "replace 'command' with 'while'"
+  ]
+ },
+ {
+  "id": "t0248_graph_engine",
+  "case": "graph_engine",
+  "k": 3,
+  "corruptions": [
+   "swap 'puts' '('",
+   "delete ';'",
+   "delete '-'"
+  ]
+ },
+ {
+  "id": "t0249_inventory",
+  "case": "inventory",
+  "k": 2,
+  "corruptions": [
+   "string \"PRICE\" written with single quotes",
+   "delete 'i'"
+  ]
+ },
+ {
+  "id": "t0250_lru_cache",
+  "case": "lru_cache",
+  "k": 5,
+  "corruptions": [
+   "delete ')'",
+   "replace 'allocate_node' with 'break'",
+   "drop line-final '{'",
+   "delete ')'",
+   "delete '->'"
+  ]
+ },
+ {
+  "id": "t0251_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 5,
+  "corruptions": [
+   "insert 'void' before 'column'",
+   "delete '->'",
+   "replace 'a' with '.'",
+   "drop closing quote of \"TRANS\"",
+   "drop line-final '{'"
+  ]
+ },
+ {
+  "id": "t0252_expression_parser",
+  "case": "expression_parser",
+  "k": 1,
+  "corruptions": [
+   "delete '}'"
+  ]
+ },
+ {
+  "id": "t0253_gradebook",
+  "case": "gradebook",
+  "k": 2,
+  "corruptions": [
+   "delete '{'",
+   "delete ')'"
+  ]
+ },
+ {
+  "id": "t0254_graph_engine",
+  "case": "graph_engine",
+  "k": 4,
+  "corruptions": [
+   "delete '0'",
+   "delete '='",
+   "insert '<' before '}'",
+   "insert 'struct' before 'graph'"
+  ]
+ },
+ {
+  "id": "t0255_inventory",
+  "case": "inventory",
+  "k": 1,
+  "corruptions": [
+   "insert '}' before ')'"
+  ]
+ },
+ {
+  "id": "t0256_lru_cache",
+  "case": "lru_cache",
+  "k": 3,
+  "corruptions": [
+   "drop closing quote of \"%d\"",
+   "insert 'else' before 'key'",
+   "drop closing quote of \"%d\""
+  ]
+ },
+ {
+  "id": "t0257_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 5,
+  "corruptions": [
+   "drop line-final ';'",
+   "delete ') {'",
+   "drop closing quote of \"%d%d%d%d\"",
+   "delete '< MAX_ENTRIES'",
+   "delete 'matrix'"
+  ]
+ },
+ {
+  "id": "t0258_expression_parser",
+  "case": "expression_parser",
+  "k": 1,
+  "corruptions": [
+   "confusable for '('"
+  ]
+ },
+ {
+  "id": "t0259_gradebook",
+  "case": "gradebook",
+  "k": 1,
+  "corruptions": [
+   "confusable for ';'"
+  ]
+ },
+ {
+  "id": "t0260_graph_engine",
+  "case": "graph_engine",
+  "k": 2,
+  "corruptions": [
+   "delete ';'",
+   "insert '<' before 'i'"
+  ]
+ },
+ {
+  "id": "t0261_inventory",
+  "case": "inventory",
+  "k": 2,
+  "corruptions": [
+   "replace ';' with '|'",
+   "duplicate 'item_count'"
+  ]
+ },
+ {
+  "id": "t0262_lru_cache",
+  "case": "lru_cache",
+  "k": 2,
+  "corruptions": [
+   "delete 'static void'",
+   "insert ')' before 'command'"
+  ]
+ },
+ {
+  "id": "t0263_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 4,
+  "corruptions": [
+   "swap 'void' '*'",
+   "string \"ADD\" written with single quotes",
+   "delete 'scanf ('",
+   "replace '}' with '.'"
+  ]
+ },
+ {
+  "id": "t0264_expression_parser",
+  "case": "expression_parser",
+  "k": 2,
+  "corruptions": [
+   "drop line-final '{'",
+   "replace 'evaluate' with ':'"
+  ]
+ },
+ {
+  "id": "t0265_gradebook",
+  "case": "gradebook",
+  "k": 3,
+  "corruptions": [
+   "insert '(' before 'right'",
+   "insert '/' before 'else'",
+   "insert '||' before 'for'"
+  ]
+ },
+ {
+  "id": "t0266_graph_engine",
+  "case": "graph_engine",
+  "k": 1,
+  "corruptions": [
+   "replace '\"%d%d%d\"' with '|'"
+  ]
+ },
+ {
+  "id": "t0267_inventory",
+  "case": "inventory",
+  "k": 2,
+  "corruptions": [
+   "duplicate '('",
+   "delete 'long'"
+  ]
+ },
+ {
+  "id": "t0268_lru_cache",
+  "case": "lru_cache",
+  "k": 2,
+  "corruptions": [
+   "insert '++' before 'node'",
+   "delete 'value'"
+  ]
+ },
+ {
+  "id": "t0269_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 3,
+  "corruptions": [
+   "replace '(' with '*'",
+   "insert 'for' before ')'",
+   "confusable for ')'"
+  ]
+ },
+ {
+  "id": "t0270_expression_parser",
+  "case": "expression_parser",
+  "k": 2,
+  "corruptions": [
+   "delete ')'",
+   "replace 'char' with '}'"
+  ]
+ },
+ {
+  "id": "t0271_gradebook",
+  "case": "gradebook",
+  "k": 5,
+  "corruptions": [
+   "insert 'double' before 'c'",
+   "replace '[' with '!='",
+   "swap 'id' '>='",
+   "insert '<=' before '\"ERR\"'",
+   "replace 'student_count' with '--'"
+  ]
+ },
+ {
+  "id": "t0272_graph_engine",
+  "case": "graph_engine",
+  "k": 3,
+  "corruptions": [
+   "delete 'else'",
+   "swap 'node' ']'",
+   "confusable for ')'"
+  ]
+ },
+ {
+  "id": "t0273_inventory",
+  "case": "inventory",
+  "k": 2,
+  "corruptions": [
+   "insert 'struct' before ']'",
+   "delete 'i'"
+  ]
+ },
+ {
+  "id": "t0274_lru_cache",
+  "case": "lru_cache",
+  "k": 1,
+  "corruptions": [
+   "smart quotes on \"%d\""
+  ]
+ },
+ {
+  "id": "t0275_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 3,
+  "corruptions": [
+   "replace '&' with ','",
+   "delete 'columns'",
+   "confusable for ';'"
+  ]
+ },
+ {
+  "id": "t0276_expression_parser",
+  "case": "expression_parser",
+  "k": 5,
+  "corruptions": [
+   "delete ';'",
+   "swap 'advance' '('",
+   "replace 'NULL' with 'int'",
+   "drop line-final ';'",
+   "insert '>' before '='"
+  ]
+ },
+ {
+  "id": "t0277_gradebook",
+  "case": "gradebook",
+  "k": 2,
+  "corruptions": [
+   "delete ')'",
+   "delete '0 )'"
+  ]
+ },
+ {
+  "id": "t0278_graph_engine",
+  "case": "graph_engine",
+  "k": 5,
+  "corruptions": [
+   "insert '*' before 'next'",
+   "delete '++'",
+   "confusable for ')'",
+   "insert '<' before 'vertices'",
+   "delete '0'"
+  ]
+ },
+ {
+  "id": "t0279_inventory",
+  "case": "inventory",
+  "k": 4,
+  "corruptions": [
+   "stray character U+0024",
+   "delete 'index'",
+   "duplicate '||'",
+   "drop closing quote of \"RECEIVE\""
+  ]
+ },
+ {
+  "id": "t0280_lru_cache",
+  "case": "lru_cache",
+  "k": 2,
+  "corruptions": [
+   "duplicate 'else'",
+   "replace '}' with 'char'"
+  ]
+ },
+ {
+  "id": "t0281_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 2,
+  "corruptions": [
+   "delete '->'",
+   "swap 'add_matrices' '('"
+  ]
+ },
+ {
+  "id": "t0282_expression_parser",
+  "case": "expression_parser",
+  "k": 5,
+  "corruptions": [
+   "delete ')'",
+   "delete ')'",
+   "delete ''*' &&'",
+   "replace 'while' with 'if'",
+   "drop line-final '{'"
+  ]
+ },
+ {
+  "id": "t0283_gradebook",
+  "case": "gradebook",
+  "k": 1,
+  "corruptions": [
+   "drop closing quote of \"ADD\""
+  ]
+ },
+ {
+  "id": "t0284_graph_engine",
+  "case": "graph_engine",
+  "k": 3,
+  "corruptions": [
+   "drop line-final ';'",
+   "delete 'int'",
+   "insert '--' before 'from'"
+  ]
+ },
+ {
+  "id": "t0285_inventory",
+  "case": "inventory",
+  "k": 1,
+  "corruptions": [
+   "duplicate '('"
+  ]
+ },
+ {
+  "id": "t0286_lru_cache",
+  "case": "lru_cache",
+  "k": 4,
+  "corruptions": [
+   "swap 'previous' ';'",
+   "delete 'void'",
+   "delete 'link_front'",
+   "delete 'NULL'"
+  ]
+ },
+ {
+  "id": "t0287_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 2,
+  "corruptions": [
+   "replace ',' with '-='",
+   "replace ')' with '+='"
+  ]
+ },
+ {
+  "id": "t0288_expression_parser",
+  "case": "expression_parser",
+  "k": 4,
+  "corruptions": [
+   "delete 'value'",
+   "delete '}'",
+   "confusable for ';'",
+   "delete 'parser'"
+  ]
+ },
+ {
+  "id": "t0289_gradebook",
+  "case": "gradebook",
+  "k": 5,
+  "corruptions": [
+   "delete ']'",
+   "swap '(' 'id'",
+   "replace '=' with 'if'",
+   "unterminated /* comment",
+   "insert '.' before ')'"
+  ]
+ },
+ {
+  "id": "t0290_graph_engine",
+  "case": "graph_engine",
+  "k": 1,
+  "corruptions": [
+   "swap 'distance' '['"
+  ]
+ },
+ {
+  "id": "t0291_inventory",
+  "case": "inventory",
+  "k": 4,
+  "corruptions": [
+   "delete 'i'",
+   "replace '+' with ';'",
+   "delete ';'",
+   "delete ';'"
+  ]
+ },
+ {
+  "id": "t0292_lru_cache",
+  "case": "lru_cache",
+  "k": 5,
+  "corruptions": [
+   "replace 'cache_keys' with '-'",
+   "replace '*' with '!'",
+   "replace 'value' with ')'",
+   "drop closing quote of \"KEYS\"",
+   "delete ';'"
+  ]
+ },
+ {
+  "id": "t0293_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 1,
+  "corruptions": [
+   "delete 'column'"
+  ]
+ },
+ {
+  "id": "t0294_expression_parser",
+  "case": "expression_parser",
+  "k": 3,
+  "corruptions": [
+   "unterminated /* comment",
+   "insert '/' before '}'",
+   "insert ')' before '{'"
+  ]
+ },
+ {
+  "id": "t0295_gradebook",
+  "case": "gradebook",
+  "k": 2,
+  "corruptions": [
+   "drop line-final ')'",
+   "insert 'char' before 'puts'"
+  ]
+ },
+ {
+  "id": "t0296_graph_engine",
+  "case": "graph_engine",
+  "k": 1,
+  "corruptions": [
+   "delete '[ i'"
+  ]
+ },
+ {
+  "id": "t0297_inventory",
+  "case": "inventory",
+  "k": 1,
+  "corruptions": [
+   "insert 'else' before 'if'"
+  ]
+ },
+ {
+  "id": "t0298_lru_cache",
+  "case": "lru_cache",
+  "k": 5,
+  "corruptions": [
+   "drop closing quote of \"OK\"",
+   "unterminated /* comment",
+   "replace '(' with '-='",
+   "insert 'for' before '('",
+   "insert ')' before ';'"
+  ]
+ },
+ {
+  "id": "t0299_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 5,
+  "corruptions": [
+   "delete 'input'",
+   "swap 'void' 'process_transpose'",
+   "duplicate ';'",
+   "swap '{' 'process_binary'",
+   "swap ';' '}'"
+  ]
+ },
+ {
+  "id": "t0300_expression_parser",
+  "case": "expression_parser",
+  "k": 5,
+  "corruptions": [
+   "replace 'parser' with '&'",
+   "delete ';'",
+   "insert 'break' before 'value'",
+   "delete '='",
+   "insert 'for' before 'void'"
+  ]
+ },
+ {
+  "id": "t0301_gradebook",
+  "case": "gradebook",
+  "k": 3,
+  "corruptions": [
+   "delete 'int score'",
+   "insert '^' before 'show_score'",
+   "delete '100 )'"
+  ]
+ },
+ {
+  "id": "t0302_graph_engine",
+  "case": "graph_engine",
+  "k": 5,
+  "corruptions": [
+   "delete '[ source'",
+   "replace 'next' with '&'",
+   "delete 'source'",
+   "confusable for ';'",
+   "delete 'next'"
+  ]
+ },
+ {
+  "id": "t0303_inventory",
+  "case": "inventory",
+  "k": 2,
+  "corruptions": [
+   "delete '{'",
+   "replace '(' with '=='"
+  ]
+ },
+ {
+  "id": "t0304_lru_cache",
+  "case": "lru_cache",
+  "k": 1,
+  "corruptions": [
+   "swap 'if' '('"
+  ]
+ },
+ {
+  "id": "t0305_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 2,
+  "corruptions": [
+   "replace 'right' with '=='",
+   "swap 'else' '{'"
+  ]
+ },
+ {
+  "id": "t0306_expression_parser",
+  "case": "expression_parser",
+  "k": 4,
+  "corruptions": [
+   "duplicate 'parser'",
+   "delete ''\\0''",
+   "replace 'return' with '['",
+   "insert ',' before 'if'"
+  ]
+ },
+ {
+  "id": "t0307_gradebook",
+  "case": "gradebook",
+  "k": 2,
+  "corruptions": [
+   "replace '1' with '&&'",
+   "delete ','"
+  ]
+ },
+ {
+  "id": "t0308_graph_engine",
+  "case": "graph_engine",
+  "k": 5,
+  "corruptions": [
+   "replace ';' with '<='",
+   "delete 'int'",
+   "insert 'while' before '{'",
+   "delete '}'",
+   "drop closing quote of \"EDGE\""
+  ]
+ },
+ {
+  "id": "t0309_inventory",
+  "case": "inventory",
+  "k": 4,
+  "corruptions": [
+   "delete '}'",
+   "swap ';' '}'",
+   "replace 'printf' with ':'",
+   "drop line-final ')'"
+  ]
+ },
+ {
+  "id": "t0310_lru_cache",
+  "case": "lru_cache",
+  "k": 1,
+  "corruptions": [
+   "unterminated /* comment"
+  ]
+ },
+ {
+  "id": "t0311_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 4,
+  "corruptions": [
+   "drop line-final '{'",
+   "replace ';' with '||'",
+   "insert '->' before 'row'",
+   "stray character U+0060"
+  ]
+ },
+ {
+  "id": "t0312_expression_parser",
+  "case": "expression_parser",
+  "k": 4,
+  "corruptions": [
+   "duplicate '')''",
+   "insert '<' before 'parser'",
+   "delete '('",
+   "delete ';'"
+  ]
+ },
+ {
+  "id": "t0313_gradebook",
+  "case": "gradebook",
+  "k": 5,
+  "corruptions": [
+   "replace ';' with '='",
+   "drop closing quote of \"%d\\n\"",
+   "duplicate '{'",
+   "confusable for ')'",
+   "insert '+=' before '）'"
+  ]
+ },
+ {
+  "id": "t0314_graph_engine",
+  "case": "graph_engine",
+  "k": 2,
+  "corruptions": [
+   "insert 'else' before 'if'",
+   "drop line-final '{'"
+  ]
+ },
+ {
+  "id": "t0315_inventory",
+  "case": "inventory",
+  "k": 5,
+  "corruptions": [
+   "replace '(' with '++'",
+   "insert '|' before ')'",
+   "replace 'if' with '~'",
+   "drop line-final '}'",
+   "duplicate 'order'"
+  ]
+ },
+ {
+  "id": "t0316_lru_cache",
+  "case": "lru_cache",
+  "k": 1,
+  "corruptions": [
+   "replace '(' with 'return'"
+  ]
+ },
+ {
+  "id": "t0317_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 3,
+  "corruptions": [
+   "replace 'input' with '!'",
+   "insert '>' before 'column'",
+   "confusable for '('"
+  ]
+ },
+ {
+  "id": "t0318_expression_parser",
+  "case": "expression_parser",
+  "k": 1,
+  "corruptions": [
+   "replace ';' with '->'"
+  ]
+ },
+ {
+  "id": "t0319_gradebook",
+  "case": "gradebook",
+  "k": 1,
+  "corruptions": [
+   "swap ')' ';'"
+  ]
+ },
+ {
+  "id": "t0320_graph_engine",
+  "case": "graph_engine",
+  "k": 1,
+  "corruptions": [
+   "delete 'int'"
+  ]
+ },
+ {
+  "id": "t0321_inventory",
+  "case": "inventory",
+  "k": 1,
+  "corruptions": [
+   "replace '=' with '}'"
+  ]
+ },
+ {
+  "id": "t0322_lru_cache",
+  "case": "lru_cache",
+  "k": 3,
+  "corruptions": [
+   "delete 'key'",
+   "replace '{' with '.'",
+   "replace 'head' with '++'"
+  ]
+ },
+ {
+  "id": "t0323_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 5,
+  "corruptions": [
+   "replace ';' with '^'",
+   "insert 'if' before ')'",
+   "delete '='",
+   "swap 'output' ')'",
+   "delete 'rows'"
+  ]
+ },
+ {
+  "id": "t0324_expression_parser",
+  "case": "expression_parser",
+  "k": 3,
+  "corruptions": [
+   "delete 'int digit'",
+   "delete ';'",
+   "delete ';'"
+  ]
+ },
+ {
+  "id": "t0325_gradebook",
+  "case": "gradebook",
+  "k": 2,
+  "corruptions": [
+   "insert '{' before 'order'",
+   "delete '<'"
+  ]
+ },
+ {
+  "id": "t0326_graph_engine",
+  "case": "graph_engine",
+  "k": 5,
+  "corruptions": [
+   "delete 'used'",
+   "delete 'weight'",
+   "replace ')' with '<='",
+   "replace 'void' with 'struct'",
+   "replace '0' with '%'"
+  ]
+ },
+ {
+  "id": "t0327_inventory",
+  "case": "inventory",
+  "k": 2,
+  "corruptions": [
+   "delete '}'",
+   "delete '0'"
+  ]
+ },
+ {
+  "id": "t0328_lru_cache",
+  "case": "lru_cache",
+  "k": 5,
+  "corruptions": [
+   "insert 'return' before '\"%d\\n\"'",
+   "replace ')' with '+'",
+   "delete 'node =='",
+   "insert ';' before 'node'",
+   "insert '.' before '{'"
+  ]
+ },
+ {
+  "id": "t0329_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 3,
+  "corruptions": [
+   "insert '-=' before '.'",
+   "insert '?' before '*'",
+   "unterminated /* comment"
+  ]
+ },
+ {
+  "id": "t0330_expression_parser",
+  "case": "expression_parser",
+  "k": 5,
+  "corruptions": [
+   "delete ')'",
+   "delete '}'",
+   "replace '(' with ':'",
+   "delete '('",
+   "duplicate 'return'"
+  ]
+ },
+ {
+  "id": "t0331_gradebook",
+  "case": "gradebook",
+  "k": 2,
+  "corruptions": [
+   "insert '/' before '&&'",
+   "confusable for '('"
+  ]
+ },
+ {
+  "id": "t0332_graph_engine",
+  "case": "graph_engine",
+  "k": 2,
+  "corruptions": [
+   "drop closing quote of \"%d%d\"",
+   "drop line-final ')'"
+  ]
+ },
+ {
+  "id": "t0333_inventory",
+  "case": "inventory",
+  "k": 2,
+  "corruptions": [
+   "delete ';'",
+   "swap ']' '.'"
+  ]
+ },
+ {
+  "id": "t0334_lru_cache",
+  "case": "lru_cache",
+  "k": 2,
+  "corruptions": [
+   "string \"MISS\" written with single quotes",
+   "delete '\" %d\"'"
+  ]
+ },
+ {
+  "id": "t0335_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 5,
+  "corruptions": [
+   "drop line-final '{'",
+   "replace 'count' with '^'",
+   "stray character U+0060",
+   "confusable for '('",
+   "replace 'column' with '!='"
+  ]
+ },
+ {
+  "id": "t0336_expression_parser",
+  "case": "expression_parser",
+  "k": 2,
+  "corruptions": [
+   "swap ';' 'remove_newline'",
+   "delete ';'"
+  ]
+ },
+ {
+  "id": "t0337_gradebook",
+  "case": "gradebook",
+  "k": 2,
+  "corruptions": [
+   "drop line-final ';'",
+   "insert ',' before ':'"
+  ]
+ },
+ {
+  "id": "t0338_graph_engine",
+  "case": "graph_engine",
+  "k": 5,
+  "corruptions": [
+   "replace ':' with '&'",
+   "insert '~' before 'vertices'",
+   "replace 'distance' with '>'",
+   "delete '('",
+   "replace '[' with '->'"
+  ]
+ },
+ {
+  "id": "t0339_inventory",
+  "case": "inventory",
+  "k": 1,
+  "corruptions": [
+   "stray character U+0060"
+  ]
+ },
+ {
+  "id": "t0340_lru_cache",
+  "case": "lru_cache",
+  "k": 1,
+  "corruptions": [
+   "delete ') {'"
+  ]
+ },
+ {
+  "id": "t0341_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 2,
+  "corruptions": [
+   "confusable for '('",
+   "insert '*' before '}'"
+  ]
+ },
+ {
+  "id": "t0342_expression_parser",
+  "case": "expression_parser",
+  "k": 1,
+  "corruptions": [
+   "confusable for '('"
+  ]
+ },
+ {
+  "id": "t0343_gradebook",
+  "case": "gradebook",
+  "k": 4,
+  "corruptions": [
+   "delete '&&'",
+   "delete 'student'",
+   "insert ':' before 'a'",
+   "insert '+' before ';'"
+  ]
+ },
+ {
+  "id": "t0344_graph_engine",
+  "case": "graph_engine",
+  "k": 5,
+  "corruptions": [
+   "insert '*' before '='",
+   "duplicate '<'",
+   "swap '[' ']'",
+   "insert 'break' before 'i'",
+   "swap 'INF' ')'"
+  ]
+ },
+ {
+  "id": "t0345_inventory",
+  "case": "inventory",
+  "k": 1,
+  "corruptions": [
+   "swap 'int' 'id'"
+  ]
+ },
+ {
+  "id": "t0346_lru_cache",
+  "case": "lru_cache",
+  "k": 3,
+  "corruptions": [
+   "replace 'previous' with '!'",
+   "delete 'scanf'",
+   "duplicate 'node'"
+  ]
+ },
+ {
+  "id": "t0347_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 2,
+  "corruptions": [
+   "delete ']'",
+   "replace 'i' with '='"
+  ]
+ },
+ {
+  "id": "t0348_expression_parser",
+  "case": "expression_parser",
+  "k": 5,
+  "corruptions": [
+   "replace 'parser' with '&'",
+   "replace ';' with '>='",
+   "insert '{' before ')'",
+   "confusable for ';'",
+   "delete '='"
+  ]
+ },
+ {
+  "id": "t0349_gradebook",
+  "case": "gradebook",
+  "k": 2,
+  "corruptions": [
+   "swap '.' 'id'",
+   "confusable for '('"
+  ]
+ },
+ {
+  "id": "t0350_graph_engine",
+  "case": "graph_engine",
+  "k": 2,
+  "corruptions": [
+   "duplicate '{'",
+   "delete 'shortest_paths'"
+  ]
+ },
+ {
+  "id": "t0351_inventory",
+  "case": "inventory",
+  "k": 4,
+  "corruptions": [
+   "delete '('",
+   "delete '('",
+   "replace 'add_item' with '<'",
+   "replace '==' with '}'"
+  ]
+ },
+ {
+  "id": "t0352_lru_cache",
+  "case": "lru_cache",
+  "k": 2,
+  "corruptions": [
+   "drop closing quote of \"ERR\"",
+   "replace 'node' with ':'"
+  ]
+ },
+ {
+  "id": "t0353_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 2,
+  "corruptions": [
+   "replace ',' with ';'",
+   "delete '->'"
+  ]
+ },
+ {
+  "id": "t0354_expression_parser",
+  "case": "expression_parser",
+  "k": 1,
+  "corruptions": [
+   "duplicate '}'"
+  ]
+ },
+ {
+  "id": "t0355_gradebook",
+  "case": "gradebook",
+  "k": 1,
+  "corruptions": [
+   "delete ')'"
+  ]
+ },
+ {
+  "id": "t0356_graph_engine",
+  "case": "graph_engine",
+  "k": 1,
+  "corruptions": [
+   "duplicate '}'"
+  ]
+ },
+ {
+  "id": "t0357_inventory",
+  "case": "inventory",
+  "k": 1,
+  "corruptions": [
+   "insert ']' before 'index'"
+  ]
+ },
+ {
+  "id": "t0358_lru_cache",
+  "case": "lru_cache",
+  "k": 2,
+  "corruptions": [
+   "string \"%d\" written with single quotes",
+   "replace 'cache_resize' with '&&'"
+  ]
+ },
+ {
+  "id": "t0359_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 4,
+  "corruptions": [
+   "duplicate 'i'",
+   "unterminated /* comment",
+   "insert 'double' before 'matrix'",
+   "replace '=' with '-='"
+  ]
+ },
+ {
+  "id": "t0360_expression_parser",
+  "case": "expression_parser",
+  "k": 4,
+  "corruptions": [
+   "replace '(' with 'if'",
+   "delete '}'",
+   "confusable for '('",
+   "delete 'bad'"
+  ]
+ },
+ {
+  "id": "t0361_gradebook",
+  "case": "gradebook",
+  "k": 1,
+  "corruptions": [
+   "unterminated /* comment"
+  ]
+ },
+ {
+  "id": "t0362_graph_engine",
+  "case": "graph_engine",
+  "k": 2,
+  "corruptions": [
+   "replace 'int' with '=='",
+   "delete 'from'"
+  ]
+ },
+ {
+  "id": "t0363_inventory",
+  "case": "inventory",
+  "k": 3,
+  "corruptions": [
+   "string \"DROP\" written with single quotes",
+   "stray character U+0024",
+   "stray character U+0060"
+  ]
+ },
+ {
+  "id": "t0364_lru_cache",
+  "case": "lru_cache",
+  "k": 2,
+  "corruptions": [
+   "replace '(' with 'double'",
+   "replace 'if' with '||'"
+  ]
+ },
+ {
+  "id": "t0365_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 4,
+  "corruptions": [
+   "delete 'value ;'",
+   "stray character U+0060",
+   "insert 'struct' before 'read'",
+   "replace ',' with 'struct'"
+  ]
+ },
+ {
+  "id": "t0366_expression_parser",
+  "case": "expression_parser",
+  "k": 2,
+  "corruptions": [
+   "delete 'parser'",
+   "replace '1' with '&&'"
+  ]
+ },
+ {
+  "id": "t0367_gradebook",
+  "case": "gradebook",
+  "k": 2,
+  "corruptions": [
+   "delete 'i <'",
+   "delete '('"
+  ]
+ },
+ {
+  "id": "t0368_graph_engine",
+  "case": "graph_engine",
+  "k": 2,
+  "corruptions": [
+   "replace ',' with '?'",
+   "swap ')' '{'"
+  ]
+ },
+ {
+  "id": "t0369_inventory",
+  "case": "inventory",
+  "k": 2,
+  "corruptions": [
+   "confusable for '('",
+   "duplicate '('"
+  ]
+ },
+ {
+  "id": "t0370_lru_cache",
+  "case": "lru_cache",
+  "k": 1,
+  "corruptions": [
+   "drop line-final '{'"
+  ]
+ },
+ {
+  "id": "t0371_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 5,
+  "corruptions": [
+   "insert ']' before 'entries'",
+   "stray character U+0040",
+   "confusable for ')'",
+   "replace '.' with '!'",
+   "insert ';' before '('"
+  ]
+ },
+ {
+  "id": "t0372_expression_parser",
+  "case": "expression_parser",
+  "k": 4,
+  "corruptions": [
+   "stray character U+005C",
+   "delete ';'",
+   "delete '->'",
+   "duplicate '{'"
+  ]
+ },
+ {
+  "id": "t0373_gradebook",
+  "case": "gradebook",
+  "k": 2,
+  "corruptions": [
+   "replace 'i' with 'struct'",
+   "insert 'char' before '='"
+  ]
+ },
+ {
+  "id": "t0374_graph_engine",
+  "case": "graph_engine",
+  "k": 1,
+  "corruptions": [
+   "replace ';' with '>='"
+  ]
+ },
+ {
+  "id": "t0375_inventory",
+  "case": "inventory",
+  "k": 5,
+  "corruptions": [
+   "insert '>' before ')'",
+   "duplicate '<'",
+   "insert '&' before 'argument'",
+   "insert '&&' before '('",
+   "delete 'order ['"
+  ]
+ },
+ {
+  "id": "t0376_lru_cache",
+  "case": "lru_cache",
+  "k": 1,
+  "corruptions": [
+   "drop closing quote of \"%d\\n\""
+  ]
+ },
+ {
+  "id": "t0377_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 1,
+  "corruptions": [
+   "delete 'count'"
+  ]
+ },
+ {
+  "id": "t0378_expression_parser",
+  "case": "expression_parser",
+  "k": 5,
+  "corruptions": [
+   "insert '>' before 'parser'",
+   "swap ';' '}'",
+   "replace '->' with 'double'",
+   "insert '>=' before 'right'",
+   "replace '=' with '!='"
+  ]
+ },
+ {
+  "id": "t0379_gradebook",
+  "case": "gradebook",
+  "k": 3,
+  "corruptions": [
+   "confusable for ';'",
+   "replace '=' with ']'",
+   "replace '\"%d\"' with '*'"
+  ]
+ },
+ {
+  "id": "t0380_graph_engine",
+  "case": "graph_engine",
+  "k": 1,
+  "corruptions": [
+   "confusable for ')'"
+  ]
+ },
+ {
+  "id": "t0381_inventory",
+  "case": "inventory",
+  "k": 2,
+  "corruptions": [
+   "string \"%15s\" written with single quotes",
+   "insert 'static' before ']'"
+  ]
+ },
+ {
+  "id": "t0382_lru_cache",
+  "case": "lru_cache",
+  "k": 3,
+  "corruptions": [
+   "delete 'next'",
+   "delete '=='",
+   "duplicate 'node'"
+  ]
+ },
+ {
+  "id": "t0383_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 4,
+  "corruptions": [
+   "delete ','",
+   "delete 'inner'",
+   "insert '^' before 'print_matrix'",
+   "insert 'for' before '->'"
+  ]
+ },
+ {
+  "id": "t0384_expression_parser",
+  "case": "expression_parser",
+  "k": 5,
+  "corruptions": [
+   "drop line-final ')'",
+   "insert ';' before ')'",
+   "insert ']' before 'static'",
+   "replace ';' with '--'",
+   "stray character U+0024"
+  ]
+ },
+ {
+  "id": "t0385_gradebook",
+  "case": "gradebook",
+  "k": 2,
+  "corruptions": [
+   "insert 'while' before ','",
+   "insert '(' before 'const'"
+  ]
+ },
+ {
+  "id": "t0386_graph_engine",
+  "case": "graph_engine",
+  "k": 3,
+  "corruptions": [
+   "drop line-final ';'",
+   "delete '- 1'",
+   "insert '-' before '0'"
+  ]
+ },
+ {
+  "id": "t0387_inventory",
+  "case": "inventory",
+  "k": 5,
+  "corruptions": [
+   "duplicate ')'",
+   "insert 'char' before 'int'",
+   "drop line-final ';'",
+   "insert '>' before ';'",
+   "duplicate '||'"
+  ]
+ },
+ {
+  "id": "t0388_lru_cache",
+  "case": "lru_cache",
+  "k": 5,
+  "corruptions": [
+   "replace 'cache' with '+='",
+   "insert '-' before 'strcmp'",
+   "replace 'node' with 'void'",
+   "duplicate 'if'",
+   "delete ';'"
+  ]
+ },
+ {
+  "id": "t0389_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 4,
+  "corruptions": [
+   "stray character U+005C",
+   "delete 'sizeof ('",
+   "stray character U+0024",
+   "confusable for '*'"
+  ]
+ },
+ {
+  "id": "t0390_expression_parser",
+  "case": "expression_parser",
+  "k": 2,
+  "corruptions": [
+   "replace '->' with '&&'",
+   "confusable for '*'"
+  ]
+ },
+ {
+  "id": "t0391_gradebook",
+  "case": "gradebook",
+  "k": 3,
+  "corruptions": [
+   "insert ']' before ';'",
+   "drop line-final '{'",
+   "stray character U+005C"
+  ]
+ },
+ {
+  "id": "t0392_graph_engine",
+  "case": "graph_engine",
+  "k": 3,
+  "corruptions": [
+   "delete 'void'",
+   "confusable for '('",
+   "replace ',' with '?'"
+  ]
+ },
+ {
+  "id": "t0393_inventory",
+  "case": "inventory",
+  "k": 1,
+  "corruptions": [
+   "insert '>' before '{'"
+  ]
+ },
+ {
+  "id": "t0394_lru_cache",
+  "case": "lru_cache",
+  "k": 5,
+  "corruptions": [
+   "drop closing quote of \"%d%d\"",
+   "stray character U+005C",
+   "insert '->' before ')'",
+   "replace '(' with '.'",
+   "delete '='"
+  ]
+ },
+ {
+  "id": "t0395_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 1,
+  "corruptions": [
+   "delete '('"
+  ]
+ },
+ {
+  "id": "t0396_expression_parser",
+  "case": "expression_parser",
+  "k": 1,
+  "corruptions": [
+   "delete 'expected'"
+  ]
+ },
+ {
+  "id": "t0397_gradebook",
+  "case": "gradebook",
+  "k": 4,
+  "corruptions": [
+   "delete 'students'",
+   "confusable for '('",
+   "delete '*'",
+   "replace '[' with '&&'"
+  ]
+ },
+ {
+  "id": "t0398_graph_engine",
+  "case": "graph_engine",
+  "k": 1,
+  "corruptions": [
+   "delete '( \"OK\"'"
+  ]
+ },
+ {
+  "id": "t0399_inventory",
+  "case": "inventory",
+  "k": 5,
+  "corruptions": [
+   "delete '('",
+   "insert '+' before '<'",
+   "stray character U+0040",
+   "delete '\"%d%d\"'",
+   "insert '%' before ';'"
+  ]
+ },
+ {
+  "id": "t0400_lru_cache",
+  "case": "lru_cache",
+  "k": 5,
+  "corruptions": [
+   "delete 'void'",
+   "confusable for '*'",
+   "stray character U+0040",
+   "unterminated /* comment",
+   "duplicate 'NULL'"
+  ]
+ },
+ {
+  "id": "t0401_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 2,
+  "corruptions": [
+   "delete '*'",
+   "duplicate 'rows'"
+  ]
+ },
+ {
+  "id": "t0402_expression_parser",
+  "case": "expression_parser",
+  "k": 2,
+  "corruptions": [
+   "swap '{' 'value'",
+   "insert '=' before 'for'"
+  ]
+ },
+ {
+  "id": "t0403_gradebook",
+  "case": "gradebook",
+  "k": 3,
+  "corruptions": [
+   "insert ',' before '->'",
+   "duplicate '('",
+   "delete '*'"
+  ]
+ },
+ {
+  "id": "t0404_graph_engine",
+  "case": "graph_engine",
+  "k": 2,
+  "corruptions": [
+   "replace 'return' with ')'",
+   "unterminated /* comment"
+  ]
+ },
+ {
+  "id": "t0405_inventory",
+  "case": "inventory",
+  "k": 2,
+  "corruptions": [
+   "duplicate ')'",
+   "swap 'i' ']'"
+  ]
+ },
+ {
+  "id": "t0406_lru_cache",
+  "case": "lru_cache",
+  "k": 1,
+  "corruptions": [
+   "delete 'void'"
+  ]
+ },
+ {
+  "id": "t0407_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 4,
+  "corruptions": [
+   "duplicate '*'",
+   "delete '!='",
+   "confusable for ')'",
+   "delete '}'"
+  ]
+ },
+ {
+  "id": "t0408_expression_parser",
+  "case": "expression_parser",
+  "k": 1,
+  "corruptions": [
+   "drop line-final '{'"
+  ]
+ },
+ {
+  "id": "t0409_gradebook",
+  "case": "gradebook",
+  "k": 4,
+  "corruptions": [
+   "delete ')'",
+   "delete ')'",
+   "delete '='",
+   "delete 'Student'"
+  ]
+ },
+ {
+  "id": "t0410_graph_engine",
+  "case": "graph_engine",
+  "k": 2,
+  "corruptions": [
+   "drop line-final '{'",
+   "delete '('"
+  ]
+ },
+ {
+  "id": "t0411_inventory",
+  "case": "inventory",
+  "k": 1,
+  "corruptions": [
+   "insert ':' before 'i'"
+  ]
+ },
+ {
+  "id": "t0412_lru_cache",
+  "case": "lru_cache",
+  "k": 2,
+  "corruptions": [
+   "delete 'strcmp ('",
+   "delete '.'"
+  ]
+ },
+ {
+  "id": "t0413_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 5,
+  "corruptions": [
+   "unterminated /* comment",
+   "string \"ADD\" written with single quotes",
+   "delete ') {'",
+   "delete ', &'",
+   "stray character U+0024"
+  ]
+ },
+ {
+  "id": "t0414_expression_parser",
+  "case": "expression_parser",
+  "k": 1,
+  "corruptions": [
+   "drop closing quote of \"ERROR\""
+  ]
+ },
+ {
+  "id": "t0415_gradebook",
+  "case": "gradebook",
+  "k": 1,
+  "corruptions": [
+   "swap ']' '<'"
+  ]
+ },
+ {
+  "id": "t0416_graph_engine",
+  "case": "graph_engine",
+  "k": 2,
+  "corruptions": [
+   "delete '++'",
+   "string \"%lld\" written with single quotes"
+  ]
+ },
+ {
+  "id": "t0417_inventory",
+  "case": "inventory",
+  "k": 5,
+  "corruptions": [
+   "smart quotes on \"PRICE\"",
+   "duplicate '('",
+   "insert ']' before '['",
+   "string \"%d\" written with single quotes",
+   "delete '='"
+  ]
+ },
+ {
+  "id": "t0418_lru_cache",
+  "case": "lru_cache",
+  "k": 2,
+  "corruptions": [
+   "delete '='",
+   "duplicate '('"
+  ]
+ },
+ {
+  "id": "t0419_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 5,
+  "corruptions": [
+   "string \"%d\" written with single quotes",
+   "insert '^' before 'inner'",
+   "replace ',' with 'struct'",
+   "swap ';' 'scanf'",
+   "insert '(' before '('"
+  ]
+ },
+ {
+  "id": "t0420_expression_parser",
+  "case": "expression_parser",
+  "k": 3,
+  "corruptions": [
+   "delete 'void'",
+   "delete '1'",
+   "delete 'operation'"
+  ]
+ },
+ {
+  "id": "t0421_gradebook",
+  "case": "gradebook",
+  "k": 3,
+  "corruptions": [
+   "insert 'if' before 'student_count'",
+   "stray character U+0040",
+   "swap 'int' 'c'"
+  ]
+ },
+ {
+  "id": "t0422_graph_engine",
+  "case": "graph_engine",
+  "k": 2,
+  "corruptions": [
+   "delete '='",
+   "replace '=' with '*'"
+  ]
+ },
+ {
+  "id": "t0423_inventory",
+  "case": "inventory",
+  "k": 3,
+  "corruptions": [
+   "delete '['",
+   "drop closing quote of \"RECEIVE\"",
+   "drop line-final '}'"
+  ]
+ },
+ {
+  "id": "t0424_lru_cache",
+  "case": "lru_cache",
+  "k": 1,
+  "corruptions": [
+   "duplicate 'capacity'"
+  ]
+ },
+ {
+  "id": "t0425_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 1,
+  "corruptions": [
+   "string \"%d%d%d\" written with single quotes"
+  ]
+ },
+ {
+  "id": "t0426_expression_parser",
+  "case": "expression_parser",
+  "k": 1,
+  "corruptions": [
+   "delete 'value'"
+  ]
+ },
+ {
+  "id": "t0427_gradebook",
+  "case": "gradebook",
+  "k": 3,
+  "corruptions": [
+   "insert '(' before 'index'",
+   "insert '/' before '&&'",
+   "replace 'int' with '='"
+  ]
+ },
+ {
+  "id": "t0428_graph_engine",
+  "case": "graph_engine",
+  "k": 1,
+  "corruptions": [
+   "insert '||' before ']'"
+  ]
+ },
+ {
+  "id": "t0429_inventory",
+  "case": "inventory",
+  "k": 2,
+  "corruptions": [
+   "delete 'j'",
+   "insert '++' before '}'"
+  ]
+ },
+ {
+  "id": "t0430_lru_cache",
+  "case": "lru_cache",
+  "k": 5,
+  "corruptions": [
+   "delete ')'",
+   "insert '|' before '.'",
+   "delete '.'",
+   "delete ';'",
+   "delete '}'"
+  ]
+ },
+ {
+  "id": "t0431_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 5,
+  "corruptions": [
+   "insert ':' before '.'",
+   "replace 'int' with ';'",
+   "delete '; int'",
+   "delete '{'",
+   "replace '}' with ']'"
+  ]
+ },
+ {
+  "id": "t0432_expression_parser",
+  "case": "expression_parser",
+  "k": 1,
+  "corruptions": [
+   "replace 'parser' with '++'"
+  ]
+ },
+ {
+  "id": "t0433_gradebook",
+  "case": "gradebook",
+  "k": 1,
+  "corruptions": [
+   "delete '0'"
+  ]
+ },
+ {
+  "id": "t0434_graph_engine",
+  "case": "graph_engine",
+  "k": 2,
+  "corruptions": [
+   "drop closing quote of \"%d%d%d\"",
+   "insert '(' before 'from'"
+  ]
+ },
+ {
+  "id": "t0435_inventory",
+  "case": "inventory",
+  "k": 2,
+  "corruptions": [
+   "delete ')'",
+   "duplicate ')'"
+  ]
+ },
+ {
+  "id": "t0436_lru_cache",
+  "case": "lru_cache",
+  "k": 5,
+  "corruptions": [
+   "delete '('",
+   "delete 'int'",
+   "replace '{' with '/'",
+   "swap '!=' 'NULL'",
+   "replace 'node' with 'for'"
+  ]
+ },
+ {
+  "id": "t0437_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 2,
+  "corruptions": [
+   "delete ']'",
+   "stray character U+0024"
+  ]
+ },
+ {
+  "id": "t0438_expression_parser",
+  "case": "expression_parser",
+  "k": 5,
+  "corruptions": [
+   "delete '('",
+   "insert 'break' before '('",
+   "insert '^' before 'int'",
+   "confusable for '('",
+   "delete ')'"
+  ]
+ },
+ {
+  "id": "t0439_gradebook",
+  "case": "gradebook",
+  "k": 3,
+  "corruptions": [
+   "replace 'j' with '+'",
+   "delete '='",
+   "replace 'mark' with '||'"
+  ]
+ },
+ {
+  "id": "t0440_graph_engine",
+  "case": "graph_engine",
+  "k": 1,
+  "corruptions": [
+   "drop closing quote of \"DIST\""
+  ]
+ },
+ {
+  "id": "t0441_inventory",
+  "case": "inventory",
+  "k": 5,
+  "corruptions": [
+   "drop line-final ';'",
+   "swap ';' '}'",
+   "drop closing quote of \"GET\"",
+   "delete '.'",
+   "insert '*' before 'printf'"
+  ]
+ },
+ {
+  "id": "t0442_lru_cache",
+  "case": "lru_cache",
+  "k": 3,
+  "corruptions": [
+   "insert 'int' before '('",
+   "drop line-final '{'",
+   "replace 'key' with '&&'"
+  ]
+ },
+ {
+  "id": "t0443_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 1,
+  "corruptions": [
+   "insert ',' before '{'"
+  ]
+ },
+ {
+  "id": "t0444_expression_parser",
+  "case": "expression_parser",
+  "k": 2,
+  "corruptions": [
+   "insert '?' before 'char'",
+   "delete ')'"
+  ]
+ },
+ {
+  "id": "t0445_gradebook",
+  "case": "gradebook",
+  "k": 3,
+  "corruptions": [
+   "insert 'while' before ';'",
+   "delete '>'",
+   "drop line-final '{'"
+  ]
+ },
+ {
+  "id": "t0446_graph_engine",
+  "case": "graph_engine",
+  "k": 1,
+  "corruptions": [
+   "insert '<' before '('"
+  ]
+ },
+ {
+  "id": "t0447_inventory",
+  "case": "inventory",
+  "k": 1,
+  "corruptions": [
+   "replace '{' with '^'"
+  ]
+ },
+ {
+  "id": "t0448_lru_cache",
+  "case": "lru_cache",
+  "k": 5,
+  "corruptions": [
+   "swap 'command' ','",
+   "insert '==' before ';'",
+   "insert '~' before 'node'",
+   "replace 'node' with '='",
+   "replace '(' with '^'"
+  ]
+ },
+ {
+  "id": "t0449_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 4,
+  "corruptions": [
+   "delete 'rows'",
+   "delete 'matrix'",
+   "replace '0' with 'static'",
+   "replace 'count' with '=='"
+  ]
+ },
+ {
+  "id": "t0450_expression_parser",
+  "case": "expression_parser",
+  "k": 5,
+  "corruptions": [
+   "delete 'parse_unary'",
+   "delete 'line'",
+   "stray character U+0024",
+   "insert 'static' before '++'",
+   "replace 'initialize_parser' with 'char'"
+  ]
+ },
+ {
+  "id": "t0451_gradebook",
+  "case": "gradebook",
+  "k": 3,
+  "corruptions": [
+   "insert '-=' before 'static'",
+   "insert '}' before 'command'",
+   "replace '0' with '>='"
+  ]
+ },
+ {
+  "id": "t0452_graph_engine",
+  "case": "graph_engine",
+  "k": 3,
+  "corruptions": [
+   "confusable for ';'",
+   "confusable for ';'",
+   "delete '=='"
+  ]
+ },
+ {
+  "id": "t0453_inventory",
+  "case": "inventory",
+  "k": 4,
+  "corruptions": [
+   "confusable for '('",
+   "stray character U+0060",
+   "replace '(' with '<'",
+   "drop closing quote of \"ERR\""
+  ]
+ },
+ {
+  "id": "t0454_lru_cache",
+  "case": "lru_cache",
+  "k": 1,
+  "corruptions": [
+   "replace '{' with '|'"
+  ]
+ },
+ {
+  "id": "t0455_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 4,
+  "corruptions": [
+   "delete 'void'",
+   "string \"ADD\" written with single quotes",
+   "swap '&' 'row'",
+   "replace '&' with '+='"
+  ]
+ },
+ {
+  "id": "t0456_expression_parser",
+  "case": "expression_parser",
+  "k": 3,
+  "corruptions": [
+   "insert '<' before 'right'",
+   "confusable for ';'",
+   "swap 'parser' ')'"
+  ]
+ },
+ {
+  "id": "t0457_gradebook",
+  "case": "gradebook",
+  "k": 3,
+  "corruptions": [
+   "drop line-final ';'",
+   "stray character U+0060",
+   "string \"SCORE\" written with single quotes"
+  ]
+ },
+ {
+  "id": "t0458_graph_engine",
+  "case": "graph_engine",
+  "k": 5,
+  "corruptions": [
+   "delete ';'",
+   "delete 'LIMIT'",
+   "replace ']' with ';'",
+   "replace ']' with '~'",
+   "delete '('"
+  ]
+ },
+ {
+  "id": "t0459_inventory",
+  "case": "inventory",
+  "k": 2,
+  "corruptions": [
+   "delete ';'",
+   "delete 'int j'"
+  ]
+ },
+ {
+  "id": "t0460_lru_cache",
+  "case": "lru_cache",
+  "k": 1,
+  "corruptions": [
+   "insert '?' before '{'"
+  ]
+ },
+ {
+  "id": "t0461_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 4,
+  "corruptions": [
+   "delete 'i ;'",
+   "duplicate '&'",
+   "insert 'else' before 'for'",
+   "insert '-' before 'const'"
+  ]
+ },
+ {
+  "id": "t0462_expression_parser",
+  "case": "expression_parser",
+  "k": 5,
+  "corruptions": [
+   "replace 'result' with '.'",
+   "insert '*' before ','",
+   "swap 'parser' ')'",
+   "delete ') =='",
+   "insert '=' before ')'"
+  ]
+ },
+ {
+  "id": "t0463_gradebook",
+  "case": "gradebook",
+  "k": 1,
+  "corruptions": [
+   "swap 'score' '('"
+  ]
+ },
+ {
+  "id": "t0464_graph_engine",
+  "case": "graph_engine",
+  "k": 3,
+  "corruptions": [
+   "delete '('",
+   "insert 'else' before ';'",
+   "delete 'distance )'"
+  ]
+ },
+ {
+  "id": "t0465_inventory",
+  "case": "inventory",
+  "k": 2,
+  "corruptions": [
+   "confusable for ')'",
+   "insert 'break' before 'find_item'"
+  ]
+ },
+ {
+  "id": "t0466_lru_cache",
+  "case": "lru_cache",
+  "k": 2,
+  "corruptions": [
+   "insert '->' before ')'",
+   "insert '||' before 'int'"
+  ]
+ },
+ {
+  "id": "t0467_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 4,
+  "corruptions": [
+   "drop closing quote of \"%d%d%lld\"",
+   "insert '||' before '{'",
+   "duplicate 'matrix'",
+   "swap 'entry' '.'"
+  ]
+ },
+ {
+  "id": "t0468_expression_parser",
+  "case": "expression_parser",
+  "k": 2,
+  "corruptions": [
+   "insert '==' before 'parser'",
+   "delete 'i )'"
+  ]
+ },
+ {
+  "id": "t0469_gradebook",
+  "case": "gradebook",
+  "k": 1,
+  "corruptions": [
+   "replace 'puts' with '['"
+  ]
+ },
+ {
+  "id": "t0470_graph_engine",
+  "case": "graph_engine",
+  "k": 1,
+  "corruptions": [
+   "stray character U+005C"
+  ]
+ },
+ {
+  "id": "t0471_inventory",
+  "case": "inventory",
+  "k": 1,
+  "corruptions": [
+   "delete 'int'"
+  ]
+ },
+ {
+  "id": "t0472_lru_cache",
+  "case": "lru_cache",
+  "k": 1,
+  "corruptions": [
+   "delete ';'"
+  ]
+ },
+ {
+  "id": "t0473_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 4,
+  "corruptions": [
+   "stray character U+005C",
+   "delete 'initialize_matrix'",
+   "insert '{' before '->'",
+   "delete 'value )'"
+  ]
+ },
+ {
+  "id": "t0474_expression_parser",
+  "case": "expression_parser",
+  "k": 1,
+  "corruptions": [
+   "insert 'static' before ';'"
+  ]
+ },
+ {
+  "id": "t0475_gradebook",
+  "case": "gradebook",
+  "k": 3,
+  "corruptions": [
+   "string \"ERR\" written with single quotes",
+   "swap 'int' 'student_count'",
+   "delete '{'"
+  ]
+ },
+ {
+  "id": "t0476_graph_engine",
+  "case": "graph_engine",
+  "k": 2,
+  "corruptions": [
+   "insert 'char' before ')'",
+   "insert '--' before '('"
+  ]
+ },
+ {
+  "id": "t0477_inventory",
+  "case": "inventory",
+  "k": 1,
+  "corruptions": [
+   "insert '||' before 'argument'"
+  ]
+ },
+ {
+  "id": "t0478_lru_cache",
+  "case": "lru_cache",
+  "k": 5,
+  "corruptions": [
+   "confusable for ';'",
+   "insert 'while' before 'void'",
+   "insert ':' before '}'",
+   "delete '*'",
+   "insert 'void' before 'cache'"
+  ]
+ },
+ {
+  "id": "t0479_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 1,
+  "corruptions": [
+   "confusable for ';'"
+  ]
+ },
+ {
+  "id": "t0480_expression_parser",
+  "case": "expression_parser",
+  "k": 1,
+  "corruptions": [
+   "insert '|' before 'if'"
+  ]
+ },
+ {
+  "id": "t0481_gradebook",
+  "case": "gradebook",
+  "k": 3,
+  "corruptions": [
+   "delete '{'",
+   "insert 'double' before 'students'",
+   "insert '->' before ')'"
+  ]
+ },
+ {
+  "id": "t0482_graph_engine",
+  "case": "graph_engine",
+  "k": 2,
+  "corruptions": [
+   "delete 'vertices'",
+   "delete '0'"
+  ]
+ },
+ {
+  "id": "t0483_inventory",
+  "case": "inventory",
+  "k": 1,
+  "corruptions": [
+   "replace '.' with 'return'"
+  ]
+ },
+ {
+  "id": "t0484_lru_cache",
+  "case": "lru_cache",
+  "k": 3,
+  "corruptions": [
+   "duplicate ','",
+   "replace '*' with '-'",
+   "delete 'NULL'"
+  ]
+ },
+ {
+  "id": "t0485_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 2,
+  "corruptions": [
+   "delete '['",
+   "drop line-final '{'"
+  ]
+ },
+ {
+  "id": "t0486_expression_parser",
+  "case": "expression_parser",
+  "k": 2,
+  "corruptions": [
+   "swap '(' 'Parser'",
+   "unterminated /* comment"
+  ]
+ },
+ {
+  "id": "t0487_gradebook",
+  "case": "gradebook",
+  "k": 2,
+  "corruptions": [
+   "swap '<=' '100'",
+   "insert '||' before '['"
+  ]
+ },
+ {
+  "id": "t0488_graph_engine",
+  "case": "graph_engine",
+  "k": 2,
+  "corruptions": [
+   "swap '\"ROUND\"' ')'",
+   "swap 'chosen' '='"
+  ]
+ },
+ {
+  "id": "t0489_inventory",
+  "case": "inventory",
+  "k": 3,
+  "corruptions": [
+   "delete '}'",
+   "delete 'i ='",
+   "replace '{' with 'int'"
+  ]
+ },
+ {
+  "id": "t0490_lru_cache",
+  "case": "lru_cache",
+  "k": 3,
+  "corruptions": [
+   "stray character U+005C",
+   "delete ';'",
+   "replace '20' with '-'"
+  ]
+ },
+ {
+  "id": "t0491_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 3,
+  "corruptions": [
+   "delete '=='",
+   "replace 'count' with '&'",
+   "replace '++' with '<'"
+  ]
+ },
+ {
+  "id": "t0492_expression_parser",
+  "case": "expression_parser",
+  "k": 3,
+  "corruptions": [
+   "stray character U+005C",
+   "replace 'if' with 'void'",
+   "insert '*' before '!='"
+  ]
+ },
+ {
+  "id": "t0493_gradebook",
+  "case": "gradebook",
+  "k": 1,
+  "corruptions": [
+   "confusable for ';'"
+  ]
+ },
+ {
+  "id": "t0494_graph_engine",
+  "case": "graph_engine",
+  "k": 4,
+  "corruptions": [
+   "drop line-final ';'",
+   "insert ')' before '['",
+   "delete 'return result'",
+   "insert '-=' before '('"
+  ]
+ },
+ {
+  "id": "t0495_inventory",
+  "case": "inventory",
+  "k": 4,
+  "corruptions": [
+   "delete '=='",
+   "delete 'i'",
+   "insert '{' before ')'",
+   "insert '>' before '-'"
+  ]
+ },
+ {
+  "id": "t0496_lru_cache",
+  "case": "lru_cache",
+  "k": 2,
+  "corruptions": [
+   "swap 'value' ';'",
+   "delete ')'"
+  ]
+ },
+ {
+  "id": "t0497_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 5,
+  "corruptions": [
+   "confusable for '('",
+   "swap ',' '\"TRANS\"'",
+   "replace 'j' with '+'",
+   "insert 'break' before 'i'",
+   "delete 'entry'"
+  ]
+ },
+ {
+  "id": "t0498_expression_parser",
+  "case": "expression_parser",
+  "k": 2,
+  "corruptions": [
+   "insert '*' before ')'",
+   "replace 'parse_expression' with 'int'"
+  ]
+ },
+ {
+  "id": "t0499_gradebook",
+  "case": "gradebook",
+  "k": 4,
+  "corruptions": [
+   "stray character U+0024",
+   "swap ')' ';'",
+   "swap 'index' ']'",
+   "insert '{' before '['"
+  ]
+ },
+ {
+  "id": "t0500_graph_engine",
+  "case": "graph_engine",
+  "k": 1,
+  "corruptions": [
+   "string \"%d%d\" written with single quotes"
+  ]
+ },
+ {
+  "id": "t0501_inventory",
+  "case": "inventory",
+  "k": 5,
+  "corruptions": [
+   "delete '( int'",
+   "drop closing quote of \"SELL\"",
+   "drop closing quote of \"%d%d\"",
+   "drop closing quote of \"TOTAL\"",
+   "duplicate '&'"
+  ]
+ },
+ {
+  "id": "t0502_lru_cache",
+  "case": "lru_cache",
+  "k": 3,
+  "corruptions": [
+   "delete 'void'",
+   "delete ')'",
+   "insert '>' before 'int'"
+  ]
+ },
+ {
+  "id": "t0503_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 1,
+  "corruptions": [
+   "insert '&' before 'matrix'"
+  ]
+ },
+ {
+  "id": "t0504_expression_parser",
+  "case": "expression_parser",
+  "k": 2,
+  "corruptions": [
+   "replace '*' with 'while'",
+   "insert 'int' before ']'"
+  ]
+ },
+ {
+  "id": "t0505_gradebook",
+  "case": "gradebook",
+  "k": 1,
+  "corruptions": [
+   "unterminated /* comment"
+  ]
+ },
+ {
+  "id": "t0506_graph_engine",
+  "case": "graph_engine",
+  "k": 2,
+  "corruptions": [
+   "delete ';'",
+   "delete 'if'"
+  ]
+ },
+ {
+  "id": "t0507_inventory",
+  "case": "inventory",
+  "k": 1,
+  "corruptions": [
+   "duplicate '&'"
+  ]
+ },
+ {
+  "id": "t0508_lru_cache",
+  "case": "lru_cache",
+  "k": 2,
+  "corruptions": [
+   "replace '{' with '--'",
+   "delete 'node'"
+  ]
+ },
+ {
+  "id": "t0509_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 2,
+  "corruptions": [
+   "duplicate 'i'",
+   "insert '~' before ','"
+  ]
+ },
+ {
+  "id": "t0510_expression_parser",
+  "case": "expression_parser",
+  "k": 1,
+  "corruptions": [
+   "delete '( unsigned'"
+  ]
+ },
+ {
+  "id": "t0511_gradebook",
+  "case": "gradebook",
+  "k": 3,
+  "corruptions": [
+   "insert '--' before 'index'",
+   "replace '100' with '||'",
+   "drop closing quote of \"%d\\n\""
+  ]
+ },
+ {
+  "id": "t0512_graph_engine",
+  "case": "graph_engine",
+  "k": 1,
+  "corruptions": [
+   "insert ']' before ')'"
+  ]
+ },
+ {
+  "id": "t0513_inventory",
+  "case": "inventory",
+  "k": 5,
+  "corruptions": [
+   "confusable for ';'",
+   "delete 'strcmp'",
+   "duplicate 'i'",
+   "delete '; if'",
+   "delete '1'"
+  ]
+ },
+ {
+  "id": "t0514_lru_cache",
+  "case": "lru_cache",
+  "k": 4,
+  "corruptions": [
+   "insert '<=' before '\"%d\\n\"'",
+   "drop line-final ';'",
+   "insert '-' before 'node'",
+   "delete 'node'"
+  ]
+ },
+ {
+  "id": "t0515_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 1,
+  "corruptions": [
+   "confusable for ')'"
+  ]
+ },
+ {
+  "id": "t0516_expression_parser",
+  "case": "expression_parser",
+  "k": 1,
+  "corruptions": [
+   "insert ']' before '-'"
+  ]
+ },
+ {
+  "id": "t0517_gradebook",
+  "case": "gradebook",
+  "k": 1,
+  "corruptions": [
+   "delete '+'"
+  ]
+ },
+ {
+  "id": "t0518_graph_engine",
+  "case": "graph_engine",
+  "k": 4,
+  "corruptions": [
+   "confusable for ';'",
+   "insert 'static' before ';'",
+   "drop line-final '{'",
+   "stray character U+0060"
+  ]
+ },
+ {
+  "id": "t0519_inventory",
+  "case": "inventory",
+  "k": 4,
+  "corruptions": [
+   "replace ';' with '+'",
+   "replace '!=' with '-='",
+   "delete ')'",
+   "delete 'id'"
+  ]
+ },
+ {
+  "id": "t0520_lru_cache",
+  "case": "lru_cache",
+  "k": 3,
+  "corruptions": [
+   "delete '='",
+   "insert 'return' before 'commands'",
+   "replace '(' with 'double'"
+  ]
+ },
+ {
+  "id": "t0521_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 1,
+  "corruptions": [
+   "insert '>=' before 'static'"
+  ]
+ },
+ {
+  "id": "t0522_expression_parser",
+  "case": "expression_parser",
+  "k": 5,
+  "corruptions": [
+   "insert ':' before '('",
+   "delete ';'",
+   "insert ';' before 'return'",
+   "replace ')' with '|'",
+   "insert 'if' before 'char'"
+  ]
+ },
+ {
+  "id": "t0523_gradebook",
+  "case": "gradebook",
+  "k": 1,
+  "corruptions": [
+   "insert '-' before '=='"
+  ]
+ },
+ {
+  "id": "t0524_graph_engine",
+  "case": "graph_engine",
+  "k": 1,
+  "corruptions": [
+   "replace '=' with '-'"
+  ]
+ },
+ {
+  "id": "t0525_inventory",
+  "case": "inventory",
+  "k": 3,
+  "corruptions": [
+   "replace 'if' with '%'",
+   "stray character U+005C",
+   "delete 'order'"
+  ]
+ },
+ {
+  "id": "t0526_lru_cache",
+  "case": "lru_cache",
+  "k": 1,
+  "corruptions": [
+   "delete '('"
+  ]
+ },
+ {
+  "id": "t0527_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 2,
+  "corruptions": [
+   "duplicate ','",
+   "insert '(' before ';'"
+  ]
+ },
+ {
+  "id": "t0528_expression_parser",
+  "case": "expression_parser",
+  "k": 2,
+  "corruptions": [
+   "replace ')' with 'struct'",
+   "string \"%lld\\n\" written with single quotes"
+  ]
+ },
+ {
+  "id": "t0529_gradebook",
+  "case": "gradebook",
+  "k": 2,
+  "corruptions": [
+   "insert '*' before ','",
+   "swap ';' '}'"
+  ]
+ },
+ {
+  "id": "t0530_graph_engine",
+  "case": "graph_engine",
+  "k": 2,
+  "corruptions": [
+   "delete 'distance'",
+   "insert '}' before 'int'"
+  ]
+ },
+ {
+  "id": "t0531_inventory",
+  "case": "inventory",
+  "k": 2,
+  "corruptions": [
+   "delete ')'",
+   "delete '<'"
+  ]
+ },
+ {
+  "id": "t0532_lru_cache",
+  "case": "lru_cache",
+  "k": 1,
+  "corruptions": [
+   "confusable for ')'"
+  ]
+ },
+ {
+  "id": "t0533_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 2,
+  "corruptions": [
+   "delete 'rows'",
+   "delete '<'"
+  ]
+ },
+ {
+  "id": "t0534_expression_parser",
+  "case": "expression_parser",
+  "k": 5,
+  "corruptions": [
+   "delete 'if'",
+   "string \"%lld\\n\" written with single quotes",
+   "delete '->'",
+   "insert 'int' before '{'",
+   "insert '&' before 'i'"
+  ]
+ },
+ {
+  "id": "t0535_gradebook",
+  "case": "gradebook",
+  "k": 4,
+  "corruptions": [
+   "delete '< commands'",
+   "delete '\"OK\"'",
+   "replace '->' with '&&'",
+   "insert 'return' before 'i'"
+  ]
+ },
+ {
+  "id": "t0536_graph_engine",
+  "case": "graph_engine",
+  "k": 2,
+  "corruptions": [
+   "delete '['",
+   "insert '-' before 'else'"
+  ]
+ },
+ {
+  "id": "t0537_inventory",
+  "case": "inventory",
+  "k": 2,
+  "corruptions": [
+   "swap 'items' '['",
+   "replace '(' with '^'"
+  ]
+ },
+ {
+  "id": "t0538_lru_cache",
+  "case": "lru_cache",
+  "k": 1,
+  "corruptions": [
+   "drop closing quote of \"%d\""
+  ]
+ },
+ {
+  "id": "t0539_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 1,
+  "corruptions": [
+   "drop line-final '{'"
+  ]
+ },
+ {
+  "id": "t0540_expression_parser",
+  "case": "expression_parser",
+  "k": 1,
+  "corruptions": [
+   "delete 'value +='"
+  ]
+ },
+ {
+  "id": "t0541_gradebook",
+  "case": "gradebook",
+  "k": 1,
+  "corruptions": [
+   "delete 'Student'"
+  ]
+ },
+ {
+  "id": "t0542_graph_engine",
+  "case": "graph_engine",
+  "k": 5,
+  "corruptions": [
+   "delete 'next'",
+   "drop closing quote of \"INF\"",
+   "drop line-final '{'",
+   "duplicate ';'",
+   "duplicate ';'"
+  ]
+ },
+ {
+  "id": "t0543_inventory",
+  "case": "inventory",
+  "k": 1,
+  "corruptions": [
+   "drop line-final ';'"
+  ]
+ },
+ {
+  "id": "t0544_lru_cache",
+  "case": "lru_cache",
+  "k": 5,
+  "corruptions": [
+   "replace 'key' with '||'",
+   "delete 'next ;'",
+   "replace 'i' with '!='",
+   "insert '%' before 'pool'",
+   "delete '='"
+  ]
+ },
+ {
+  "id": "t0545_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 5,
+  "corruptions": [
+   "stray character U+005C",
+   "duplicate ']'",
+   "insert '}' before 'row'",
+   "insert '*' before ','",
+   "insert 'double' before 'printf'"
+  ]
+ },
+ {
+  "id": "t0546_expression_parser",
+  "case": "expression_parser",
+  "k": 2,
+  "corruptions": [
+   "replace 'parser' with '=='",
+   "insert '-' before '('"
+  ]
+ },
+ {
+  "id": "t0547_gradebook",
+  "case": "gradebook",
+  "k": 3,
+  "corruptions": [
+   "delete 'main'",
+   "delete 'mark )'",
+   "confusable for ')'"
+  ]
+ },
+ {
+  "id": "t0548_graph_engine",
+  "case": "graph_engine",
+  "k": 4,
+  "corruptions": [
+   "duplicate 'int'",
+   "insert '~' before ')'",
+   "insert '-' before ')'",
+   "drop closing quote of \"%15s\""
+  ]
+ },
+ {
+  "id": "t0549_inventory",
+  "case": "inventory",
+  "k": 1,
+  "corruptions": [
+   "swap '||' 'items'"
+  ]
+ },
+ {
+  "id": "t0550_lru_cache",
+  "case": "lru_cache",
+  "k": 4,
+  "corruptions": [
+   "delete 'node ->'",
+   "delete '}'",
+   "drop closing quote of \"RESIZE\"",
+   "drop line-final '{'"
+  ]
+ },
+ {
+  "id": "t0551_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 2,
+  "corruptions": [
+   "drop closing quote of \"TRANS\"",
+   "delete '*'"
+  ]
+ },
+ {
+  "id": "t0552_expression_parser",
+  "case": "expression_parser",
+  "k": 2,
+  "corruptions": [
+   "delete 'expected'",
+   "drop line-final '{'"
+  ]
+ },
+ {
+  "id": "t0553_gradebook",
+  "case": "gradebook",
+  "k": 2,
+  "corruptions": [
+   "replace ')' with '?'",
+   "delete 'mark )'"
+  ]
+ },
+ {
+  "id": "t0554_graph_engine",
+  "case": "graph_engine",
+  "k": 2,
+  "corruptions": [
+   "confusable for ';'",
+   "swap '[' 'LIMIT'"
+  ]
+ },
+ {
+  "id": "t0555_inventory",
+  "case": "inventory",
+  "k": 1,
+  "corruptions": [
+   "insert '!' before '}'"
+  ]
+ },
+ {
+  "id": "t0556_lru_cache",
+  "case": "lru_cache",
+  "k": 4,
+  "corruptions": [
+   "confusable for '('",
+   "swap 'head' '->'",
+   "insert '-=' before ','",
+   "delete 'int'"
+  ]
+ },
+ {
+  "id": "t0557_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 1,
+  "corruptions": [
+   "confusable for ';'"
+  ]
+ },
+ {
+  "id": "t0558_expression_parser",
+  "case": "expression_parser",
+  "k": 4,
+  "corruptions": [
+   "drop closing quote of \"%lld\\n\"",
+   "replace ';' with '&'",
+   "drop line-final ')'",
+   "delete 'parse_number'"
+  ]
+ },
+ {
+  "id": "t0559_gradebook",
+  "case": "gradebook",
+  "k": 1,
+  "corruptions": [
+   "delete '1'"
+  ]
+ },
+ {
+  "id": "t0560_graph_engine",
+  "case": "graph_engine",
+  "k": 1,
+  "corruptions": [
+   "drop closing quote of \"%d%d%d\""
+  ]
+ },
+ {
+  "id": "t0561_inventory",
+  "case": "inventory",
+  "k": 3,
+  "corruptions": [
+   "delete 'argument'",
+   "replace '*' with '='",
+   "confusable for '('"
+  ]
+ },
+ {
+  "id": "t0562_lru_cache",
+  "case": "lru_cache",
+  "k": 4,
+  "corruptions": [
+   "insert '{' before '='",
+   "replace 'next' with '~'",
+   "insert '+=' before '->'",
+   "delete 'cache'"
+  ]
+ },
+ {
+  "id": "t0563_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 5,
+  "corruptions": [
+   "drop closing quote of \"%d%d%d\"",
+   "replace '==' with '%'",
+   "confusable for ')'",
+   "insert ')' before 'const'",
+   "delete 'a ->'"
+  ]
+ },
+ {
+  "id": "t0564_expression_parser",
+  "case": "expression_parser",
+  "k": 5,
+  "corruptions": [
+   "duplicate 'char'",
+   "replace '[' with 'void'",
+   "drop line-final ';'",
+   "insert '--' before '*'",
+   "replace '0' with '['"
+  ]
+ },
+ {
+  "id": "t0565_gradebook",
+  "case": "gradebook",
+  "k": 2,
+  "corruptions": [
+   "swap '->' 'marks'",
+   "delete 'i'"
+  ]
+ },
+ {
+  "id": "t0566_graph_engine",
+  "case": "graph_engine",
+  "k": 2,
+  "corruptions": [
+   "stray character U+0060",
+   "insert '-' before 'candidate'"
+  ]
+ },
+ {
+  "id": "t0567_inventory",
+  "case": "inventory",
+  "k": 2,
+  "corruptions": [
+   "duplicate ';'",
+   "delete '0'"
+  ]
+ },
+ {
+  "id": "t0568_lru_cache",
+  "case": "lru_cache",
+  "k": 5,
+  "corruptions": [
+   "stray character U+0060",
+   "insert 'int' before 'else'",
+   "stray character U+0040",
+   "swap 'NULL' ';'",
+   "drop closing quote of \"ERR\""
+  ]
+ },
+ {
+  "id": "t0569_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 3,
+  "corruptions": [
+   "replace 'count' with '|'",
+   "string \"ADD\" written with single quotes",
+   "insert '->' before '}'"
+  ]
+ },
+ {
+  "id": "t0570_expression_parser",
+  "case": "expression_parser",
+  "k": 4,
+  "corruptions": [
+   "replace '{' with '/'",
+   "insert '<' before 'length'",
+   "replace ';' with '&'",
+   "swap '=' '1'"
+  ]
+ },
+ {
+  "id": "t0571_gradebook",
+  "case": "gradebook",
+  "k": 3,
+  "corruptions": [
+   "insert '+' before 'update_mark'",
+   "delete ';'",
+   "delete 'id'"
+  ]
+ },
+ {
+  "id": "t0572_graph_engine",
+  "case": "graph_engine",
+  "k": 4,
+  "corruptions": [
+   "drop closing quote of \"INF\"",
+   "drop line-final '{'",
+   "delete '=='",
+   "swap '(' 'node'"
+  ]
+ },
+ {
+  "id": "t0573_inventory",
+  "case": "inventory",
+  "k": 2,
+  "corruptions": [
+   "insert '++' before 'int'",
+   "delete 'print_result'"
+  ]
+ },
+ {
+  "id": "t0574_lru_cache",
+  "case": "lru_cache",
+  "k": 2,
+  "corruptions": [
+   "delete '='",
+   "drop closing quote of \"%15s\""
+  ]
+ },
+ {
+  "id": "t0575_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 2,
+  "corruptions": [
+   "replace 'i' with 'if'",
+   "insert 'while' before 'matrix'"
+  ]
+ },
+ {
+  "id": "t0576_expression_parser",
+  "case": "expression_parser",
+  "k": 1,
+  "corruptions": [
+   "drop closing quote of \"%lld\\n\""
+  ]
+ },
+ {
+  "id": "t0577_gradebook",
+  "case": "gradebook",
+  "k": 1,
+  "corruptions": [
+   "duplicate '<='"
+  ]
+ },
+ {
+  "id": "t0578_graph_engine",
+  "case": "graph_engine",
+  "k": 4,
+  "corruptions": [
+   "delete 'source'",
+   "string \"OK\" written with single quotes",
+   "replace 'command' with '!'",
+   "duplicate '{'"
+  ]
+ },
+ {
+  "id": "t0579_inventory",
+  "case": "inventory",
+  "k": 5,
+  "corruptions": [
+   "insert 'double' before ')'",
+   "delete ';'",
+   "delete ')'",
+   "insert '<=' before '.'",
+   "insert ';' before ')'"
+  ]
+ },
+ {
+  "id": "t0580_lru_cache",
+  "case": "lru_cache",
+  "k": 1,
+  "corruptions": [
+   "insert '->' before '}'"
+  ]
+ },
+ {
+  "id": "t0581_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 2,
+  "corruptions": [
+   "delete ')'",
+   "delete 'value'"
+  ]
+ },
+ {
+  "id": "t0582_expression_parser",
+  "case": "expression_parser",
+  "k": 3,
+  "corruptions": [
+   "confusable for ')'",
+   "replace 'text' with '+'",
+   "delete 'Parser'"
+  ]
+ },
+ {
+  "id": "t0583_gradebook",
+  "case": "gradebook",
+  "k": 5,
+  "corruptions": [
+   "insert ':' before ';'",
+   "replace '->' with '=='",
+   "delete 'i'",
+   "duplicate '('",
+   "replace 'passing' with ':'"
+  ]
+ },
+ {
+  "id": "t0584_graph_engine",
+  "case": "graph_engine",
+  "k": 1,
+  "corruptions": [
+   "insert '~' before '=='"
+  ]
+ },
+ {
+  "id": "t0585_inventory",
+  "case": "inventory",
+  "k": 5,
+  "corruptions": [
+   "replace ')' with 'for'",
+   "delete ','",
+   "duplicate 'printf'",
+   "insert '[' before ')'",
+   "delete '('"
+  ]
+ },
+ {
+  "id": "t0586_lru_cache",
+  "case": "lru_cache",
+  "k": 2,
+  "corruptions": [
+   "delete 'i'",
+   "unterminated /* comment"
+  ]
+ },
+ {
+  "id": "t0587_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 4,
+  "corruptions": [
+   "replace 'for' with '!'",
+   "stray character U+0060",
+   "delete ';'",
+   "replace '{' with '!'"
+  ]
+ },
+ {
+  "id": "t0588_expression_parser",
+  "case": "expression_parser",
+  "k": 2,
+  "corruptions": [
+   "duplicate '{'",
+   "insert '.' before ')'"
+  ]
+ },
+ {
+  "id": "t0589_gradebook",
+  "case": "gradebook",
+  "k": 2,
+  "corruptions": [
+   "replace ')' with '--'",
+   "delete 'i'"
+  ]
+ },
+ {
+  "id": "t0590_graph_engine",
+  "case": "graph_engine",
+  "k": 1,
+  "corruptions": [
+   "insert 'for' before '='"
+  ]
+ },
+ {
+  "id": "t0591_inventory",
+  "case": "inventory",
+  "k": 5,
+  "corruptions": [
+   "swap 'j' ']'",
+   "delete '== MAX_ITEMS'",
+   "insert '[' before 'i'",
+   "swap '1' ';'",
+   "delete 'item_count'"
+  ]
+ },
+ {
+  "id": "t0592_lru_cache",
+  "case": "lru_cache",
+  "k": 5,
+  "corruptions": [
+   "drop line-final ';'",
+   "string \"OK\" written with single quotes",
+   "swap 'cache_keys' '('",
+   "delete 'node'",
+   "replace 'if' with 'break'"
+  ]
+ },
+ {
+  "id": "t0593_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 4,
+  "corruptions": [
+   "confusable for ')'",
+   "insert '%' before 'value'",
+   "insert '=' before ';'",
+   "swap '=' '0'"
+  ]
+ },
+ {
+  "id": "t0594_expression_parser",
+  "case": "expression_parser",
+  "k": 2,
+  "corruptions": [
+   "replace 'Parser' with '?'",
+   "replace '(' with 'return'"
+  ]
+ },
+ {
+  "id": "t0595_gradebook",
+  "case": "gradebook",
+  "k": 1,
+  "corruptions": [
+   "insert 'void' before '&&'"
+  ]
+ },
+ {
+  "id": "t0596_graph_engine",
+  "case": "graph_engine",
+  "k": 5,
+  "corruptions": [
+   "stray character U+0060",
+   "insert 'while' before '`'",
+   "drop line-final ';'",
+   "insert '-=' before ';'",
+   "drop closing quote of \"%d%d%d\""
+  ]
+ },
+ {
+  "id": "t0597_inventory",
+  "case": "inventory",
+  "k": 2,
+  "corruptions": [
+   "confusable for '('",
+   "insert '}' before ']'"
+  ]
+ },
+ {
+  "id": "t0598_lru_cache",
+  "case": "lru_cache",
+  "k": 2,
+  "corruptions": [
+   "duplicate 'node'",
+   "insert '==' before '}'"
+  ]
+ },
+ {
+  "id": "t0599_sparse_matrix",
+  "case": "sparse_matrix",
+  "k": 1,
+  "corruptions": [
+   "stray character U+0024"
+  ]
+ }
+]

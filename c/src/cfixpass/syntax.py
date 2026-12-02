@@ -16,6 +16,7 @@ from . import cfront, lexer
 from .text import Edit, Hole, code_mask, distance, line_of, line_start, line_text, shift_all
 
 TYPE_PENALTY = 0.7
+WARN_PENALTY = 0.4
 PRIORITY = [';', ')', '(', '}', '{', ',', ']', '[', '.', '=']
 NO_SPACE_BEFORE = {';', ',', ')', ']', '.', '++', '--', '[', '(', '->'}
 KEYWORDS = ['return', 'else', 'if', 'for', 'while', 'int', 'long', 'double', 'float', 'char', 'void', 'static', 'const',
@@ -38,6 +39,7 @@ class Score:
     errors: int     # parse errors
     types: int      # semantic errors (+ empty-body warnings) once clean
     offsets: tuple = ()  # offsets of all errors (syntax and semantic)
+    warns: int = 0  # other compiler warnings once clean (a repair should not introduce warnings)
 
     def before(self, cutoff: int) -> int:
         return sum(1 for o in self.offsets if o < cutoff)
@@ -63,7 +65,8 @@ class Found:
 
 
 def effective(c: Cand, s: Score) -> float:
-    return c.cost + (TYPE_PENALTY * min(s.types, 5) if s.clean else 1.0 * min(s.errors, 8))
+    return c.cost + (TYPE_PENALTY * min(s.types, 5) + WARN_PENALTY * min(s.warns, 5) if s.clean
+                     else 1.0 * min(s.errors, 8))
 
 
 def accept(base: Score, s: Score, k: int) -> bool:
@@ -383,10 +386,30 @@ def lexical(src, toks, d, e0):
         out.append(Cand(e, 0.3, f"replace confusable U+{ord(src[e.start]):04X} with '{e.text}'", e0, f'lex-conf@{e.start}'))
     if ('non-ASCII' in msg or 'invalid character' in msg or 'stray' in msg) and pos < len(src):
         out.append(Cand(Edit(pos, pos + 1, ''), 0.6, f"delete illegal character '{src[pos]}'", e0, 'lex-del@c'))
+    # characters that are not C tokens at all (a stray backslash, '@', '`'): clang often reports only the token it
+    # expected, so the lexer's verdict is used directly
+    for i in range(max(0, e0 - 2), min(len(toks), e0 + 2)):
+        t = toks[i]
+        if t.kind == lexer.ERROR and not t.unterminated and len(t.text) == 1:
+            out.append(Cand(Edit(t.start, t.end, ''), 0.6, f"delete illegal character '{t.text}'", i, f'lex-del@{i}'))
+    # unterminated literals: clang reports them only as a warning in C, so its first *error* is usually something
+    # downstream ("expected expression"); the lexer's unterminated tokens near the error are used as well
+    opened = []
     if "missing terminating '\"'" in msg or 'missing terminating "' in msg:
-        q = pos if src[pos:pos + 1] == '"' else src.rfind('"', 0, pos + 1)
-        if q >= ls:
-            rest = src[q + 1:le]
+        opened.append(('"', pos if src[pos:pos + 1] == '"' else src.rfind('"', 0, pos + 1)))
+    if "missing terminating ' character" in msg or 'empty character constant' in msg:
+        opened.append(("'", pos if src[pos:pos + 1] == "'" else src.rfind("'", 0, pos + 1)))
+    for i in range(max(0, e0 - 6), min(len(toks), e0 + 2)):
+        t = toks[i]
+        if t.unterminated and t.kind == lexer.ERROR and t.text[:1] in '"\'' and (t.text[0], t.start) not in opened:
+            opened.append((t.text[0], t.start))
+    for quote, q in opened:
+        if q < 0:
+            continue
+        qle = src.find('\n', q)
+        qle = len(src) if qle < 0 else qle
+        if quote == '"':
+            rest = src[q + 1:qle]
             r = 0
             for j in range(len(rest) - 1, -1, -1):
                 if rest[j] in ');,+':
@@ -395,20 +418,18 @@ def lexical(src, toks, d, e0):
                         at -= 1
                     out.append(Cand(Edit(at, at, '"'), 0.5 + 0.01 * r, 'close string literal', e0, 'lex-str'))
                     r += 1
-            end = le
+            end = qle
             while end > q + 1 and src[end - 1].isspace():
                 end -= 1
             out.append(Cand(Edit(end, end, '"'), 0.6, 'close string literal at end of line', e0, 'lex-str'))
             out.append(Cand(Edit(q, q + 1, ''), 1.0, "delete stray '\"'", e0, 'lex-strdel'))
-    if "missing terminating ' character" in msg or 'empty character constant' in msg:
-        q = pos if src[pos:pos + 1] == "'" else src.rfind("'", 0, pos + 1)
-        if q >= ls:
+        else:
             q2 = src.find("'", q + 1)
-            if q < q2 < le:
+            if q < q2 < qle:
                 out.append(Cand(Edit(q, q2 + 1, '"' + src[q + 1:q2] + '"'), 0.5, 'character literal -> string', e0, 'lex-chr'))
-            if q + 2 <= le:
+            if q + 2 <= qle:
                 out.append(Cand(Edit(q + 2, q + 2, "'"), 0.6, 'close character literal', e0, 'lex-chr'))
-            out.append(Cand(Edit(q, q + 1, ''), 1.0, "delete stray '''", e0, 'lex-chrdel'))
+            out.append(Cand(Edit(q, q + 1, ''), 1.0, "delete stray quote", e0, 'lex-chrdel'))
     if 'unterminated /* comment' in msg:
         c = src.rfind('/*', 0, pos + 2)
         if c >= 0:
@@ -532,6 +553,7 @@ class SyntaxRepair:
         self.memo = {}
         self.budget = budget_sec
         self.cutoff = None
+        self.deadline = float('inf')
 
     def score(self, s: str) -> Score:
         m = self.memo.get(s)
@@ -543,7 +565,8 @@ class SyntaxRepair:
         offs = tuple(sorted(d.offset for d in u.errors))
         if not errs:
             bad = len(u.semantic_errors) + sum(1 for d in u.warnings if 'empty body' in d.message)
-            r = Score(True, 0, 0, bad, offs)
+            warns = sum(1 for d in u.warnings if 'empty body' not in d.message)
+            r = Score(True, 0, 0, bad, offs, warns)
         else:
             t = lexer.lex(s)
             r = Score(False, len(t) - lexer.index_at(t, errs[0].offset), len(errs), -1, offs)
@@ -575,6 +598,8 @@ class SyntaxRepair:
         seen = set()
         evaluated = 0
         for c in cands:
+            if best is not None and time.time() > self.deadline:
+                break
             if best is not None:
                 limit = min(effective(best.c, best.s), best.c.cost + 4.0)
                 if c.cost >= limit - 1e-9 or (evaluated > 3000 and c.group != 'cut'):
@@ -586,9 +611,9 @@ class SyntaxRepair:
                 continue
             if ns in seen:
                 continue
-            seen.add(ns)
             if not c.group.startswith('lex') and c.group != 'cut' and not local(toks, c.edit, ns):
                 continue
+            seen.add(ns)
             s = self.score(ns)
             if not accept(base, s, k) or (c.group != 'cut' and self.earlier_errors(base, s, [c.edit])):
                 continue
@@ -624,6 +649,8 @@ class SyntaxRepair:
         partial.sort(key=lambda p: (p[2].after, p[0].cost))
         best, best_cost = None, float('inf')
         for c1, s1, _ in partial[:14]:
+            if time.time() > self.deadline:
+                break
             errs = self.front.parse(s1).syntax_errors
             if not errs:
                 continue
@@ -639,7 +666,7 @@ class SyntaxRepair:
                 seen.add(ns)
                 s = self.score(ns)
                 if accept(base, s, k) and not self.earlier_errors(base, s, [c1.edit, c2.edit]):
-                    cost += TYPE_PENALTY * min(s.types, 5) if s.clean else 0
+                    cost += TYPE_PENALTY * min(s.types, 5) + WARN_PENALTY * min(s.warns, 5) if s.clean else 0
                     if cost >= best_cost:
                         continue
                     best_cost = cost
@@ -649,6 +676,7 @@ class SyntaxRepair:
 
     def run(self, src: str) -> str:
         deadline = time.time() + self.budget
+        self.deadline = deadline
         if self.front.parse(src).syntax_errors:
             norm, changed = normalize_confusables(src)
             if norm != src:
@@ -684,7 +712,7 @@ class SyntaxRepair:
                 else:
                     f = self.best(src, toks, e0, base, 1, excisions(src, toks, e0))
                 stage = stages[lvl]
-                if f is not None and lvl < 2 and not (f.s.clean and f.s.types == 0 and f.c.cost <= 1.3) and not late:
+                if f is not None and lvl < 2 and not (f.s.clean and f.s.types == 0 and f.s.warns == 0 and f.c.cost <= 1.3) and not late:
                     g = self.best(src, toks, e0, base, k, token_edits(src, toks, d, e0, 8, True, 5))
                     if g is not None and effective(g.c, g.s) < effective(f.c, f.s) - 1e-9:
                         f, stage = g, stages[2]
@@ -718,9 +746,10 @@ class SyntaxRepair:
         self.failure = 'syntax repair iteration limit'
         return src
 
-    def type_step(self, src, errs):
+    def type_step(self, src, errs, deadline=None):
         """Generic compile-error repair for errors the rule stage cannot fix: token edits around the first semantic
         error. The file must still parse and the number of errors must fall; key = edit cost + remaining errors."""
+        self.deadline = deadline if deadline is not None else time.time() + self.budget
         for which in range(min(3, len(errs))):
             d = errs[which]
             toks = lexer.lex(src)
@@ -742,7 +771,7 @@ class SyntaxRepair:
                 seen, keys = set(), []
                 tried = 0
                 for c in cands:
-                    if c.cost >= best_key or tried > 2500:
+                    if c.cost >= best_key or tried > 2500 or time.time() > self.deadline:
                         break
                     tried += 1
                     ns = c.edit.apply(src)
