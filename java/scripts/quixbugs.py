@@ -17,6 +17,8 @@ Usage:
   python3 scripts/quixbugs.py prepare [--dataset DIR]
   python3 scripts/quixbugs.py run [--jobs 2] [--budget 120]
   python3 scripts/quixbugs.py report
+  python3 scripts/quixbugs.py run --ablate pairs        # ablation: one component off (see Engine.ABLATE)
+  python3 scripts/quixbugs.py report --ablate pairs     # writes benchmarks/quixbugs/ablation/pairs.json
   python3 scripts/quixbugs.py difftest [NAME ...]            # patches vs correct versions on random inputs
 """
 import argparse
@@ -249,20 +251,24 @@ def program_class(src, region):
     return "\n".join(lines[region[0] - 1:region[1]])
 
 
-def run_one(row, budget):
-    res_file = WORK / "results" / f"{row['id']}.json"
+def results_dir(ablate):
+    return WORK / ("results" if not ablate else f"results_ablate_{ablate}")
+
+
+def run_one(row, budget, ablate=""):
+    res_file = results_dir(ablate) / f"{row['id']}.json"
     if res_file.exists():
         return json.loads(res_file.read_text())
     d = WORK / "programs" / row["id"]
-    wd = WORK / "runs" / row["id"]
+    wd = WORK / ("runs" if not ablate else f"runs_{ablate}") / row["id"]
     if wd.exists():
         shutil.rmtree(wd)
     tests = json.loads((d / "tests.json").read_text())
     before, _ = run_driver((d / "Main.java").read_text(), len(tests))
     before_pass = 0 if before is None else sum(rc == 0 and o.strip() == t["output"].strip() for (rc, o), t in zip(before, tests))
     t0 = time.time()
-    p = subprocess.run(["java", "-Xss64m", "-XX:+UseSerialGC", f"-Djfixpass.timeBudgetSec={budget}", "-jar", str(JAR),
-                        str(d / "Main.java"), "--tests", str(d / "tests.json"), "--work-dir", str(wd)], capture_output=True, text=True)
+    p = subprocess.run(["java", "-Xss64m", "-XX:+UseSerialGC", f"-Djfixpass.timeBudgetSec={budget}", f"-Djfixpass.ablate={ablate}", "-jar",
+                        str(JAR), str(d / "Main.java"), "--tests", str(d / "tests.json"), "--work-dir", str(wd)], capture_output=True, text=True)
     secs = time.time() - t0
     rep = json.loads((wd / "report.json").read_text()) if (wd / "report.json").exists() else {}
     out = {"id": row["id"], "tests": len(tests), "before_pass": before_pass, "exit": p.returncode, "status": rep.get("status"),
@@ -291,25 +297,25 @@ def run_one(row, budget):
         out["diff"] = [f"L{i}: {a[i - 1].strip()} => {b[i - 1].strip()}" for i in changed if i <= min(len(a), len(b))]
         out["reference_fix"] = [f"{x.strip()} => {y.strip()}" for x, y in zip(program_class(orig, row["program_lines"]).split("\n"),
                                                                              program_class(correct, row["program_lines"]).split("\n")) if x != y]
-    (WORK / "results").mkdir(exist_ok=True)
+    results_dir(ablate).mkdir(exist_ok=True)
     res_file.write_text(json.dumps(out, indent=1))
     shutil.rmtree(wd / "classes", ignore_errors=True)
     return out
 
 
-def run(jobs, budget):
+def run(jobs, budget, ablate=""):
     rows = [r for r in json.loads((WORK / "programs.json").read_text()) if "skip" not in r]
     done = 0
     with ThreadPoolExecutor(max_workers=jobs) as ex:
-        for r in ex.map(lambda row: run_one(row, budget), rows):
+        for r in ex.map(lambda row: run_one(row, budget, ablate), rows):
             done += 1
             print(f"[{done}/{len(rows)}] {r['id']} exit={r['exit']} before={r['before_pass']}/{r['tests']} "
                   f"identical={r.get('identical_to_reference_fix', '-')} {r['seconds']}s", flush=True)
 
 
-def report():
+def report(ablate=""):
     rows = json.loads((WORK / "programs.json").read_text())
-    res = [json.loads(f.read_text()) for f in sorted((WORK / "results").glob("*.json"))]
+    res = [json.loads(f.read_text()) for f in sorted(results_dir(ablate).glob("*.json"))]
     buggy = [r for r in res if r["before_pass"] < r["tests"]]
     plaus = [r for r in buggy if r["exit"] == 0]
     valid = [r for r in plaus if r.get("passes_with_untouched_harness")]
@@ -321,6 +327,13 @@ def report():
                "rejected_by_gate": [r["id"] + ": " + str(r["status"]) for r in res if r["exit"] == 2],
                "edits_only_in_program_class": sum(r["edits_only_in_program_class"] for r in plaus),
                "median_seconds": sorted(r["seconds"] for r in buggy)[len(buggy) // 2] if buggy else 0}
+    if ablate:
+        summary["ablate"] = ablate
+        summary["identical_ids"] = sorted(r["id"] for r in valid if r.get("program_class_identical_to_reference"))
+        (OUT / "ablation").mkdir(parents=True, exist_ok=True)
+        (OUT / "ablation" / f"{ablate}.json").write_text(json.dumps(summary, indent=1) + "\n")
+        print(json.dumps(summary, indent=1))
+        return
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / "results.json").write_text(json.dumps(res, indent=1) + "\n")
     (OUT / "summary.json").write_text(json.dumps(summary, indent=1) + "\n")
@@ -391,11 +404,13 @@ def main():
     r = sub.add_parser("run")
     r.add_argument("--jobs", type=int, default=2)
     r.add_argument("--budget", type=int, default=120)
-    sub.add_parser("report")
+    r.add_argument("--ablate", default="")
+    rp = sub.add_parser("report")
+    rp.add_argument("--ablate", default="")
     dt = sub.add_parser("difftest")
     dt.add_argument("names", nargs="*", default=DIFF_PROGRAMS)
     a = ap.parse_args()
-    {"prepare": lambda: prepare(a.dataset), "run": lambda: run(a.jobs, a.budget), "report": report,
+    {"prepare": lambda: prepare(a.dataset), "run": lambda: run(a.jobs, a.budget, a.ablate), "report": lambda: report(a.ablate),
      "difftest": lambda: difftest(a.names)}[a.cmd]()
 
 

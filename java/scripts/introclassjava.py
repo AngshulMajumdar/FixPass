@@ -15,6 +15,8 @@ Usage:
   python3 scripts/introclassjava.py prepare [--dataset DIR]   # clones the dataset if DIR is missing
   python3 scripts/introclassjava.py run [--jobs 2] [--budget 120] [--repair blackbox|whitebox]
   python3 scripts/introclassjava.py report
+  python3 scripts/introclassjava.py run --ablate pairs      # ablation: one component off (see Engine.ABLATE)
+  python3 scripts/introclassjava.py report --ablate pairs   # writes benchmarks/introclassjava/ablation/pairs.json
 """
 import argparse
 import json
@@ -119,9 +121,13 @@ def run_tests(java_file, cls, tests):
     return ok
 
 
-def run_one(row, repair, budget):
+def results_dir(ablate):
+    return WORK / ("results" if not ablate else f"results_ablate_{ablate}")
+
+
+def run_one(row, repair, budget, ablate=""):
     d = WORK / "programs" / row["id"]
-    res_file = WORK / "results" / f"{row['id']}.json"
+    res_file = results_dir(ablate) / f"{row['id']}.json"
     if res_file.exists():
         return json.loads(res_file.read_text())
     held = "whitebox" if repair == "blackbox" else "blackbox"
@@ -130,11 +136,11 @@ def run_one(row, repair, budget):
     ht = json.loads((d / f"{held}.json").read_text())
     before_r = run_tests(src, row["class"], rt)
     before_h = run_tests(src, row["class"], ht)
-    wd = WORK / "runs" / row["id"]
+    wd = WORK / ("runs" if not ablate else f"runs_{ablate}") / row["id"]
     if wd.exists():
         shutil.rmtree(wd)
     t0 = time.time()
-    p = subprocess.run(["java", "-Xss64m", "-XX:+UseSerialGC", f"-Djfixpass.timeBudgetSec={budget}", "-jar", str(JAR), str(src),
+    p = subprocess.run(["java", "-Xss64m", "-XX:+UseSerialGC", f"-Djfixpass.timeBudgetSec={budget}", f"-Djfixpass.ablate={ablate}", "-jar", str(JAR), str(src),
                         "--tests", str(d / f"{repair}.json"), "--work-dir", str(wd)], capture_output=True, text=True)
     secs = time.time() - t0
     rep = json.loads((wd / "report.json").read_text()) if (wd / "report.json").exists() else {}
@@ -153,25 +159,25 @@ def run_one(row, repair, budget):
             if s.get("applied"):
                 edits.append(f"L{int(s['line'])} static: {s['rule']}")
         out["edits"] = edits
-    (WORK / "results").mkdir(exist_ok=True)
+    results_dir(ablate).mkdir(exist_ok=True)
     res_file.write_text(json.dumps(out, indent=1))
     shutil.rmtree(wd / "classes", ignore_errors=True)
     return out
 
 
-def run(jobs, budget, repair):
+def run(jobs, budget, repair, ablate=""):
     rows = [r for r in json.loads((WORK / "programs.json").read_text()) if r["adapted"] and r["blackbox"] and r["whitebox"]]
     done = 0
     with ThreadPoolExecutor(max_workers=jobs) as ex:
-        for r in ex.map(lambda row: run_one(row, repair, budget), rows):
+        for r in ex.map(lambda row: run_one(row, repair, budget, ablate), rows):
             done += 1
             print(f"[{done}/{len(rows)}] {r['id']} exit={r['exit']} repair={r['before_repair_pass']}/{r['repair_tests']} "
                   f"heldout {r['before_heldout_pass']}->{r.get('after_heldout_pass', '-')}/{r['heldout_tests']} {r['seconds']}s", flush=True)
 
 
-def report():
+def report(ablate=""):
     rows = json.loads((WORK / "programs.json").read_text())
-    res = [json.loads(f.read_text()) for f in sorted((WORK / "results").glob("*.json"))]
+    res = [json.loads(f.read_text()) for f in sorted(results_dir(ablate).glob("*.json"))]
     buggy = [r for r in res if r["before_repair_pass"] < r["repair_tests"]]
     already = [r for r in res if r["before_repair_pass"] == r["repair_tests"]]
     plaus = [r for r in buggy if r["exit"] == 0]
@@ -194,6 +200,13 @@ def report():
         p = [r for r in g if r["exit"] == 0]
         summary["by_assignment"][a] = {"fail_repair_suite": len(g), "plausible": len(p),
                                        "pass_all_heldout": sum(r["after_heldout_pass"] == r["heldout_tests"] for r in p)}
+    if ablate:
+        summary["ablate"] = ablate
+        summary["plausible_ids"] = sorted(r["id"] for r in plaus)
+        (OUT / "ablation").mkdir(parents=True, exist_ok=True)
+        (OUT / "ablation" / f"{ablate}.json").write_text(json.dumps(summary, indent=1) + "\n")
+        print(json.dumps({k: v for k, v in summary.items() if k != "plausible_ids"}, indent=1))
+        return
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / "results.json").write_text(json.dumps(res, indent=1) + "\n")
     (OUT / "summary.json").write_text(json.dumps(summary, indent=1) + "\n")
@@ -209,14 +222,16 @@ def main():
     r.add_argument("--jobs", type=int, default=2)
     r.add_argument("--budget", type=int, default=120)
     r.add_argument("--repair", choices=["blackbox", "whitebox"], default="blackbox")
-    sub.add_parser("report")
+    r.add_argument("--ablate", default="")
+    rp = sub.add_parser("report")
+    rp.add_argument("--ablate", default="")
     a = ap.parse_args()
     if a.cmd == "prepare":
         prepare(a.dataset)
     elif a.cmd == "run":
-        run(a.jobs, a.budget, a.repair)
+        run(a.jobs, a.budget, a.repair, a.ablate)
     else:
-        report()
+        report(a.ablate)
 
 
 if __name__ == "__main__":

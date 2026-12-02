@@ -27,6 +27,10 @@ final class Engine {
     static final int PAIR_POOL = Integer.getInteger("jfixpass.pairPool", 24);
     static final int BACKTRACK_BUDGET = Integer.getInteger("jfixpass.backtrackBudget", 400);
     static final long TIME_BUDGET_MS = Long.getLong("jfixpass.timeBudgetSec", 1800) * 1000;
+    /** Ablation switches, for the evaluation only (comma-separated): rules, localization, crash, partial, pairs,
+     *  backtrack, ties, holes. Each turns off one component; the default is none. */
+    static final Set<String> ABLATE = Set.of(System.getProperty("jfixpass.ablate", "").isBlank() ? new String[0]
+            : System.getProperty("jfixpass.ablate").trim().split("\\s*,\\s*"));
 
     final Path work;
     final List<Runner.Test> tests;
@@ -110,7 +114,7 @@ final class Engine {
                 if (o == null) {
                     continue;
                 }
-                e.score += o.score();
+                e.score += ABLATE.contains("partial") ? (o.pass() ? 2.0 : 0.0) : o.score();
                 if (o.pass()) {
                     e.pass.add(o.index());
                 }
@@ -162,7 +166,7 @@ final class Engine {
     int run(String original, Path outClasses) throws IOException {
         Files.createDirectories(work.resolve("tmp"));
         write("original.java", original);
-        report.put("tool", "jfixpass 0.1.0");
+        report.put("tool", "jfixpass 0.1.2");
         report.put("tests", (double) tests.size());
         String gate = Gate.check(original);
         if (gate != null) {
@@ -208,11 +212,11 @@ final class Engine {
         if (cr.failure != null) {
             return finish(1, cr.failure, src, null);
         }
-        List<CompileRepair.Hole> holes = cr.holes;
+        List<CompileRepair.Hole> holes = ABLATE.contains("holes") ? new ArrayList<>() : cr.holes;
         // Stage 2: static rules (verified against tests when tests exist).
         List<Map<String, Object>> staticLog = new ArrayList<>();
         Javac.Unit au = Javac.analyze(src);
-        List<StaticRules.Finding> fs = StaticRules.stringEquality(au);
+        List<StaticRules.Finding> fs = ABLATE.contains("rules") ? new ArrayList<>() : StaticRules.stringEquality(au);
         fs.sort((a, b) -> Integer.compare(b.edit().start(), a.edit().start()));
         for (StaticRules.Finding f : fs) {
             String ns = f.edit().apply(src);
@@ -261,7 +265,9 @@ final class Engine {
             passed.add(baseEval.pass.contains(i));
         }
         double[] susp = cov.ochiai(hits, passed);
-        crashBoost(base, cov, ce, baseEval, susp);
+        if (!ABLATE.contains("crash")) {
+            crashBoost(base, cov, ce, baseEval, susp);
+        }
         List<Mutations.Cand> cands = new ArrayList<>(Mutations.generate(Javac.analyze(base)));
         for (CompileRepair.Hole h : holes) {
             String now = base.substring(h.start, h.end);
@@ -274,6 +280,10 @@ final class Engine {
         List<Ranked> ranked = new ArrayList<>();
         for (Mutations.Cand c : cands) {
             int sid = cov.statementAt(c.anchor());
+            if (ABLATE.contains("localization")) {
+                ranked.add(new Ranked(c, 0.001, c.anchor()));
+                continue;
+            }
             double sc = sid < 0 ? 0 : susp[sid];
             if (sc > 0) {
                 ranked.add(new Ranked(c, sc, cov.stmts.get(sid).start()));
@@ -602,13 +612,13 @@ final class Engine {
             Hit best = scan(src, ranked, cur, null, tried, viable, ROUND_BUDGET, stats);
             int evalSingles = stats[0];
             Map<String, Object> log = new LinkedHashMap<>();
-            if (best != null) {
+            if (best != null && !ABLATE.contains("ties")) {
                 best = disambiguate(best, log);
             }
             // backtracking: undo one earlier search edit, re-rank on the undone program, try one new edit on top
             int[] bstats = new int[2];
             List<Map<String, Object>> btLog = new ArrayList<>();
-            if (best == null && !undo.isEmpty()) {
+            if (best == null && !undo.isEmpty() && !ABLATE.contains("backtrack")) {
                 for (int ui = undo.size() - 1; ui >= 0 && best == null; ui--) {
                     CompileRepair.Hole h = undo.get(ui);
                     Text.Edit ue = new Text.Edit(h.start, h.end, h.alternatives.get(0));
@@ -641,7 +651,7 @@ final class Engine {
                 }
             }
             int pairsTried = 0;
-            if (best == null && viable.size() >= 2) {
+            if (best == null && viable.size() >= 2 && !ABLATE.contains("pairs")) {
                 viable.sort((x, y) -> Double.compare(y.s(), x.s()));
                 List<Hit> pool = viable.subList(0, Math.min(PAIR_POOL, viable.size()));
                 outer:
