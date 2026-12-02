@@ -1,6 +1,6 @@
 # FixPass
 
-A repairing compiler pass for C and Java. It sits between the editor and the compiler. Give it an imperfect single-file program, plus behavioural tests if you have them. It returns corrected, reviewable source and a built program, and nothing is released unless the program compiles and every supplied test passes.
+A plug-and-play code corrector for Java and C. It sits between the editor and the compiler, needs no training data, network or GPU, and installs as one command per language. Give it an imperfect single-file program, plus behavioural tests if you have them. It returns corrected, reviewable source and a built program, and nothing is released unless the program compiles and every supplied test passes.
 
 There is no language model and no GPU. Every repair comes from the language's own compiler and a test-driven search, so it runs on any laptop.
 
