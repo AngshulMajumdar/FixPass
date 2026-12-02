@@ -7,7 +7,7 @@
 # Requires a JDK 17+ (javac must be present: JFixPass drives the JDK's own compiler).
 set -euo pipefail
 
-VERSION="0.1.0"
+VERSION="0.1.2"
 PREFIX="${HOME}/.local"
 while [ $# -gt 0 ]; do
   case "$1" in

@@ -7,7 +7,7 @@
 # Adds <Prefix>\bin to the user PATH; open a new terminal afterwards.
 param([string]$Prefix = (Join-Path $env:LOCALAPPDATA 'Programs\jfixpass'))
 $ErrorActionPreference = 'Stop'
-$Version = '0.1.0'
+$Version = '0.1.2'
 $Here = Split-Path -Parent $MyInvocation.MyCommand.Path
 
 foreach ($tool in 'java', 'javac', 'jar') {

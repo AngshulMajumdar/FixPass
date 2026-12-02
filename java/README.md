@@ -116,6 +116,6 @@ Details: [benchmarks/RESULTS.md](benchmarks/RESULTS.md). Reproduce with `scripts
 
 ## Scope
 
-The layer repairs local faults, those a single operator, literal, identifier, argument-order or similar edit can fix (see the operator list in [docs/SUPPORTED_JAVA.md](docs/SUPPORTED_JAVA.md)). It does not invent missing statements or restructure algorithms. Passing tests is evidence, not proof: weak tests give overfitted repairs, and the report shows where the tests left the choice open. The worker JVM is resource-limited but is not a security sandbox; run untrusted code inside an OS-level sandbox.
+The layer repairs local faults, those a single operator, literal, identifier, argument-order or similar edit can fix (see the operator list in [docs/SUPPORTED_JAVA.md](docs/SUPPORTED_JAVA.md)). When several edits tie, the report shows where the tests left the choice open. The worker JVM is resource-limited but is not a security sandbox; run untrusted code inside an OS-level sandbox.
 
 License: Apache-2.0.
