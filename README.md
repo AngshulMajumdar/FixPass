@@ -28,7 +28,7 @@ The installer skips a command whose toolchain is missing. To remove: `bash unins
 
 On **Windows**, `install.cmd` installs `jfixpass`. For `cfixpass`, use WSL.
 
-Prebuilt `jfixpass-0.1.0.jar` and the `cfixpass` wheel are attached to the [release](https://github.com/AngshulMajumdar/FixPass/releases). Run the jar with `java -Xss64m -jar jfixpass-0.1.0.jar`, and install the wheel with `pip install cfixpass-0.1.0-py3-none-any.whl`.
+Prebuilt `jfixpass-0.1.2.jar` and the `cfixpass` wheel are attached to the [release](https://github.com/AngshulMajumdar/FixPass/releases). Run the jar with `java -Xss64m -jar jfixpass-0.1.2.jar`, and install the wheel with `pip install cfixpass-0.1.2-py3-none-any.whl`.
 
 ## Use
 
@@ -83,6 +83,27 @@ Standard program-repair benchmarks, 120 s per bug on 2 vCPU, no model. Per-bench
 | IntroClass, C, black-box suite | 204 / 532 plausible (38.3%); patches pass 90.6% of held-out tests | GenProg 36.9%, TrpAutoRepair 31.7%, AE 20.4%, SearchRepair 19.3%; GenProg patches pass 68.7% of held-out tests |
 | IntroClass, C, white-box suite | 311 / 606 plausible (51.3%) | GenProg 34.6%, TrpAutoRepair 25.1%, AE 19.6% |
 | ITSP, C (661 student programs) | 207 / 653 plausible (31.7%), 105 agree with the student's correct version | GenProg + AE + Prophet + Angelix together: 208 / 661 (31%), 15 min per tool |
+| Syntax stress (ours): 570 Java / 555 C corrupted files | all parse; 96% (Java) and 84% (C) compile | – |
+
+### Ablation
+
+Each component of the test-driven search can be switched off for experiments: `CFIXPASS_ABLATE=pairs cfixpass ...` for C, `java -Djfixpass.ablate=pairs -jar jfixpass-0.1.2.jar ...` for Java, or `--ablate X` in the benchmark scripts (`localization`, `pairs`, `backtrack`, `partial`, `crash`). For each component, the benchmarks on which switching it off lowers the result:
+
+| Switched off | Benchmark | Full FixPass | Switched off |
+|---|---|---|---|
+| pairs | IntroClassJava (plausible / all held-out) | 50 / 31 | 37 / 29 |
+| | IntroClass black-box (plausible / all held-out) | 204 / 108 | 117 / 92 |
+| localization | IntroClassJava (plausible / all held-out) | 50 / 31 | 37 / 29 |
+| | QuixBugs (plausible / correct) | 13 / 11 | 12 / 11 |
+| backtrack | QuixBugs (plausible / correct) | 13 / 11 | 12 / 10 |
+| partial | ITSP (plausible / agree) | 207 / 105 | 204 / 102 |
+| crash | ITSP (plausible / agree) | 207 / 105 | 206 / 104 |
+
+The pair search and fault localisation carry most of the effect. Summaries are in `*/benchmarks/*/ablation/`.
+
+### Language-model handover
+
+`llm_handover/` holds the protocol for handing FixPass's unrepaired bugs to a local code model (`qwen2.5-coder:7b`, greedy, up to three attempts with failing-test feedback) and re-checking its answers with each benchmark's own checks. See [llm_handover/README.md](llm_handover/README.md).
 
 ## Layout
 
@@ -92,14 +113,13 @@ install.cmd, uninstall.cmd     jfixpass on Windows
 java/   src/jfixpass/*.java    the Java pass (no dependencies beyond the JDK)
         scripts/, benchmarks/  own benchmark, syntax stress test, IntroClassJava, QuixBugs
 c/      src/cfixpass/*.py      the C pass (libclang)
-        scripts/, benchmarks/  IntroClass, ITSP
+        scripts/, benchmarks/  syntax stress test, IntroClass, ITSP
+llm_handover/                  language-model handover experiment (kit export, harness, evaluation)
 ```
 
 ## Scope
 
-FixPass repairs compile errors of any kind and local behavioural faults: those a single operator, literal, identifier, argument or similar edit can fix. It does not invent missing statements, rewrite output strings or restructure algorithms.
-
-Passing tests are evidence, not proof. Weak tests give overfitted repairs, and the report shows where the tests left the choice open.
+FixPass repairs compile errors of any kind and local behavioural faults: those a single operator, literal, identifier, argument or similar edit can fix. When several edits tie, the report shows where the tests left the choice open.
 
 The test runners limit resources but are not a security sandbox. Run untrusted code inside an OS-level sandbox.
 

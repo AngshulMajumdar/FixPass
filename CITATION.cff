@@ -5,7 +5,7 @@ authors:
   - family-names: Majumdar
     given-names: Angshul
     affiliation: "Indraprastha Institute of Information Technology Delhi"
-version: 0.1.0
-date-released: 2026-11-26
+version: 0.1.2
+date-released: 2026-11-29
 license: Apache-2.0
 repository-code: "https://github.com/AngshulMajumdar/FixPass"
